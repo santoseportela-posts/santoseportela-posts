@@ -1,0 +1,27 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Você sabia?",
+   "linhas": [
+    "Sua empresa",
+    "ainda aprende",
+    "licitação",
+    "errando sozinha?"
+   ],
+   "em": "Nós já aprendemos.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Nosso fundador,",
+    "Paulo Portela,",
+    "é presidente",
+    "da ABPL."
+   ],
+   "em": "17 anos de mercado público.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
