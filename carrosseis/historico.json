@@ -96,5 +96,22 @@
     "status": "publicado",
     "media_id": "17902882452611957",
     "tentativas": 1
+  },
+  {
+    "data": "2026-11-28",
+    "rotina": "12h30",
+    "pasta": "carrosseis/2026-11-28_pregao-ao-vivo",
+    "tema": "Etapas do pregão eletrônico e o que se perde em cada uma: lances públicos e sucessivos no modo aberto (art. 56, I), negociação com o primeiro colocado após o julgamento (art. 61), habilitação em regra depois do julgamento (art. 17), fase recursal antes da homologação (art. 17, VI e VII); 28 mil+ processos, IA, Key Account",
+    "gancho": "O pregão é ao vivo. Ctrl+F não dá lance.",
+    "complementa": "post das 8h 'O governo serve refeições todos os dias. Alguém fornece. Por que não a sua empresa?'",
+    "fontes": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "https://licitacoesecontratos.tcu.gov.br/3-5-modos-de-disputa/"
+    ],
+    "slides": 7,
+    "fundo": "claro",
+    "status": "publicado",
+    "tentativas": 1,
+    "media_id": "18120821759055618"
   }
 ]
