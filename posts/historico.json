@@ -587,8 +587,8 @@
   {
     "data": "2026-11-28",
     "rotina": "17h-refazer",
-    "status": "tentando",
-    "tentativas": 0,
+    "status": "publicado",
+    "tentativas": 1,
     "headline": "Sua empresa tem diretor para tudo. Menos para licitação.",
     "subheadline": "O departamento de licitações que faltava.",
     "fundo": "escuro",
@@ -598,6 +598,7 @@
     "mecanismo": "provocação + contraste (diretor para tudo x ninguém para licitação)",
     "arquivo": "refazer/2026-11-28_diretor-para-tudo.jpg",
     "refaz_media_id": "17872035879599037",
-    "legenda": "Sua empresa tem diretor financeiro, diretor comercial, diretor de operações. E as vendas para o governo, quem cuida? Em muita empresa, é o próprio dono: lendo edital à noite, conferindo certidão e montando proposta em planilha, em plena era da IA.\n\nLicitação não admite improviso. Um documento vencido ou um prazo perdido pode custar um contrato inteiro, e isso não se resolve no tempo que sobra da agenda.\n\nA Santos & Portela assume essa complexidade em todo o Brasil: captação nacional filtrada pelo perfil da sua empresa, IA aplicada à análise de editais, preços e concorrentes, gestão completa do edital à homologação e um Key Account dedicado. São 17 anos no mercado público, 28 mil+ processos disputados e R$ 9,8 bilhões+ em licitações ganhas.\n\nVocê continua dirigindo a empresa. Nós somos o departamento que faltava.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#estrategiaempresarial #donodeempresa #empresasbrasileiras #vendasparaogoverno #gestaoderisco"
+    "legenda": "Sua empresa tem diretor financeiro, diretor comercial, diretor de operações. E as vendas para o governo, quem cuida? Em muita empresa, é o próprio dono: lendo edital à noite, conferindo certidão e montando proposta em planilha, em plena era da IA.\n\nLicitação não admite improviso. Um documento vencido ou um prazo perdido pode custar um contrato inteiro, e isso não se resolve no tempo que sobra da agenda.\n\nA Santos & Portela assume essa complexidade em todo o Brasil: captação nacional filtrada pelo perfil da sua empresa, IA aplicada à análise de editais, preços e concorrentes, gestão completa do edital à homologação e um Key Account dedicado. São 17 anos no mercado público, 28 mil+ processos disputados e R$ 9,8 bilhões+ em licitações ganhas.\n\nVocê continua dirigindo a empresa. Nós somos o departamento que faltava.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#estrategiaempresarial #donodeempresa #empresasbrasileiras #vendasparaogoverno #gestaoderisco",
+    "media_id": "18157000816464409"
   }
 ]
