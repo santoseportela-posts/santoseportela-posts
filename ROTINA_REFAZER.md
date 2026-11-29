@@ -4,8 +4,15 @@ Todo dia, perto das 17h (horário de Brasília), um post antigo do @_santoseport
 no padrão visual atual e publicado de novo. **Publicação automática, sem aprovação**, autorizada pelo
 cliente em 29/10/2026. A rotina das 8h (ROTINA.md) continua publicando posts novos.
 
-A API do Instagram não permite excluir posts. **Nunca tente apagar ou arquivar nada.**
-O cliente arquiva o post antigo pelo app; a rotina só informa qual é.
+**Exclusão do post antigo (autorizada pelo cliente em 29/11/2026):** depois que o post refeito for
+publicado com sucesso (resposta com `Media id`), a rotina EXCLUI o post antigo correspondente com o
+Windsor.ai (action `delete_media`). Arquivar não existe na API; continua sendo só pelo app.
+Regras da exclusão (é permanente):
+- Só o `media_id` do item da fila que acabou de ser refeito. Nunca qualquer outro post.
+- Só depois de confirmado o `novo_media_id`. Se a publicação falhar, NÃO exclua nada.
+- Uma única tentativa. Se a API disser que o post não existe (ex.: o cliente já arquivou), registre
+  `exclusao: "nao_encontrado"` e siga; na mensagem, peça para o cliente arquivar pelo app se ainda o vir.
+- Erro de permissão ou outro erro: registre `exclusao: "falhou"` com o motivo e mande o link para o cliente arquivar.
 
 ## Fila
 `refazer/fila.json`: posts antigos em ordem cronológica (mais antigo primeiro).
@@ -35,8 +42,12 @@ O cliente arquiva o post antigo pelo app; a rotina só informa qual é.
 6. Commit/push para `main`, aguarde ~60 s e publique seguindo o **PUBLICACAO.md** (verificação + até 3 tentativas) com Windsor.ai: connector `instagram`,
    action `create_image_post`, account `17841467778795999`, `image_url` =
    `https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/refazer/<arquivo>.jpg`.
-7. No item da fila: `status: "refeito"`, `data_refeito`, `novo_media_id`, `nova_headline`, `arquivo`.
+7. Com o `novo_media_id` em mãos, exclua o post antigo: Windsor.ai `execute_action`, connector `instagram`,
+   action `delete_media`, account `17841467778795999`, params `{"media_id": "<media_id do item>"}`
+   (regras na seção "Exclusão do post antigo" acima).
+   No item da fila: `status: "refeito"`, `data_refeito`, `novo_media_id`, `nova_headline`, `arquivo`,
+   `exclusao` (`"excluido"`, `"nao_encontrado"` ou `"falhou"`).
    Acrescente também uma entrada em `posts/historico.json` com `"rotina": "17h-refazer"`. Commit/push.
 8. Mensagem ao cliente (SendUserMessage + SendUserFile): headline nova, resultado da publicação e
-   **o link do post antigo para arquivar** (`permalink` do item), com a instrução:
-   "No app: abra o post → ⋯ → Arquivar."
+   o resultado da exclusão do post antigo (`permalink` do item). Se não foi excluído, inclua o link com a
+   instrução: "No app: abra o post → ⋯ → Arquivar."
