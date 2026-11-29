@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Você sabia?",
+   "linhas": [
+    "Tem cliente que",
+    "assina contrato",
+    "por até 10 anos."
+   ],
+   "em": "Ele se chama governo.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Ao lado dele,",
+    "participamos do",
+    "Pacto pela",
+    "Integridade da CGU."
+   ],
+   "em": "E temos o Selo Empresa Limpa.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
