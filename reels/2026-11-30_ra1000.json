@@ -1,0 +1,26 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Você sabia?",
+   "linhas": [
+    "Tentar sozinho",
+    "parece mais",
+    "barato."
+   ],
+   "em": "Até o primeiro contrato perdido.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Por isso,",
+    "reputação conta:",
+    "temos o selo RA1000",
+    "do Reclame Aqui."
+   ],
+   "em": "Avaliado por quem atendemos.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
