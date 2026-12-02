@@ -653,8 +653,8 @@
   {
     "data": "2026-12-02",
     "rotina": "17h-refazer",
-    "status": "tentando",
-    "tentativas": 0,
+    "status": "publicado",
+    "tentativas": 1,
     "headline": "Sua empresa participa de licitação. Quantas viraram contrato?",
     "subheadline": "Mais do que participar, preparamos sua empresa para vencer.",
     "fundo": "escuro",
@@ -664,6 +664,8 @@
     "mecanismo": "pergunta provocativa (participações x contratos)",
     "arquivo": "refazer/2026-12-02_quantas-viraram-contrato.jpg",
     "refaz_media_id": "18196847533361607",
-    "legenda": "Sua empresa já participou de quantas licitações este ano? E quantas viraram contrato assinado?\n\nParticipar dá trabalho: edital, documentos, proposta, sessão. Mas participação não paga a folha. Em plena era da IA, muita empresa ainda disputa no improviso, com planilha e boa vontade, e chama isso de estratégia.\n\nMais do que participar de licitações, preparamos sua empresa para vencê-las. São 28 mil+ processos disputados e R$ 9,8 bilhões+ em licitações ganhas em 17 anos, com inteligência de dados, assessoria jurídica e um Key Account dedicado do primeiro edital à gestão do contrato, em todo o Brasil.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#estrategiaempresarial #empresarios #novosmercados #vendasparaogoverno #faturamento"
+    "legenda": "Sua empresa já participou de quantas licitações este ano? E quantas viraram contrato assinado?\n\nParticipar dá trabalho: edital, documentos, proposta, sessão. Mas participação não paga a folha. Em plena era da IA, muita empresa ainda disputa no improviso, com planilha e boa vontade, e chama isso de estratégia.\n\nMais do que participar de licitações, preparamos sua empresa para vencê-las. São 28 mil+ processos disputados e R$ 9,8 bilhões+ em licitações ganhas em 17 anos, com inteligência de dados, assessoria jurídica e um Key Account dedicado do primeiro edital à gestão do contrato, em todo o Brasil.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#estrategiaempresarial #empresarios #novosmercados #vendasparaogoverno #faturamento",
+    "media_id": "17908488492672454",
+    "exclusao": "falhou"
   }
 ]
