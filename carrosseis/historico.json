@@ -113,5 +113,22 @@
     "status": "publicado",
     "tentativas": 1,
     "media_id": "18120821759055618"
+  },
+  {
+    "data": "2026-12-03",
+    "rotina": "12h30",
+    "pasta": "carrosseis/2026-12-03_ler-o-edital",
+    "tema": "Como ler um edital com método: objeto (termo de referência/projeto básico), habilitação antes do preço, critério de julgamento, penalidades/fiscalização/entrega/pagamento (art. 25, caput); IA aplicada e resumo executivo",
+    "gancho": "Muita empresa perde o contrato na página que não leu.",
+    "complementa": "post das 8h 'Sua empresa confere um portal. A licitação estava em outro.' (captação → leitura do edital)",
+    "fontes": [
+      "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021/25",
+      "https://licitacoesecontratos.tcu.gov.br/4-5-edital/"
+    ],
+    "slides": 7,
+    "fundo": "escuro",
+    "status": "publicado",
+    "tentativas": 1,
+    "media_id": "17948345490370668"
   }
 ]
