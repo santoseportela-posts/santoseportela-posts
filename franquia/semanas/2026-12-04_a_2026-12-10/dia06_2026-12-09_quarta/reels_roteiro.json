@@ -1,0 +1,27 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Você sabia?",
+   "linhas": [
+    "Órgão, objeto,",
+    "modalidade,",
+    "prazos, garantia,",
+    "documentos."
+   ],
+   "em": "Num resumo executivo.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Assim cada",
+    "oportunidade",
+    "chega ao cliente",
+    "da marca."
+   ],
+   "em": "Clareza para decidir.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}

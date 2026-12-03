@@ -1,0 +1,27 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Franqueado Santos & Portela",
+   "linhas": [
+    "Pacto pela",
+    "Integridade.",
+    "Empresa Limpa.",
+    "RA1000."
+   ],
+   "em": "Reputação que chega antes.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Você apresenta",
+    "a sua unidade.",
+    "A marca já",
+    "fala por você."
+   ],
+   "em": "Com credenciais reais.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}

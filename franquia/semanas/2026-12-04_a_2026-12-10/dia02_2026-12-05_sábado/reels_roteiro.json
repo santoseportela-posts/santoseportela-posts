@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Para quem investe",
+   "linhas": [
+    "Numa franquia",
+    "de serviço, olhe",
+    "marca, método",
+    "e suporte."
+   ],
+   "em": "E leia a COF.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "17 anos de marca.",
+    "Método próprio.",
+    "Suporte da matriz."
+   ],
+   "em": "E a COF antes de assinar.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}

@@ -1,0 +1,25 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "3 erros de quem começa do zero",
+   "linhas": [
+    "1. Sem marca.",
+    "2. Sem método.",
+    "3. Sozinho."
+   ],
+   "em": "Dá para começar diferente.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Marca de 17 anos.",
+    "Método próprio.",
+    "Time da matriz."
+   ],
+   "em": "Desde o primeiro dia.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}

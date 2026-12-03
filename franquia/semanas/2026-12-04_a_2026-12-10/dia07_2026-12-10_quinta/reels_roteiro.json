@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Para quem quer uma unidade",
+   "linhas": [
+    "Belo Horizonte",
+    "já tem um",
+    "escritório",
+    "franqueado."
+   ],
+   "em": "Qual é a próxima cidade?",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Comente aqui",
+    "o nome da",
+    "sua cidade."
+   ],
+   "em": "A gente quer saber.",
+   "dur": 4.6
+  }
+ ],
+ "final_dur": 2.6
+}

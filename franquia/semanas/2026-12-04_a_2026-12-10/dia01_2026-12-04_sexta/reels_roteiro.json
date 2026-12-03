@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Você sabia?",
+   "linhas": [
+    "28 mil+",
+    "processos",
+    "disputados."
+   ],
+   "em": "Em 17 anos de mercado público.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "É essa",
+    "experiência",
+    "que vai junto",
+    "com cada unidade."
+   ],
+   "em": "Para a sua região.",
+   "dur": 4.6
+  }
+ ],
+ "final_dur": 2.6
+}

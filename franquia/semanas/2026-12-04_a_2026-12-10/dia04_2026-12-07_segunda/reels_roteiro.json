@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Você sabia?",
+   "linhas": [
+    "Desde agosto",
+    "de 2026, a matriz",
+    "fica em",
+    "Alphaville/SP."
+   ],
+   "em": "Novo endereço para crescer.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Nasceu em 2009,",
+    "em Campos",
+    "dos Goytacazes."
+   ],
+   "em": "Hoje, também em BH.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
