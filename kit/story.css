@@ -1,0 +1,4 @@
+/* Stories 1080x1920 (9:16). Carregar DEPOIS do base.css. */
+html, body { width: 1080px !important; height: 1920px !important; }
+.bloco { top: var(--story-top, 560px) !important; }
+/* Zonas seguras do story: nada de texto acima de y=250 nem abaixo de y=1560 (logo em 1600). */
