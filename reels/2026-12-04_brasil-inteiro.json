@@ -1,0 +1,27 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Você sabia?",
+   "linhas": [
+    "Sua empresa vende",
+    "para a sua cidade.",
+    "O governo compra",
+    "no Brasil inteiro."
+   ],
+   "em": "Quem olha o resto?",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Crescemos sem",
+    "sair de casa:",
+    "Campos e Vitória",
+    "seguem ativas."
+   ],
+   "em": "Matriz em Alphaville, escritório em BH.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
