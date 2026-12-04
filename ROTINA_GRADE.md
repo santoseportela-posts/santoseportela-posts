@@ -68,7 +68,6 @@ com "Fonte: MGI/PNCP, 2025" na legenda; não divulgar preço da assessoria. Nome
 | F | Segmento do dia (um dos 10) | "Todo segmento tem espaço no mercado público" + atuação nacional |
 | G | Risco de perder contrato sozinho | Método Estratégia → Execução → Segurança, assessoria jurídica |
 | H | Autoridade e história | 17 anos, dois lados do balcão (123 órgãos), Campos → Alphaville, Paulo Portela presidente da ABPL |
-
 | I | O sistema a favor do cliente (painel do cliente) | SISTEMA.md, seção A: oportunidades pré-analisadas às 7h e 14h, resumo no lugar do edital extenso, decisão em um clique, prazo maior para decidir, quadro de acompanhamento, perguntas direto à equipe |
 | J | O sistema por trás da equipe (painel do escritório) | SISTEMA.md, seção B: análise de editais com auxílio da IA, checklist de habilitação na data da sessão, alertas de vencimento, pasta de documentos criptografada, proposta montada e conferida pelo especialista |
 

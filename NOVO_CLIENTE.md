@@ -37,6 +37,8 @@ alternando segmentos (não publicar dois seguidos do mesmo segmento nem da mesma
   `TIPO: carteira` = já era cliente → **nunca** dizer "novo" ou "acabou de chegar". Use o ângulo de quem já está com a gente:
   "também vende ao governo com o departamento de licitações da Santos & Portela", "confia na gente", e, se `CONTRATO DESDE`
   tiver ano, pode dizer "desde AAAA" ou "há N anos" (calcule pelo ano atual). Sem ano: sem tempo de casa.
+  **Exceção (cliente em 04/12/2026):** carteira com `CONTRATO DESDE` igual ao ano atual entrou este ano e ainda não foi
+  divulgada: pode ser tratada como novo cliente ("novo cliente", "chegou em AAAA", "bem-vinda").
 - **Tom:** celebra a chegada e provoca quem lê, no espírito da ROTINA_GRADE.md (PROVOCA → PROVA → CHAMA):
   o empresário do mesmo segmento vê que uma empresa como a dele decidiu vender ao governo com o departamento de licitações
   completo da Santos & Portela. Nunca prometer vitória, faturamento ou resultado; nunca inventar número, contrato ou
