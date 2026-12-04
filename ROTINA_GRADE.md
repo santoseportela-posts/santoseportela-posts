@@ -69,8 +69,15 @@ com "Fonte: MGI/PNCP, 2025" na legenda; não divulgar preço da assessoria. Nome
 | G | Risco de perder contrato sozinho | Método Estratégia → Execução → Segurança, assessoria jurídica |
 | H | Autoridade e história | 17 anos, dois lados do balcão (123 órgãos), Campos → Alphaville, Paulo Portela presidente da ABPL |
 
+| I | O sistema a favor do cliente (painel do cliente) | SISTEMA.md, seção A: oportunidades pré-analisadas às 7h e 14h, resumo no lugar do edital extenso, decisão em um clique, prazo maior para decidir, quadro de acompanhamento, perguntas direto à equipe |
+| J | O sistema por trás da equipe (painel do escritório) | SISTEMA.md, seção B: análise de editais com auxílio da IA, checklist de habilitação na data da sessão, alertas de vencimento, pasta de documentos criptografada, proposta montada e conferida pelo especialista |
+
 Regras: não repetir o ângulo de nenhuma das **3 últimas** publicações da grade; no mesmo dia, 4 ângulos diferentes;
-no ângulo F, não repetir o segmento dos últimos 7 dias; ângulo C no máximo 1x por dia.
+no ângulo F, não repetir o segmento dos últimos 7 dias; ângulos C, I e J juntos no máximo 1x por dia.
+**Pedido do cliente em 04/12/2026: todo dia, pelo menos 1 das 4 peças usa o ângulo I ou J** (o sistema que favorece o
+cliente), sempre como prova dentro do PROVOCA → PROVA → CHAMA, nunca como tutorial do sistema. Siga as proibições do
+SISTEMA.md (nada de Financeiro, CRM, robô de lances, telas simuladas, números do sistema).
+**IA: sempre "com auxílio da IA"** (ex.: "nossa equipe lê o edital com auxílio da IA"). Nunca a IA como quem faz sozinha.
 
 ## 4. Formatos
 
@@ -93,6 +100,9 @@ prova); final com a logo. Arquivo em `reels/`.
 (modelo `stories/_modelo.html`: base.css + story.css + arcos.js). Uma provocação curta + 1 sub de prova ou de chamada.
 Como story não tem legenda nem link pela API, a chamada vai na sub: "Fale com nosso time: (11) 93624-7039"
 ou "Responda este story". Texto entre y=250 e y=1560. Arquivo em `stories/AAAA-MM-DD_hhmm_slug.jpg`.
+
+Variação de texto: não repetir headline, estrutura de frase, itálico dourado nem abertura de legenda das últimas 12
+publicações da grade (confira no histórico; registre `mecanismo` e `estrutura`).
 
 Fundo: alternar escuro/claro em relação à publicação anterior da grade. Composição de arcos: não repetir nenhuma das
 3 anteriores. Abra e confira toda imagem/quadro antes de publicar.
