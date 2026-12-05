@@ -3,7 +3,7 @@
     "tipo": "carteira",
     "contrato_desde": "2026",
     "origem": "[POST NOVO CLIENTE LOTE] 04/12/2026",
-    "status": "publicando",
+    "status": "publicado",
     "ref": "NC-2",
     "segmento": "agência de viagens corporativas (passagens e hospedagem)",
     "local": "Brasília/DF",
@@ -19,8 +19,8 @@
     "arcos": "s",
     "arquivo": "novos-clientes/2026-12-05_nc-2.jpg",
     "legenda": "Bem-vinda, agência de viagens corporativas de Brasília/DF. Ela chegou à Santos & Portela em 2026 e decidiu vender ao governo com um departamento de licitações completo, em vez de tentar sozinha.\n\nPassagem aérea e hospedagem fazem parte da rotina de órgãos públicos em todo o Brasil. Se a sua agência atende empresas e ainda não olha para esse mercado, uma do seu setor já decidiu olhar.\n\nPor trás de cada cliente estão 17 anos de mercado público e mais de 28 mil processos disputados.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#viagenscorporativas #donodeempresa #negociosnobrasil #vendasparaogoverno #receitaprevisivel",
-    "media_id": null,
-    "tentativas": 0
+    "media_id": "18513256378098625",
+    "tentativas": 1
   },
   {
     "tipo": "carteira",
