@@ -2,7 +2,7 @@
 
 Uso: python3 consorcio/kit/render.py <post.html> <saida.jpg> <claro|escuro>
 
-Mesma linha dos posts de licitações (../../kit/base.css + arcos.js) + consorcio/kit/consorcio.css (o detalhe: arcos dourados),
+Mesma linha dos posts de licitações (../../kit/base.css + arcos.js) + consorcio/kit/consorcio.css (azul esverdeado no lugar do azul-marinho),
 e aplica o PNG OFICIAL da logo do consórcio (claro: azul/dourada; escuro: branca/dourada),
 recortado pelo alfa, sem distorcer, recolorir ou redesenhar, centralizado no rodapé.
 """

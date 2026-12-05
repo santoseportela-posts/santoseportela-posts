@@ -1,6 +1,15 @@
 /* Santos & Portela CONSÓRCIO: mesma linha visual do perfil de licitações (base.css + arcos.js: grade, arcos do site,
-   texto à esquerda, mesma tipografia e paleta). Pedido do cliente em 04/12/2026: diferenciar só com um detalhe.
-   O DETALHE: os arcos do consórcio são DOURADOS (tom suave), em vez de creme (fundo claro) ou azul (fundo escuro).
-   Carregar DEPOIS do ../../kit/base.css. O único arco dourado forte da composição "coluna" continua igual. */
-body.claro svg.arcos path:not([fill="#B07A3C"]) { fill: #E6CFAE; }
-body.escuro svg.arcos path:not([fill="#B07A3C"]) { fill: #AE7435; fill-opacity: 0.42; }
+   texto à esquerda, mesma tipografia, mesmo dourado). Pedido do cliente em 04/12/2026:
+   a diferença é a cor-base: AZUL ESVERDEADO (petróleo) no lugar do azul-marinho.
+   Carregar DEPOIS do ../../kit/base.css. A logo continua sendo o PNG oficial (não recolorir). */
+:root { --petroleo: #0E4450; --petroleo-escuro: #072B33; }
+body.escuro {
+  background: radial-gradient(1500px 900px at 85% 40%, rgba(32,104,114,0.50), rgba(0,0,0,0) 60%),
+              linear-gradient(#0C3E48 0%, #062429 100%); }
+body.claro { color: var(--petroleo); }
+body.claro::before { background-image:
+  linear-gradient(rgba(14,68,80,0.08) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(14,68,80,0.08) 1px, transparent 1px); }
+body.claro .sub { color: #4C5F63; }
+body.escuro .sub { color: #B4C7CA; }
+body.escuro svg.arcos path:not([fill="#B07A3C"]) { fill: #1D5A65; }
