@@ -64,12 +64,18 @@ Fatos oficiais do consórcio que PODEM ser usados (só estes; nada além):
 - **Representante autorizado** de administradoras autorizadas pelo Banco Central (sem citar nomes ou marcas).
 - **Consultor dedicado** do primeiro contato até a carta de crédito na mão.
 - Atuação em imóveis, automóveis, motos, caminhões, alavancagem financeira e cartas contempladas.
+- **Marca Santos & Portela, presente no mercado desde 2009** (autorizado pelo cliente em 05/12/2026; sem usar números,
+  certificações ou endereço da Santos & Portela Licitações).
+- **Milhões em carteira gerenciada** (exatamente assim, sem inventar valor).
+- **Mais de 1.000 clientes contemplados** ("+1.000 contemplados").
+- **Milhões em cartas de crédito liberadas** (exatamente assim, sem inventar valor).
+- **Atendimento em todo o Brasil.**
 
 Regra: **todo dia, pelo menos 1 das 4 peças usa a autoridade como prova** (ângulo K: "Desde 2019 realizando conquistas",
 "7 anos ajudando famílias e empresas a planejar a próxima conquista", "Quem planeja com quem entende chega antes").
 Na legenda das demais peças, a autoridade pode entrar em uma frase curta ("Há 7 anos realizando conquistas.").
-Números de cotas vendidas, contemplados, créditos liberados, cidades atendidas ou depoimentos: **só depois que o cliente
-informar** e forem registrados em `consorcio/fatos.json`. Até lá, não use nenhum número além de "desde 2019".
+Use só os números acima, do jeito que estão (nada de valores exatos inventados). **Depoimentos: só reais**, com texto e
+autorização registrados em `consorcio/depoimentos.json`; nunca criar, adaptar ou "ilustrar" depoimento.
 Não use os números, certificações ou endereço da Santos & Portela Licitações como se fossem do consórcio.
 
 ## 5. Regras que não podem ser quebradas
