@@ -2,8 +2,8 @@
 
 Uso: python3 consorcio/kit/render.py <post.html> <saida.jpg> <claro|escuro>
 
-Visual próprio do consórcio (consorcio/kit/consorcio.css: moldura de "carta", categoria no topo, texto centralizado),
-diferente do perfil de licitações. Aplica o PNG OFICIAL da logo do consórcio (claro: azul/dourada; escuro: branca/dourada),
+Mesma linha dos posts de licitações (../../kit/base.css + arcos.js) + consorcio/kit/consorcio.css (o detalhe: arcos dourados),
+e aplica o PNG OFICIAL da logo do consórcio (claro: azul/dourada; escuro: branca/dourada),
 recortado pelo alfa, sem distorcer, recolorir ou redesenhar, centralizado no rodapé.
 """
 import sys, pathlib

@@ -1,31 +1,6 @@
-/* Sistema visual da Santos & Portela CONSÓRCIO, 1080x1350 (diferente do perfil de licitações).
-   Licitações = texto à esquerda, grade de quadrados e arcos do site.
-   Consórcio  = "carta": moldura dourada arredondada, categoria no topo em versal espaçada (eco do "Consórcio" da logo),
-                texto CENTRALIZADO, fundo areia quente (claro) ou azul com brilho dourado de nascer do sol (escuro).
-   Sem grade, sem arcos. Mesma paleta e mesma serifada da marca. */
-:root { --navy:#051A34; --gold:#AE7435; --gold-soft:#C9A06A; --sand:#F4EBDD; --ink-soft:#5A5348;
-  --serif:"TeX Gyre Pagella","Palatino Linotype",Palatino,serif; --sans:"Inter",sans-serif; }
-* { margin:0; padding:0; box-sizing:border-box; }
-html, body { width:1080px; height:var(--altura,1350px); overflow:hidden; }
-body { position:relative; font-family:var(--serif); -webkit-font-smoothing:antialiased; text-align:center; }
-body.claro { color:var(--navy);
-  background: radial-gradient(900px 520px at 50% 108%, rgba(201,160,106,0.38), rgba(201,160,106,0) 70%),
-              linear-gradient(#F7F0E5 0%, #EEE2CF 100%); }
-body.escuro { color:#F7F3EC;
-  background: radial-gradient(1000px 560px at 50% 112%, rgba(174,116,53,0.55), rgba(174,116,53,0) 68%),
-              linear-gradient(#0A2142 0%, #051A34 60%, #04142A 100%); }
-/* Moldura da "carta" */
-body::before { content:""; position:absolute; inset:36px; border-radius:36px; pointer-events:none;
-  border:2px solid rgba(174,116,53,0.55); }
-body.escuro::before { border-color:rgba(201,160,106,0.55); }
-.categoria { position:absolute; top:118px; left:0; right:0; font-family:var(--sans); font-size:22px; font-weight:500;
-  letter-spacing:14px; text-transform:uppercase; color:var(--gold); padding-left:14px; }
-body.escuro .categoria { color:var(--gold-soft); }
-.bloco { position:absolute; left:110px; right:110px; top:var(--text-top,300px); }
-.headline { font-size:86px; line-height:1.16; font-weight:400; letter-spacing:-0.5px; }
-.headline em { font-style:italic; color:var(--gold); display:block; }
-body.escuro .headline em { color:var(--gold-soft); }
-.sub { margin:44px auto 0; max-width:700px; font-family:var(--sans); font-size:27px; line-height:1.7; }
-body.claro .sub { color:var(--ink-soft); }
-body.escuro .sub { color:#C3C8D0; }
-/* Faixa da logo oficial (render.py): y 1150–1300, dentro da moldura */
+/* Santos & Portela CONSÓRCIO: mesma linha visual do perfil de licitações (base.css + arcos.js: grade, arcos do site,
+   texto à esquerda, mesma tipografia e paleta). Pedido do cliente em 04/12/2026: diferenciar só com um detalhe.
+   O DETALHE: os arcos do consórcio são DOURADOS (tom suave), em vez de creme (fundo claro) ou azul (fundo escuro).
+   Carregar DEPOIS do ../../kit/base.css. O único arco dourado forte da composição "coluna" continua igual. */
+body.claro svg.arcos path:not([fill="#B07A3C"]) { fill: #E6CFAE; }
+body.escuro svg.arcos path:not([fill="#B07A3C"]) { fill: #AE7435; fill-opacity: 0.42; }
