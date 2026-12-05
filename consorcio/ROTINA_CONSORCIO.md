@@ -43,7 +43,7 @@ Se `consorcio/historico.json` já tiver a data de hoje + o mesmo horário com st
 Não é educativo. Impacta, provoca e leva a pessoa a pedir simulação: **PROVOCA → PROVA → CHAMA.**
 - Provoca: aluguel que vira patrimônio de outro; juros que fazem pagar dois para levar um; o caminhão que o concorrente
   já comprou; dinheiro parado que não vira patrimônio; a moto que resolve o dia a dia.
-- Prova: consórcio sem juros, planejamento, consultor dedicado da Santos & Portela do primeiro contato até a carta na mão,
+- Prova: desde 2019 atuando com consórcio, consórcio sem juros, planejamento, consultor dedicado da Santos & Portela do primeiro contato até a carta na mão,
   administradoras autorizadas pelo Banco Central.
 - Chama (legenda): "Comente SIMULAR ou chame no direct que um consultor monta a sua simulação." (Quando o cliente
   informar o WhatsApp do consórcio, ele entra aqui.)
@@ -53,10 +53,24 @@ Teste: **"essa peça faz a pessoa querer simular agora?"**
 C alavancagem financeira · D cartas contempladas · E frota e caminhões · F categoria do dia (imóvel/carro/moto/caminhão) ·
 G conquista real (só com autorização registrada em `consorcio/conquistas.json`; sem ela, não use) · H segurança e confiança
 ("desconfie de quem promete contemplação") · I estratégia de lance com consultor (sem prometer resultado) ·
-J atendimento Santos & Portela. Categorias: não repetir a mesma categoria em peças seguidas.
+J atendimento Santos & Portela · K autoridade (desde 2019, seção 4A). Categorias: não repetir a mesma categoria em peças seguidas.
 
 Variação: não repetir headline, estrutura de frase, itálico dourado nem abertura de legenda das últimas 12 peças
 (registre `mecanismo` e `estrutura` no histórico).
+
+## 4A. Autoridade (pedido do cliente em 05/12/2026)
+Fatos oficiais do consórcio que PODEM ser usados (só estes; nada além):
+- **Atuando com consórcio desde 2019** (em 2026: 7 anos; calcule pelo ano atual: "desde 2019", "há N anos").
+- **Representante autorizado** de administradoras autorizadas pelo Banco Central (sem citar nomes ou marcas).
+- **Consultor dedicado** do primeiro contato até a carta de crédito na mão.
+- Atuação em imóveis, automóveis, motos, caminhões, alavancagem financeira e cartas contempladas.
+
+Regra: **todo dia, pelo menos 1 das 4 peças usa a autoridade como prova** (ângulo K: "Desde 2019 realizando conquistas",
+"7 anos ajudando famílias e empresas a planejar a próxima conquista", "Quem planeja com quem entende chega antes").
+Na legenda das demais peças, a autoridade pode entrar em uma frase curta ("Há 7 anos realizando conquistas.").
+Números de cotas vendidas, contemplados, créditos liberados, cidades atendidas ou depoimentos: **só depois que o cliente
+informar** e forem registrados em `consorcio/fatos.json`. Até lá, não use nenhum número além de "desde 2019".
+Não use os números, certificações ou endereço da Santos & Portela Licitações como se fossem do consórcio.
 
 ## 5. Regras que não podem ser quebradas
 - **Nunca prometer contemplação** nem prazo. A contemplação acontece por sorteio ou lance nas assembleias.
