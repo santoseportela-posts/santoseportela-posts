@@ -33,5 +33,23 @@
     "media_id": "18351930487285911",
     "status": "publicado",
     "tentativas": 1
+  },
+  {
+    "data": "2026-12-05",
+    "horario": "12h00",
+    "dia_semana": "sábado",
+    "formato": "Story",
+    "angulo": "I",
+    "funcionalidade": "Envios pré-analisados às 7h e 14h + prazo maior para decidir (Painel do cliente)",
+    "headline": "Quem decide na véspera, disputa no escuro.",
+    "mecanismo": "consequência / contraste",
+    "estrutura": "'Quem X, Y' com consequência em itálico + sub de prova e chamada",
+    "fundo": "claro",
+    "arcos": "trio",
+    "arquivo": "stories/2026-12-05_1200_decide-na-vespera.jpg",
+    "media_id": "18081828641741330",
+    "status": "publicado",
+    "tentativas": 1,
+    "destaque": "pendente_cliente"
   }
 ]
