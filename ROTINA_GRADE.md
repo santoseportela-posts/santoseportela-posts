@@ -1,5 +1,7 @@
 # Grade de publicação: 4 horários por dia, rodízio de formatos (desde 05/12/2026)
 
+> **Separação (05/12/2026):** esta rotina é só do @_santoseportelalicitacoes (Windsor.ai). Nunca leia, use ou publique nada da pasta `consorcio/`, nunca use o Supermetrics nem a conta 17841478458546998 (@santoseportelaconsorcio). Antes de cada push, `git pull --rebase origin main`.
+
 Perfil: @_santoseportelalicitacoes (Windsor.ai, connector `instagram`, account `17841467778795999`).
 Definida pelo cliente em 04/12/2026. **Substitui** as rotinas das 8h (ROTINA.md), das 12h30 (ROTINA_1230.md)
 e das 17h (ROTINA_REFAZER.md, pausada). Publicação **automática, sem aprovação**, todos os dias, de segunda a domingo.
