@@ -8,7 +8,23 @@
     "arquivo": "consorcio/posts/2026-12-05_aluguel.jpg",
     "media_id": "18006746187034702",
     "permalink": "https://www.instagram.com/p/DgjPACgiGce/",
+    "status": "excluido_pelo_cliente",
+    "observacao": "post de teste autorizado pelo cliente, via Supermetrics (account 17841478458546998); excluído pelo cliente em 05/12 (logo antiga)"
+  },
+  {
+    "data": "2026-12-05",
+    "horario": "00h15",
+    "formato": "Estático",
+    "angulo": "A",
+    "persona": "família no aluguel",
+    "categoria": "Imóveis",
+    "headline": "Seu aluguel já pagou a casa de alguém. Quando vai pagar a sua?",
+    "fundo": "claro",
+    "arcos": "ancora",
+    "arquivo": "consorcio/posts/2026-12-05_aluguel-v2.jpg",
+    "media_id": "18105070583541608",
+    "permalink": "https://www.instagram.com/p/DgjSfbBCEkd/",
     "status": "publicado",
-    "observacao": "post de teste autorizado pelo cliente, via Supermetrics (account 17841478458546998)"
+    "observacao": "post modelo republicado a pedido do cliente (logo e azul esverdeado novos)"
   }
 ]
