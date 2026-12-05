@@ -110,7 +110,10 @@ nos stories) e `../../kit/arcos.js`.
 ## 8. Publicação (Supermetrics)
 1. Commit/push dos arquivos (com `git pull --rebase` antes) e espere 60 s. URLs: `https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/...`
 2. **Dry run:** a mesma chamada com `validate_only: true`. Corrija o que ela apontar.
-3. Publique sem `validate_only`:
+3. **Não use `publish_at` (agendamento do Supermetrics).** Em 05/12/2026 o agendamento ficou "overdue" e não saiu no
+   horário. Em vez disso: com a peça pronta e o dry run aprovado, **espere até o horário da grade** (06h45, 12h00, 18h00 ou
+   21h30; `sleep` em blocos de até 100 s, conferindo o relógio de America/Sao_Paulo) e **publique na hora**, sem `publish_at`.
+   Publique sem `validate_only`:
    - Estático: `content_type: IMAGE`, `media_url`, `caption`, `alt_text`.
    - Carrossel: `content_type: CAROUSEL`, `media_urls` (na ordem), `caption`.
    - Reels: `content_type: VIDEO`, `media_url` do MP4, `caption`, `platform_options: {"share_to_feed": true, "cover_url": "<url do _capa.jpg>"}`.
