@@ -11,20 +11,33 @@ As regras técnicas das rotinas antigas continuam valendo: visual, kit, fatos, Q
 "Reels" do ROTINA_1230.md, incluindo `cover_url`), carrossel (técnica de slides do ROTINA_1230.md),
 tecnologia própria (SISTEMA.md), hashtags (HASHTAGS.md) e o protocolo PUBLICACAO.md.
 
-## 1. Rodízio (formato de cada horário em cada dia da semana)
+## 1. Grade (nova, pedido do cliente em 06/12/2026): 10 publicações por dia, de segunda a domingo
 
-| Dia | 6h45 | 12h00 | 18h00 | 21h30 |
-|---|---|---|---|---|
-| Segunda | Story | Carrossel | Reels | Estático |
-| Terça | Estático | Story | Carrossel | Reels |
-| Quarta | Reels | Estático | Story | Carrossel |
-| Quinta | Carrossel | Reels | Estático | Story |
-| Sexta | Story | Carrossel | Reels | Estático |
-| Sábado | Estático | Story | Carrossel | Reels |
-| Domingo | Reels | Estático | Story | Carrossel |
+**Janelas (Reels + story):** em cada janela sai **1 Reels** e, 20 min depois, **1 story** que chama para esse Reels
+(ex.: "Saiu vídeo novo no perfil: vale 30 segundos.") ou pede resposta no direct. Os dois saem da mesma ideia.
 
-Cada execução descobre o dia da semana (America/Sao_Paulo) e o seu horário, e publica **só** o formato da célula.
-Os 4 formatos saem todo dia, cada um em um horário diferente.
+| Janela | Reels | Story |
+|---|---|---|
+| Madrugada/manhã | 05h00 | 05h20 |
+| Almoço | 13h00 | 13h20 |
+| Fim do expediente | 18h00 | 18h20 |
+| Noite | 22h30 | 22h50 |
+
+**Grade fixa (carrossel + estático):** 1 de cada por dia, trocando o horário a cada dia:
+
+| Dia | 12h00 | 21h30 |
+|---|---|---|
+| Segunda | Carrossel | Estático |
+| Terça | Estático | Carrossel |
+| Quarta | Carrossel | Estático |
+| Quinta | Estático | Carrossel |
+| Sexta | Carrossel | Estático |
+| Sábado | Estático | Carrossel |
+| Domingo | Estático | Carrossel |
+
+Total: 4 Reels + 4 stories + 1 carrossel + 1 estático = 10 por dia (6 no feed). Os 4 Reels do dia **nunca** repetem ângulo,
+tema, mecanismo nem composição entre si. Horários no histórico (`horario`): "05h00", "05h20", "12h00", "13h00", "13h20",
+"18h00", "18h20", "21h30", "22h30", "22h50".
 
 ## 2. Objetivo e tom (regra principal, pedido do cliente em 04/12/2026)
 
@@ -128,7 +141,9 @@ arquivo(s), legenda?, media_id, status, tentativas, destaque? , observacao?}`.
 - Depois: status, media_id, commit/push e mensagem curta ao cliente (SendUserMessage + SendUserFile).
 
 ## 7. Horário de execução
-
-Cada tarefa agendada roda ~20 min antes do horário para a peça estar no ar no horário:
-6h25 → 6h45 · 11h40 → 12h00 · 17h40 → 18h00 · 21h10 → 21h30.
-A rede de segurança roda às 7h21, 12h21, 18h21 e 22h21 e só publica se o horário anterior não tiver entrado.
+- Tarefas das janelas (produzem Reels + story, publicam o Reels no horário, esperam e publicam o story 20 min depois):
+  4h35 → 05h00/05h20 · 12h35 → 13h00/13h20 · 17h35 → 18h00/18h20 · 22h05 → 22h30/22h50.
+- Tarefas da grade fixa: 11h40 → 12h00 · 21h10 → 21h30.
+- Publicar **no horário**: com a peça pronta e conferida, espere o horário (sleep em blocos de até 100 s) e publique.
+- Rede de segurança: 6h21 (janela das 5h) · 12h21 (12h00) · 14h21 (janela das 13h) · 19h21 (janela das 18h) ·
+  22h21 (21h30) · 23h21 (janela das 22h30). Só publica o que não entrou.
