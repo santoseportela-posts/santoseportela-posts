@@ -1,0 +1,73 @@
+# Produção em lote + publicação leve (desde 07/12/2026)
+
+Pedido do cliente em 06/12/2026: manter o volume de publicações, mas gastar no máximo cerca de 40% do limite semanal
+do Claude (somando sistema, CRM e conversas) e **garantir que toda publicação saia no horário**.
+Vale para @_santoseportelalicitacoes (Windsor.ai) e @santoseportelaconsorcio (Supermetrics). As regras de conteúdo,
+visual, tom e fatos continuam nas rotinas de cada perfil (ROTINA_GRADE.md e consorcio/ROTINA_CONSORCIO.md);
+este arquivo só muda **quando** as peças são criadas e **como** são publicadas.
+
+## 1. Fluxo do dia
+1. **Produção (madrugada, modelo forte):** cria TODAS as peças do dia, confere e grava cada uma pronta na fila do dia.
+   - 00h20 · Licitações A: janela 05h00/05h20, peça das 12h00, janela 13h00/13h20.
+   - 01h25 · Licitações B: janela 18h00/18h20, peça das 21h30, janela 22h30/22h50.
+   - 02h30 · Consórcio: 06h45, 12h00, 18h00 e 21h30 (rodízio do consorcio/ROTINA_CONSORCIO.md).
+   - 03h45 · Conferência da produção: confere as duas filas do dia; o que faltar ou estiver com defeito, produz agora.
+2. **Publicação (nos horários, modelo leve):** a tarefa do horário só pega a peça pronta na fila, espera o minuto exato
+   e publica. Não cria nem altera conteúdo.
+3. **Rede de segurança (de hora em hora, :36, das 5h às 23h, modelo leve):** confere tudo que já devia ter saído no dia
+   e publica na hora o que faltou (com a peça pronta da fila; se a peça não existir, faz um estático simples, seção 5).
+
+## 2. Filas
+- Licitações: `fila/licitacoes/AAAA-MM-DD.json` · Consórcio: `consorcio/fila/AAAA-MM-DD.json` (separadas sempre).
+- Cada arquivo é uma lista; um item por publicação:
+```json
+{ "perfil": "licitacoes", "horario": "05h00", "formato": "reels",
+  "arquivos": ["https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-07_x.mp4"],
+  "cover_url": "https://raw.githubusercontent.com/.../reels/2026-12-07_x_capa.jpg",
+  "legenda": "texto completo da legenda (vazio em story)", "alt_text": "...",
+  "headline": "...", "angulo": "A", "conferido": true,
+  "status": "pronto", "media_id": "", "permalink": "", "tentativas": 0, "publicado_em": "", "erro": "" }
+```
+- `formato`: `reels` | `story` | `carrossel` | `estatico`. `arquivos`: URLs públicas (raw.githubusercontent.com, branch main)
+  já commitadas; carrossel = várias URLs na ordem; story/estático = 1 URL; reels = 1 MP4 + `cover_url`.
+- `status`: `pronto` → `publicando` → `publicado` (ou `falhou` com `erro`).
+- A produção só grava `status: "pronto"` com `conferido: true` depois de ABRIR e conferir a imagem/quadros e de
+  confirmar que cada URL responde (curl -I com 200 depois do push; espere 60 s após o push).
+
+## 3. Publicação (tarefa do horário)
+Para cada perfil, pegue os itens da fila de hoje cujo `horario` está entre agora e os próximos 10 minutos e com
+`status` `pronto`:
+1. Marque `publicando` (commit/push com `git pull --rebase` antes).
+2. Espere até o minuto exato do `horario` (sleep em blocos de até 100 s, relógio de America/Sao_Paulo).
+3. Publique:
+   - **Licitações (Windsor.ai, connector `instagram`, account `17841467778795999`):** reels → `create_video_post`
+     {video_url, caption, share_to_feed: true, cover_url}; story → `create_story` {image_url}; carrossel →
+     `create_carousel_post` {image_urls, caption}; estático → `create_image_post` {image_url, caption, alt_text}.
+   - **Consórcio (Supermetrics `manage_social_media`, ds_id `IGI`, account_id `17841478458546998`), sem `publish_at`:**
+     reels → content_type VIDEO, media_url, caption, platform_options {share_to_feed: true, cover_url} e acompanhe o
+     job com `status` (job_id, wait_seconds); story → STORY, media_url; carrossel → CAROUSEL, media_urls, caption;
+     estático → IMAGE, media_url, caption, alt_text.
+4. **Erro ou sem resposta:** antes de tentar de novo, confira se não entrou (Windsor `get_data` last_1dT com
+   media_id/media_caption/media_type; Supermetrics `status`). Se não entrou, tente de novo em 2 min; até 3 tentativas.
+5. Grave `status`, `media_id`, `permalink`, `publicado_em`, `tentativas` na fila **e** acrescente a entrada no histórico
+   do perfil (`grade/historico.json` ou `consorcio/historico.json`). Commit/push.
+6. Story publicado: PushNotification "Story HHhMM (perfil) no ar: fixe no destaque se for um dos melhores do dia".
+7. Falhou 3 vezes: `status: "falhou"` com `erro`, PushNotification "NÃO PUBLICADO (perfil HHhMM):" e deixe para a rede.
+8. Mensagem ao cliente: uma por execução, curta: perfil, horário, formato, headline e link.
+Item ausente na fila: PushNotification "ALERTA (perfil HHhMM): peça não encontrada na fila" e encerre (a rede resolve).
+
+## 4. Rede de segurança (de hora em hora)
+Confira nas duas filas de hoje todo item com `horario` já passado há mais de 5 minutos:
+- `publicado`: nada a fazer. `publicando` há mais de 15 min, `pronto` ou `falhou`: confira se entrou (seção 3, passo 4);
+  se entrou, só registre; se não, publique na hora (seção 3) e registre com `observacao: "publicado pela rede de segurança"`.
+- Item que deveria existir pela grade e não existe na fila: seção 5.
+Tudo certo: encerre em silêncio.
+
+## 5. Plano B (peça ausente)
+Só a rede de segurança e a conferência das 03h45 usam: produza um **estático** simples (ou story, se o horário era de
+story) no padrão do perfil, com uma das frases-assinatura e um fato oficial, confira a imagem e publique. Nunca deixe o
+horário vazio.
+
+## 6. Separação (inalterada)
+Licitações: só Windsor.ai e só arquivos fora de `consorcio/`. Consórcio: só Supermetrics e só arquivos em `consorcio/`.
+Antes de todo push: `git pull --rebase origin main`.

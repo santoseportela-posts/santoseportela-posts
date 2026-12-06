@@ -1,5 +1,7 @@
 # Rotina do Instagram @santoseportelaconsorcio (Santos & Portela Consórcio)
 
+> **Desde 07/12/2026:** as peças do consórcio são criadas de madrugada e publicadas por tarefas leves nos horários. Veja `PRODUCAO_PUBLICACAO.md` na raiz (prevalece sobre a seção 8 no que diz respeito a quando criar e como publicar). Fila: `consorcio/fila/AAAA-MM-DD.json`.
+
 Definida pelo cliente em 04 e 05/12/2026. Publicação **automática, sem aprovação**, todos os dias, de segunda a domingo.
 Esta rotina é **separada** da rotina de licitações. Siga a seção 1 sempre.
 
