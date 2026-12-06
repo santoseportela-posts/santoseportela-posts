@@ -1,0 +1,36 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Investidor, pense nisso",
+   "linhas": [
+    "Dinheiro parado",
+    "não constrói",
+    "patrimônio."
+   ],
+   "em": "Ele só espera.",
+   "dur": 4.6
+  },
+  {
+   "linhas": [
+    "No consórcio,",
+    "a parcela planejada",
+    "vira carta de crédito,",
+    "sem juros."
+   ],
+   "em": "E a carta vira imóvel, renda e patrimônio.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Desde 2019,",
+    "com consultor dedicado",
+    "até a carta na mão."
+   ],
+   "em": "Peça a sua simulação.",
+   "sub": "Comente SIMULAR",
+   "dur": 4.6
+  }
+ ],
+ "final_dur": 2.6
+}
