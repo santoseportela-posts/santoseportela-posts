@@ -76,5 +76,25 @@
     "media_id": "18360728278218221",
     "status": "publicado",
     "tentativas": 1
+  },
+  {
+    "data": "2026-12-05",
+    "horario": "21h30",
+    "dia_semana": "sábado",
+    "formato": "Reels",
+    "angulo": "E",
+    "headline": "Sua empresa troca de estratégia a cada edital perdido? Método não recomeça do zero.",
+    "fundo": "claro",
+    "arcos": "reels padrão (canto inferior direito)",
+    "arquivo": [
+      "reels/2026-12-05_metodo-10-anos.mp4",
+      "reels/2026-12-05_metodo-10-anos_capa.jpg"
+    ],
+    "legenda": "Sua empresa troca de estratégia a cada licitação perdida? Cada edital vira um recomeço: outro documento, outro preço, outra aposta.\n\nMétodo não recomeça do zero. Aqui, cada cliente tem um departamento de licitações completo: estratégia para escolher onde disputar, execução do edital à sessão e segurança técnica e jurídica, com um Key Account dedicado do primeiro edital à gestão do contrato.\n\nÉ por isso que 36 clientes estão com a gente há mais de 10 anos: 31% da nossa carteira. São 17 anos no mercado público, atendendo empresas em todo o Brasil.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#gestaoempresarial #donodeempresa #empresasbrasileiras #contratospublicos #receitaprevisivel",
+    "media_id": "18080222144771942",
+    "status": "publicado",
+    "tentativas": 1,
+    "mecanismo": "pergunta provocativa + dado comprovado",
+    "estrutura": "pergunta sobre o recomeço + afirmação em itálico; cena 2 com número oficial (36 clientes/31%)"
   }
 ]
