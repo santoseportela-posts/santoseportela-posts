@@ -1,0 +1,17 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": ["Licitação", "não admite", "improviso."],
+   "em": "Sua empresa ainda disputa no improviso?",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Estratégia,", "execução e", "segurança jurídica", "em cada etapa,"],
+   "em": "há 17 anos.",
+   "sub": "Impugnações, recursos e contrarrazões com assessoria especializada.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
