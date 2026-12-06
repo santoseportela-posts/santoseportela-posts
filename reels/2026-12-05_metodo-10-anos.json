@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Sua empresa troca",
+    "de estratégia",
+    "a cada edital",
+    "perdido?"
+   ],
+   "em": "Método não recomeça do zero.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "36 clientes",
+    "estão com a gente",
+    "há mais de",
+    "10 anos."
+   ],
+   "em": "31% da nossa carteira.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
