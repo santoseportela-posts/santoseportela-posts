@@ -155,5 +155,22 @@
     "media_id": "18135783553687713",
     "status": "publicado",
     "tentativas": 1
+  },
+  {
+    "data": "2026-12-06",
+    "horario": "18h20",
+    "dia_semana": "domingo",
+    "formato": "Story",
+    "angulo": "G",
+    "headline": "No improviso, quem paga é o contrato.",
+    "fundo": "claro",
+    "arcos": "coluna",
+    "arquivo": "stories/2026-12-06_1820_improviso.jpg",
+    "estrutura": "'No X, quem paga é Y' com consequência em itálico + sub chamando para o Reels e o WhatsApp",
+    "mecanismo": "consequência",
+    "media_id": "17998821045025348",
+    "status": "publicado",
+    "tentativas": 1,
+    "destaque": "pendente_cliente"
   }
 ]
