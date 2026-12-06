@@ -1,0 +1,17 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": ["Um contrato", "inteiro pode cair", "por um papel", "vencido."],
+   "em": "Aqui, papel vencido não chega à sessão.",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Nossa equipe", "cruza cada edital", "com os documentos", "válidos"],
+   "em": "na data da sessão.",
+   "sub": "Alertas de vencimento com 10, 5 e 2 dias.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
