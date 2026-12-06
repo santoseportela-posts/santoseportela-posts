@@ -26,7 +26,7 @@
     "tipo": "carteira",
     "contrato_desde": "2026",
     "origem": "[POST NOVO CLIENTE LOTE] 04/12/2026",
-    "status": "tentando",
+    "status": "publicado",
     "ref": "NC-4",
     "segmento": "obras e construção civil",
     "local": "Paraná",
@@ -42,7 +42,8 @@
     "arcos": "diagonal",
     "arquivo": "novos-clientes/2026-12-06_nc-4.jpg",
     "legenda": "Construtora no Paraná? Em 2026, uma empresa de obras e construção civil do estado passou a disputar licitações com o departamento de licitações completo da Santos & Portela.\n\nObra pública é demanda constante de prefeituras, estados e órgãos federais em todo o Brasil. O contrato fica com quem chega preparado à sessão, não com quem tenta sozinho entre uma obra e outra.\n\nEla agora faz parte de uma carteira de mais de 115 clientes ativos, atendidos por quem já soma mais de R$ 9,8 bilhões em licitações ganhas.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#construcaocivil #empresarios #empresasbrasileiras #contratospublicos #estrategiaempresarial",
-    "tentativas": 0
+    "tentativas": 1,
+    "media_id": "18107945867675943"
   },
   {
     "tipo": "carteira",
