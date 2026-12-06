@@ -95,5 +95,30 @@
     "status": "publicado",
     "tentativas": 2,
     "observacao": "agendamento do Supermetrics (scheduled_id 63164) atrasou (overdue); cancelado e publicado na hora às 18h06"
+  },
+  {
+    "data": "2026-12-05",
+    "horario": "21h30",
+    "dia_semana": "sábado",
+    "formato": "Reels",
+    "angulo": "C",
+    "persona": "investidor",
+    "categoria": "Alavancagem",
+    "mecanismo": "paradoxo (dinheiro parado x patrimônio)",
+    "estrutura": "afirmação curta + personificação em itálico",
+    "headline": "Dinheiro parado não constrói patrimônio. Ele só espera.",
+    "fundo": "claro",
+    "arcos": "canto (padrão do reels.html)",
+    "arquivo": [
+      "consorcio/reels/2026-12-05_dinheiro-parado.mp4",
+      "consorcio/reels/2026-12-05_dinheiro-parado_capa.jpg",
+      "consorcio/reels/2026-12-05_dinheiro-parado.json"
+    ],
+    "legenda": "Dinheiro parado não constrói patrimônio. Ele só espera. [...] Comente SIMULAR ou chame no direct que um consultor monta a sua simulação. #consorcio #investimento #planejamentofinanceiro #consorciodeimoveis #santoseportelaconsorcio",
+    "media_id": "18108207266198337",
+    "permalink": "https://www.instagram.com/reel/DglknoNxpt3/",
+    "status": "publicado",
+    "tentativas": 1,
+    "observacao": "raw.githubusercontent serve MP4 como application/octet-stream (recusado pelo Supermetrics); vídeo publicado pelo cdn.jsdelivr.net/gh/...@<commit>, capa pelo raw"
   }
 ]
