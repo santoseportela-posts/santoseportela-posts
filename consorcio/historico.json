@@ -120,5 +120,30 @@
     "status": "publicado",
     "tentativas": 1,
     "observacao": "raw.githubusercontent serve MP4 como application/octet-stream (recusado pelo Supermetrics); vídeo publicado pelo cdn.jsdelivr.net/gh/...@<commit>, capa pelo raw"
+  },
+  {
+    "data": "2026-12-06",
+    "horario": "06h45",
+    "dia_semana": "domingo",
+    "formato": "Reels",
+    "angulo": "K",
+    "persona": "família no aluguel",
+    "categoria": "Imóveis",
+    "mecanismo": "comparação (aritmética do tempo: 60 aluguéis x 60 parcelas)",
+    "estrutura": "projeção no futuro + alternativa em itálico (pergunta)",
+    "headline": "Daqui a 5 anos, você quer ter pago 60 aluguéis ou 60 parcelas de um plano para a sua casa?",
+    "fundo": "escuro",
+    "arcos": "canto (padrão do reels.html)",
+    "arquivo": [
+      "consorcio/reels/2026-12-06_60-alugueis.mp4",
+      "consorcio/reels/2026-12-06_60-alugueis_capa.jpg",
+      "consorcio/reels/2026-12-06_60-alugueis.json"
+    ],
+    "legenda": "Faça a conta: em 5 anos, são 60 aluguéis pagos. [...] Desde 2019, mais de 1.000 contemplados em todo o Brasil. Comente SIMULAR ou chame no direct que um consultor monta a sua simulação. #consorciodeimoveis #casapropria #consorcio #santoseportelaconsorcio",
+    "media_id": "18361958737168607",
+    "permalink": "https://www.instagram.com/reel/DgmkCOtIylh/",
+    "status": "publicado",
+    "tentativas": 1,
+    "observacao": "vídeo pelo cdn.jsdelivr.net/gh/...@eeeef1e, capa pelo raw; publicado às 06h45 sem publish_at"
   }
 ]
