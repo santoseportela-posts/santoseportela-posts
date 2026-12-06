@@ -1,0 +1,37 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Ainda no aluguel?",
+   "linhas": [
+    "Daqui a 5 anos,",
+    "você quer ter pago",
+    "60 aluguéis"
+   ],
+   "em": "ou 60 parcelas de um plano para a sua casa?",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Consórcio é",
+    "planejar sem juros:",
+    "você escolhe",
+    "crédito e prazo."
+   ],
+   "em": "O aluguel não te dá essa escolha.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Desde 2019,",
+    "mais de 1.000",
+    "contemplados",
+    "em todo o Brasil."
+   ],
+   "em": "Quem planeja com quem entende chega antes.",
+   "sub": "Comente SIMULAR",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
