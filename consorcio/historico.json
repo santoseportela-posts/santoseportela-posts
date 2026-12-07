@@ -187,5 +187,32 @@
     "status": "publicado",
     "tentativas": 2,
     "obs": "1ª tentativa às 18h00 falhou (erro 2207006 do Instagram, nada publicado); 2ª saiu às 18h00."
+  },
+  {
+    "data": "2026-12-06",
+    "horario": "21h30",
+    "dia_semana": "domingo",
+    "formato": "Carrossel",
+    "angulo": "E",
+    "persona": "quem quer caminhão (empresário com frota que cresce com contratos)",
+    "categoria": "Caminhões",
+    "mecanismo": "contraste (contrato chegou x frota não acompanha)",
+    "estrutura": "duas frases curtas, a segunda em itálico com negação final ('ainda não')",
+    "headline": "O contrato novo chegou. O caminhão para atender, ainda não.",
+    "fundo": "escuro (capa), alternando claro/escuro",
+    "arcos": "diagonal, canto, coluna, diagonal, canto, coluna",
+    "arquivos": [
+      "consorcio/carrosseis/2026-12-06_frota-contrato/01.jpg",
+      "consorcio/carrosseis/2026-12-06_frota-contrato/02.jpg",
+      "consorcio/carrosseis/2026-12-06_frota-contrato/03.jpg",
+      "consorcio/carrosseis/2026-12-06_frota-contrato/04.jpg",
+      "consorcio/carrosseis/2026-12-06_frota-contrato/05.jpg",
+      "consorcio/carrosseis/2026-12-06_frota-contrato/06.jpg"
+    ],
+    "legenda": "Fechar um contrato novo é a parte boa. Descobrir que a frota não acompanha é a parte que tira o sono. [...] Há 7 anos realizando conquistas em todo o Brasil. Comente SIMULAR ou chame no direct que um consultor monta a sua simulação. #consorciodecaminhoes #consorcio #planejamentofinanceiro #santoseportelaconsorcio",
+    "media_id": "18363111985221052",
+    "permalink": "https://www.instagram.com/p/DgoJXc5jMPM/",
+    "status": "publicado",
+    "tentativas": 1
   }
 ]
