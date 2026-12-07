@@ -172,5 +172,30 @@
     "status": "publicado",
     "tentativas": 1,
     "destaque": "pendente_cliente"
+  },
+  {
+    "data": "2026-12-06",
+    "horario": "21h30",
+    "dia_semana": "domingo",
+    "formato": "Carrossel",
+    "angulo": "B",
+    "headline": "Sua empresa tem vendas, financeiro e jurídico. Quem cuida das licitações?",
+    "mecanismo": "pergunta provocativa + contraste",
+    "estrutura": "constatação sobre a estrutura da empresa + pergunta em itálico; slides de prova com um número oficial cada",
+    "fundo": "escuro",
+    "arcos": "diagonal (capa); ancora, canto, s, diagonal, ancora, canto",
+    "arquivo": [
+      "carrosseis/2026-12-06_quem-cuida-das-licitacoes/01.jpg",
+      "carrosseis/2026-12-06_quem-cuida-das-licitacoes/02.jpg",
+      "carrosseis/2026-12-06_quem-cuida-das-licitacoes/03.jpg",
+      "carrosseis/2026-12-06_quem-cuida-das-licitacoes/04.jpg",
+      "carrosseis/2026-12-06_quem-cuida-das-licitacoes/05.jpg",
+      "carrosseis/2026-12-06_quem-cuida-das-licitacoes/06.jpg",
+      "carrosseis/2026-12-06_quem-cuida-das-licitacoes/07.jpg"
+    ],
+    "legenda": "Sua empresa tem gente cuidando de vendas, do financeiro e do jurídico. E as licitações, quem cuida?\n\nQuando a resposta é “quem tiver tempo”, o edital passa, o prazo aperta e o contrato fica na mesa. Aqui, sua empresa ganha um departamento de licitações completo: captação em todo o Brasil, propostas, sessões, recursos e gestão do contrato, com um Key Account dedicado e apoio técnico e jurídico.\n\nSão R$ 9,8 bilhões+ em licitações ganhas e 115+ clientes ativos. 36 deles estão com a gente há mais de 10 anos.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#gestaoempresarial #pme #novosmercados #contratospublicos #faturamento",
+    "media_id": "18149690335607894",
+    "status": "publicado",
+    "tentativas": 1
   }
 ]
