@@ -248,5 +248,21 @@
   "media_id": "18138075580741954",
   "status": "publicado",
   "tentativas": 1
+ },
+ {
+  "data": "2026-12-07",
+  "horario": "05h20",
+  "dia_semana": "segunda",
+  "formato": "Story",
+  "angulo": "I",
+  "headline": "“E aquela licitação, como ficou?” Aqui, a resposta está no painel.",
+  "mecanismo": "recorte cotidiano / contraste",
+  "estrutura": "pergunta entre aspas do dia a dia + resposta 'Aqui,' em itálico; sub chamando para o Reels e para responder",
+  "fundo": "escuro",
+  "arcos": "canto",
+  "arquivo": "stories/2026-12-07_0520_e-aquela-licitacao.jpg",
+  "media_id": "17888737977625913",
+  "status": "publicado",
+  "tentativas": 1
  }
 ]
