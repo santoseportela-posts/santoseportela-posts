@@ -1,0 +1,17 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": ["Mais de 115", "empresas já não", "disputam licitação", "sozinhas."],
+   "em": "A sua ainda disputa?",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Para elas, somos", "o departamento", "de licitações", "completo,"],
+   "em": "com Key Account dedicado.",
+   "sub": "Do primeiro edital à gestão do contrato, em todo o Brasil.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}

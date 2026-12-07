@@ -1,0 +1,27 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Ainda acha que",
+    "licitação é",
+    "coisa de quem",
+    "tem contato?"
+   ],
+   "em": "Nós treinamos o outro lado.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "123 órgãos públicos",
+    "já foram treinados",
+    "e assessorados",
+    "pela nossa equipe."
+   ],
+   "em": "Método, não contato.",
+   "sub": "Nosso fundador, Paulo Portela, preside a ABPL.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
