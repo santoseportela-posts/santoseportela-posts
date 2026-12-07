@@ -217,5 +217,22 @@
     "media_id": "18031366070697458",
     "status": "publicado",
     "tentativas": 1
+  },
+  {
+    "data": "2026-12-06",
+    "horario": "22h50",
+    "dia_semana": "domingo",
+    "formato": "Story",
+    "angulo": "A",
+    "headline": "Tem R$ 1 trilhão na mesa. Sua empresa já se sentou?",
+    "mecanismo": "metáfora / pergunta",
+    "estrutura": "metáfora da mesa + pergunta em itálico; sub chamando para o Reels e o WhatsApp, com fonte",
+    "fundo": "escuro",
+    "arcos": "ancora",
+    "arquivo": "stories/2026-12-06_2250_trilhao-na-mesa.jpg",
+    "media_id": "18131717074917572",
+    "status": "publicado",
+    "tentativas": 1,
+    "destaque": "pendente_cliente"
   }
 ]
