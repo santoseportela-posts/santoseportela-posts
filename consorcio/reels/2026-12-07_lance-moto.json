@@ -1,0 +1,36 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Sua moto pelo consórcio",
+   "linhas": [
+    "Lance não",
+    "é chute."
+   ],
+   "em": "É estratégia, feita com quem entende.",
+   "dur": 4.6
+  },
+  {
+   "linhas": [
+    "A contemplação",
+    "vem por sorteio",
+    "ou por lance",
+    "nas assembleias."
+   ],
+   "em": "Um consultor te ajuda a planejar o seu lance.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Sem promessa",
+    "de data. Com plano,",
+    "sem juros e com",
+    "consultor dedicado."
+   ],
+   "em": "Desde 2019, +1.000 contemplados.",
+   "sub": "Comente SIMULAR",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
