@@ -1,0 +1,17 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": ["Sua empresa", "sabe dizer agora", "onde está cada", "licitação dela?"],
+   "em": "Nossos clientes sabem.",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Cada disputa", "acompanhada", "fase a fase,", "no painel do cliente,"],
+   "em": "da abertura à homologação.",
+   "sub": "Sistema próprio, com Key Account dedicado.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}

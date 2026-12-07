@@ -1,0 +1,17 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": ["Sua empresa", "entregaria seus", "documentos a", "qualquer um?"],
+   "em": "Nós somos certificados para isso.",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["ISO 9001", "e ISO 27001,", "pela SGS:", "qualidade e"],
+   "em": "segurança da informação.",
+   "sub": "Departamento de licitações completo há 17 anos.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
