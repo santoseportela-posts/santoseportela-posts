@@ -49,7 +49,7 @@
     "tipo": "carteira",
     "contrato_desde": "2026",
     "origem": "[POST NOVO CLIENTE LOTE] 04/12/2026",
-    "status": "tentando",
+    "status": "publicado",
     "ref": "NC-8",
     "segmento": "saúde (exames de imagem odontológicos e radiológicos)",
     "local": "Rio de Janeiro/RJ",
@@ -65,7 +65,8 @@
     "arcos": "canto",
     "arquivo": "novos-clientes/2026-12-07_nc-8.jpg",
     "legenda": "Uma empresa de exames de imagem odontológicos e radiológicos do Rio de Janeiro/RJ trouxe as licitações para a Santos & Portela em 2026. A equipe dela segue focada no que faz de melhor; o edital ficou com quem vive disso.\n\nExame de imagem é compra recorrente de prefeituras, estados e órgãos de saúde. Quem tenta disputar isso no intervalo entre um paciente e outro costuma tropeçar em prazo, documento ou preço.\n\nNo painel de cada cliente, as oportunidades chegam pré-analisadas e resumidas pelos nossos especialistas, com auxílio da IA: órgão, valor, prazos e documentos fora do padrão, sem precisar ler centenas de páginas.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#saude #pme #novosmercados #vendasparaogoverno #gestaoderisco",
-    "tentativas": 0
+    "tentativas": 1,
+    "media_id": "18124822252992136"
   },
   {
     "tipo": "carteira",
