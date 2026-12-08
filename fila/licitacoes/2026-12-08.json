@@ -21,7 +21,8 @@
   "fundo": "claro",
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "pergunta provocativa + contraste",
-  "estrutura": "pergunta sobre preço sem leitura completa + resposta 'Aqui, isso não acontece.' em itálico; cena 2 com o Analista de Editais assistido por IA + especialista que confere"
+  "estrutura": "pergunta sobre preço sem leitura completa + resposta 'Aqui, isso não acontece.' em itálico; cena 2 com o Analista de Editais assistido por IA + especialista que confere",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -44,7 +45,8 @@
   "fundo": "escuro",
   "arcos": "diagonal",
   "mecanismo": "afirmação / ordem das coisas",
-  "estrutura": "'Antes do X, vem Y' + prova em itálico; sub chamando para o Reels e para responder"
+  "estrutura": "'Antes do X, vem Y' + prova em itálico; sub chamando para o Reels e para responder",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -68,7 +70,8 @@
   "arcos": "trio",
   "mecanismo": "recorte cotidiano / pergunta",
   "estrutura": "cena cotidiana do serviço público + 'Alguém fatura com isso.' + pergunta em itálico; sub com 17 anos",
-  "segmento": "Limpeza"
+  "segmento": "Limpeza",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -92,7 +95,8 @@
   "fundo": "escuro",
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "consequência / pergunta",
-  "estrutura": "constatação diária do mercado + pergunta 'deixa na mesa' em itálico; cena 2 com R$ 9,8 bi+ e 17 anos"
+  "estrutura": "constatação diária do mercado + pergunta 'deixa na mesa' em itálico; cena 2 com R$ 9,8 bi+ e 17 anos",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -115,6 +119,7 @@
   "fundo": "claro",
   "arcos": "canto",
   "mecanismo": "metáfora / pergunta",
-  "estrutura": "definição metafórica 'X é dinheiro procurando Y' + pergunta em itálico; sub chamando para o Reels e o WhatsApp"
+  "estrutura": "definição metafórica 'X é dinheiro procurando Y' + pergunta em itálico; sub chamando para o Reels e o WhatsApp",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  }
 ]
