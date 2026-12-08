@@ -144,7 +144,8 @@
   "fundo": "escuro",
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "paradoxo / espelho",
-  "estrutura": "frase-espelho 'tempo que sobra → o que sobra' com 2ª parte em itálico; cena 2 com o departamento completo e Key Account"
+  "estrutura": "frase-espelho 'tempo que sobra → o que sobra' com 2ª parte em itálico; cena 2 com o departamento completo e Key Account",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -167,7 +168,8 @@
   "fundo": "claro",
   "arcos": "s",
   "mecanismo": "contraste / pergunta no direct",
-  "estrutura": "negação + afirmação em itálico; sub chamando para o Reels e pedindo resposta no direct"
+  "estrutura": "negação + afirmação em itálico; sub chamando para o Reels e pedindo resposta no direct",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -195,7 +197,8 @@
   "fundo": "escuro",
   "arcos": "diagonal, canto, ancora, trio, s, canto",
   "mecanismo": "consequência / pergunta",
-  "estrutura": "pergunta sobre a duração do contrato → custo de trocar de apoio → prova de longevidade (36 clientes/31%) → certificações → integridade → CTA"
+  "estrutura": "pergunta sobre a duração do contrato → custo de trocar de apoio → prova de longevidade (36 clientes/31%) → certificações → integridade → CTA",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -219,7 +222,8 @@
   "fundo": "claro",
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "contraste / dado comprovado",
-  "estrutura": "constatação sobre a 1ª licitação + contraste com 28 mil processos em itálico; cena 2 com 28 mil+, 17 anos e 115+ clientes"
+  "estrutura": "constatação sobre a 1ª licitação + contraste com 28 mil processos em itálico; cena 2 com 28 mil+, 17 anos e 115+ clientes",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -242,6 +246,7 @@
   "fundo": "escuro",
   "arcos": "trio",
   "mecanismo": "frase-assinatura + prova",
-  "estrutura": "frase-assinatura + prova numérica em itálico; sub chamando para o Reels e o WhatsApp"
+  "estrutura": "frase-assinatura + prova numérica em itálico; sub chamando para o Reels e o WhatsApp",
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  }
 ]
