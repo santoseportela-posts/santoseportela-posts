@@ -1,0 +1,27 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Sua empresa",
+    "dá o preço antes",
+    "de saber tudo",
+    "o que o edital exige?"
+   ],
+   "em": "Aqui, isso não acontece.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Cada edital é lido",
+    "pela nossa equipe",
+    "com auxílio da IA",
+    "e conferido"
+   ],
+   "em": "por especialista, antes do preço.",
+   "sub": "Sistema próprio, desenvolvido pela Santos & Portela.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}

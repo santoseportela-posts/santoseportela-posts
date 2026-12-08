@@ -1,0 +1,17 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": ["Todo dia,", "o governo publica", "o que quer comprar."],
+   "em": "Quanto disso sua empresa deixa na mesa?",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Com a nossa", "assessoria, já são"],
+   "em": "R$ 9,8 bilhões+ em licitações ganhas.",
+   "sub": "17 anos de mercado público, em todo o Brasil.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
