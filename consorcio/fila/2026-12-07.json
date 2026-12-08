@@ -101,11 +101,11 @@
     "fundo": "escuro",
     "arcos": "ancora",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
-    "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "status": "publicado",
+    "media_id": "18122481764056112",
+    "permalink": "https://www.instagram.com/p/DgquHs1jGE2/",
+    "tentativas": 1,
+    "publicado_em": "2026-12-07T21:30:00-03:00",
     "erro": "",
     "observacao": "conferido: imagens abertas; arquivos confirmados no main pela API do GitHub (o ambiente de produção não alcança raw.githubusercontent.com)"
   }
