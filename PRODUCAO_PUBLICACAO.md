@@ -33,6 +33,10 @@ este arquivo só muda **quando** as peças são criadas e **como** são publicad
 - `status`: `pronto` → `publicando` → `publicado` (ou `falhou` com `erro`).
 - A produção só grava `status: "pronto"` com `conferido: true` depois de ABRIR e conferir a imagem/quadros e de
   confirmar que cada URL responde (curl -I com 200 depois do push; espere 60 s após o push).
+- **Licitações (desde 08/12/2026):** cada item também precisa de `publico` (dono/CEO/fundador, empreendedor,
+  investidor ou contador parceiro) e `teste_publico: "ok"`, depois de passar nos 2 testes da seção 0 do ROTINA_GRADE.md
+  (teste do dono e teste do concorrente). A conferência das 03h45 refaz qualquer peça de licitações sem esses campos
+  ou que fale com profissional de licitação, use jargão proibido na headline ou abra a headline com "licitação".
 
 ## 3. Publicação (tarefa do horário)
 Para cada perfil, pegue os itens da fila de hoje cujo `horario` está entre agora e os próximos 10 minutos e com

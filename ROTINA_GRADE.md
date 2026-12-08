@@ -13,6 +13,38 @@ As regras técnicas das rotinas antigas continuam valendo: visual, kit, fatos, Q
 "Reels" do ROTINA_1230.md, incluindo `cover_url`), carrossel (técnica de slides do ROTINA_1230.md),
 tecnologia própria (SISTEMA.md), hashtags (HASHTAGS.md) e o protocolo PUBLICACAO.md.
 
+## 0. PÚBLICO-ALVO: REGRA Nº 1, ACIMA DE TODAS AS OUTRAS (cliente, 08/12/2026, em definitivo)
+
+O perfil vinha atraindo **assessorias, consultorias, analistas, servidores e profissionais de licitação**:
+concorrentes. Isso acaba aqui. **Cada peça é feita para quem compra a assessoria, nunca para quem trabalha com licitação.**
+
+**Para quem falamos (escolha UM por peça e registre em `publico` no histórico e na fila):**
+1. **Dono, sócio, CEO, fundador ou diretor** de empresa (CNPJ) de pequeno, médio ou grande porte que ainda não vende
+   ao governo ou quer vender mais.
+2. **Empreendedor** que está crescendo e procura um cliente novo, grande e que paga.
+3. **Investidor**: contratos públicos como receita recorrente e previsível que valoriza a empresa.
+4. **Contador / escritório de contabilidade**: **parceiro que indica** clientes (nunca tratado como aluno). Fale do
+   cliente dele crescendo com contratos públicos e da Santos & Portela como o parceiro especializado. No máximo 1 peça por dia.
+
+**Para quem NÃO falamos, nunca:** assessorias, consultorias, analistas, pregoeiros, servidores, advogados ou
+estudantes de licitação. Nada de concurso, curso, vaga, dica para profissional ou discussão técnica de lei.
+
+**Linguagem:** o tema é **vender para o governo** e **faturar com contratos públicos**, falado na língua do dono:
+faturamento, cliente, contrato, receita, margem, crescimento, risco, expansão, previsibilidade.
+- A palavra "licitação" **não abre** headline e aparece em **no máximo 1 de cada 3 headlines** do dia. No lugar:
+  "vender para o governo", "contrato com o governo", "o maior comprador do país", "mercado público".
+- Proibido em headline, story e capa de Reels: pregão, edital, habilitação, certidão, impugnação, recurso,
+  contrarrazões, homologação, ata, empenho, PNCP, Lei 14.133, modalidade, portal. Na legenda, só como
+  consequência de negócio e no máximo 1 vez.
+
+**Os 2 testes obrigatórios (antes de gravar `conferido: true`; registre `teste_publico: "ok"`):**
+1. **Teste do dono:** um dono de empresa de limpeza, obras ou TI que nunca vendeu ao governo entende a peça em
+   3 segundos e sente vontade de falar com a gente? Se não, refaça.
+2. **Teste do concorrente:** um analista de licitação ou uma assessoria salvaria, compartilharia ou aprenderia algo
+   com esta peça? **Se sim, ela está errada: refaça.** Conteúdo que ensina o ofício atrai o ofício.
+
+Se esta seção conflitar com qualquer outra regra, arquivo antigo, exemplo ou referência de gancho, **vale esta seção**.
+
 ## 1. Grade (nova, pedido do cliente em 06/12/2026): 10 publicações por dia, de segunda a domingo
 
 **Janelas (Reels + story):** em cada janela sai **1 Reels** e, 20 min depois, **1 story** que chama para esse Reels
@@ -43,7 +75,7 @@ tema, mecanismo nem composição entre si. Horários no histórico (`horario`): 
 
 ## 2. Objetivo e tom (regra principal, pedido do cliente em 04/12/2026)
 
-O conteúdo fala de licitação, mas **não é educativo**. Não é aula, não é tutorial, não é "passo a passo".
+O conteúdo fala de vender para o governo (seção 0: para o dono da empresa, nunca para o profissional de licitação) e **não é educativo**. Não é aula, não é tutorial, não é "passo a passo".
 O objetivo é **impactar e provocar o empresário para captar leads e fechar clientes**: instigá-lo a faturar mais
 com licitações **através da assessoria, da expertise, da experiência e dos resultados reais da Santos & Portela**.
 
@@ -63,7 +95,7 @@ Assunto técnico (documento, prazo, preço, habilitação) só entra como **cons
 ("o contrato que você perde por um papel"), nunca como explicação de como fazer.
 
 Referências de gancho (adapte; não repita a mesma em sequência):
-"Seu concorrente não é melhor que você. Ele só entrou antes." · "Licitação em 2026 não se ganha no Ctrl+F." ·
+"Seu concorrente não é melhor que você. Ele só entrou antes." · "Vender para o governo em 2026 não se faz no Ctrl+F." ·
 "Tem cliente que assina por até 10 anos. Ele se chama governo." · "Não falta oportunidade. Falta departamento." ·
 "Alguém fornece isso todo dia. Por que não a sua empresa?" · "R$ 9,8 bilhões já conquistados. Você ainda vai aprender sozinho?"
 
