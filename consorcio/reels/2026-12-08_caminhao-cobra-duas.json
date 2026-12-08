@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"kicker": "Seu caminhão pelo consórcio", "linhas": ["Caminhão velho", "cobra duas vezes:"], "em": "na oficina e no frete que você perde.", "dur": 4.6},
+  {"linhas": ["Trocar no", "financiamento", "é pagar juros", "por anos."], "em": "No consórcio, você planeja sem juros.", "dur": 4.8},
+  {"linhas": ["Consultor dedicado", "do primeiro contato", "até a carta", "na mão."], "em": "Há 7 anos realizando conquistas.", "sub": "Comente SIMULAR", "dur": 4.8}
+ ],
+ "final_dur": 2.6
+}
