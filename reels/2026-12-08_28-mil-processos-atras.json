@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "A primeira licitação",
+    "da sua empresa",
+    "ainda é a primeira."
+   ],
+   "em": "A nossa foi há 28 mil processos.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "28 mil+ processos",
+    "disputados em",
+    "17 anos de",
+    "mercado público."
+   ],
+   "em": "Experiência que entra junto com a sua empresa.",
+   "sub": "Em todo o Brasil, ao lado de 115+ clientes ativos.",
+   "dur": 5.0
+  }
+ ],
+ "final_dur": 2.6
+}

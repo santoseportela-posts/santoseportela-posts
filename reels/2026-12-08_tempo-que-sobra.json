@@ -1,0 +1,24 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "Licitação feita",
+    "no tempo que sobra"
+   ],
+   "em": "costuma render o que sobra.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Com a gente,",
+    "sua empresa ganha",
+    "um departamento:"
+   ],
+   "em": "captação, propostas, jurídico e Key Account.",
+   "sub": "O departamento de licitações completo da sua empresa.",
+   "dur": 5.0
+  }
+ ],
+ "final_dur": 2.6
+}
