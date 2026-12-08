@@ -72,7 +72,7 @@
     "tipo": "carteira",
     "contrato_desde": "2026",
     "origem": "[POST NOVO CLIENTE LOTE] 04/12/2026",
-    "status": "publicando",
+    "status": "publicado",
     "ref": "NC-6",
     "segmento": "agência de viagens corporativas (passagens e hospedagem)",
     "local": "Curitiba/PR",
@@ -87,7 +87,9 @@
     "fundo": "escuro",
     "arcos": "ancora",
     "arquivo": "novos-clientes/2026-12-08_nc-6.jpg",
-    "legenda": "Em Curitiba/PR, uma agência de viagens corporativas entrou para a Santos & Portela em 2026 e passou a receber as licitações de passagens e hospedagem de todo o Brasil já filtradas pelo perfil dela e resumidas pela nossa equipe.\n\nÓrgãos públicos compram passagem aérea e hotel o ano inteiro. Quem ainda abre edital por edital, página por página, gasta na leitura o tempo que deveria estar na proposta.\n\nDo outro lado do balcão, já treinamos e assessoramos 123 órgãos públicos. Conhecemos o edital pelos dois lados.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#viagenscorporativas #gestaoempresarial #expansaodenegocios #vendasparaogoverno #faturamento"
+    "legenda": "Em Curitiba/PR, uma agência de viagens corporativas entrou para a Santos & Portela em 2026 e passou a receber as licitações de passagens e hospedagem de todo o Brasil já filtradas pelo perfil dela e resumidas pela nossa equipe.\n\nÓrgãos públicos compram passagem aérea e hotel o ano inteiro. Quem ainda abre edital por edital, página por página, gasta na leitura o tempo que deveria estar na proposta.\n\nDo outro lado do balcão, já treinamos e assessoramos 123 órgãos públicos. Conhecemos o edital pelos dois lados.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#viagenscorporativas #gestaoempresarial #expansaodenegocios #vendasparaogoverno #faturamento",
+    "media_id": "18186488836437997",
+    "tentativas": 1
   },
   {
     "tipo": "carteira",
