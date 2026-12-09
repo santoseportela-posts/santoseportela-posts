@@ -323,5 +323,32 @@
       "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-08_caminhao-cobra-duas.mp4"
     ],
     "data": "2026-12-08"
+  },
+  {
+    "perfil": "consorcio",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18158515192537240",
+    "permalink": "https://www.instagram.com/reel/DguSrU0Bebu/",
+    "tentativas": 3,
+    "publicado_em": "2026-12-09T06:48:22-03:00",
+    "erro": "",
+    "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-09_casa-pequena_capa.jpg",
+    "observacao": "conferido: imagens e quadros abertos; arquivos confirmados no main pela API do GitHub com o mesmo tamanho (o ambiente de produção não alcança raw.githubusercontent.com) | 06h45: raw.githubusercontent devolveu application/octet-stream (2 recusas, nada publicado); publicado via jsDelivr, mesmo arquivo do repositório.",
+    "horario": "06h45",
+    "formato": "reels",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-09_casa-pequena.mp4"
+    ],
+    "legenda": "A casa ficou pequena. E a primeira ideia de muita gente é assinar um financiamento e deixar os juros decidirem quanto o imóvel novo vai custar de verdade.\n\nNo consórcio, a conta é outra: sem juros, com crédito e prazo escolhidos para o seu orçamento e um consultor da Santos & Portela ao seu lado do primeiro contato até a carta na mão.\n\nA contemplação acontece por sorteio ou lance nas assembleias, sem data prometida. O que a gente entrega é plano. Há 7 anos realizando conquistas.\n\nComente SIMULAR ou chame no direct que um consultor monta a sua simulação.\n\n#consorciodeimoveis #casapropria #planejamentofinanceiro #consorcio #santoseportelaconsorcio",
+    "alt_text": "Reels em fundo claro: A casa ficou pequena. A dívida não precisa ficar grande. No financiamento, os juros decidem o preço final; no consórcio, quem decide é o seu plano. Encerramento com a logo Santos & Portela Consórcio.",
+    "headline": "A casa ficou pequena. A dívida não precisa ficar grande.",
+    "angulo": "B",
+    "persona": "comprador de imóvel (troca por um maior)",
+    "categoria": "Imóveis",
+    "mecanismo": "contraste de tamanho (casa pequena x dívida grande)",
+    "estrutura": "constatação curta + negação em itálico espelhando a palavra",
+    "fundo": "claro",
+    "arcos": "canto (padrão do reels.html)"
   }
 ]
