@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"kicker": "Casa maior, sem juros", "linhas": ["A casa ficou", "pequena."], "em": "A dívida não precisa ficar grande.", "dur": 4.6},
+  {"linhas": ["No financiamento,", "os juros decidem", "o preço final."], "em": "No consórcio, quem decide é o seu plano.", "dur": 4.8},
+  {"linhas": ["Crédito e prazo", "escolhidos para", "o seu orçamento."], "em": "Com um consultor do início ao fim.", "sub": "Comente SIMULAR", "dur": 4.8}
+ ],
+ "final_dur": 2.6
+}
