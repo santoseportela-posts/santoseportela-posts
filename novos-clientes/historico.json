@@ -95,7 +95,7 @@
     "tipo": "carteira",
     "contrato_desde": "2026",
     "origem": "[POST NOVO CLIENTE LOTE] 04/12/2026",
-    "status": "publicando",
+    "status": "publicado",
     "ref": "NC-5",
     "segmento": "obras e acabamento (pisos, vidros, madeira, pintura)",
     "local": "estado de São Paulo",
@@ -113,7 +113,8 @@
     "legenda": "Prédio público também envelhece. Escolas, unidades de saúde e prefeituras de todo o Brasil contratam reforma e acabamento o ano inteiro: piso, vidro, madeira, pintura.\n\nEm 2026, uma empresa de obras e acabamento do estado de São Paulo decidiu vender para o governo com o departamento de licitações completo da Santos & Portela cuidando da busca, dos documentos e das sessões.\n\nSe a sua empresa faz acabamento só para clientes privados, está deixando de olhar para um dos maiores compradores do país.\n\nQuem entra costuma ficar: 36 clientes estão com a Santos & Portela há mais de 10 anos.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#obras #socios #empresasbrasileiras #vendasparaogoverno #planejamento2027",
     "publico": "dono/sócio de empresa de obras e acabamento",
     "teste_publico": "ok",
-    "tentativas": 0
+    "tentativas": 1,
+    "media_id": "18124606906993993"
   },
   {
     "tipo": "carteira",
