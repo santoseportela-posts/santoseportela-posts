@@ -88,11 +88,11 @@
   {
     "perfil": "consorcio",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
-    "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "status": "publicado",
+    "media_id": "18135612280697535",
+    "permalink": "https://www.instagram.com/reel/DgtTCqbzeG9/",
+    "tentativas": 2,
+    "publicado_em": "2026-12-08T21:31:30-03:00",
     "erro": "",
     "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-08_caminhao-cobra-duas_capa.jpg",
     "horario": "21h30",
@@ -110,6 +110,6 @@
     "estrutura": "afirmação com dois pontos + enumeração em itálico",
     "fundo": "escuro",
     "arcos": "canto (padrão do reels.html)",
-    "observacao": "conferido: imagens e quadros abertos; arquivos confirmados no main pela API do GitHub com o mesmo tamanho (o ambiente de produção não alcança raw.githubusercontent.com)"
+    "observacao": "1a tentativa recusada (raw.githubusercontent serve mp4 como octet-stream); publicado via cdn.jsdelivr.net do mesmo arquivo"
   }
 ]
