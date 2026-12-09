@@ -1,0 +1,26 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "O maior comprador",
+    "do país compra",
+    "todo dia."
+   ],
+   "em": "A empresa em que você investe vende para ele?",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "R$ 1 trilhão",
+    "em contratações",
+    "homologadas",
+    "em 2025."
+   ],
+   "em": "Com a nossa assessoria, R$ 9,8 bilhões+ já conquistados.",
+   "sub": "17 anos de mercado público, em todo o Brasil.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.6
+}

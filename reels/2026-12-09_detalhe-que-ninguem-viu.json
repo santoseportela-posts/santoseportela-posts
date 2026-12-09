@@ -1,0 +1,17 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": ["O contrato não", "foi perdido", "no preço."],
+   "em": "Foi num detalhe que ninguém viu.",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Estratégia,", "execução e", "segurança,", "em cada etapa."],
+   "em": "Apoio técnico e jurídico para o detalhe não decidir por você.",
+   "sub": "28 mil+ processos disputados em 17 anos.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.6
+}
