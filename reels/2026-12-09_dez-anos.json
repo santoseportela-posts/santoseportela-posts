@@ -1,0 +1,8 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Ninguém fica", "10 anos com", "uma assessoria", "por educação."], "em": "Com a gente, 36 clientes passaram dos 10 anos.", "dur": 4.8},
+  {"linhas": ["31% da", "nossa carteira."], "em": "Certificados ISO 9001 e ISO 27001 pela SGS.", "sub": "O departamento completo da sua empresa para vender ao governo.", "dur": 5.0}
+ ],
+ "final_dur": 2.6
+}

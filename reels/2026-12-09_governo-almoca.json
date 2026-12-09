@@ -1,0 +1,8 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"kicker": "Para quem vive de cozinha", "linhas": ["Sua cozinha", "ainda tem espaço", "na agenda?"], "em": "O governo almoça todos os dias.", "dur": 4.8},
+  {"linhas": ["Todo segmento", "tem espaço no", "mercado público."], "em": "Alimentação é um dos 10 segmentos que atendemos.", "sub": "17 anos levando empresas a vender para o governo, em todo o Brasil.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}
