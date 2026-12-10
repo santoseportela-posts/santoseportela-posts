@@ -1,0 +1,8 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Sua fábrica", "de móveis", "atende", "escritórios."], "em": "E as escolas e hospitais públicos?", "dur": 4.8},
+  {"linhas": ["Todo segmento", "tem espaço", "no mercado", "público."], "em": "A gente encontra onde a sua empresa cabe, em todo o Brasil.", "sub": "28 mil+ processos disputados em 17 anos.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}

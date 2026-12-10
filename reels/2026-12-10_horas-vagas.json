@@ -1,0 +1,8 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Vender para", "o governo", "nas horas vagas"], "em": "é o jeito mais caro de não vender.", "dur": 4.8},
+  {"linhas": ["Com a gente,", "sua empresa ganha", "um departamento", "completo."], "em": "Com Key Account dedicado, do primeiro contato ao contrato.", "sub": "115+ clientes ativos em todo o Brasil.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}
