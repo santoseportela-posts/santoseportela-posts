@@ -1,0 +1,45 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Estratégia de patrimônio",
+   "linhas": [
+    "Vendeu a carta.",
+    "E o dinheiro?"
+   ],
+   "em": "Ele pode trabalhar pela próxima.",
+   "dur": 4.6
+  },
+  {
+   "linhas": [
+    "Exemplo:",
+    "R$ 90 mil aplicados",
+    "rendem cerca de",
+    "R$ 970 por mês."
+   ],
+   "em": "Bruto, com o CDI perto de 13,75% ao ano.",
+   "sub": "Simulação ilustrativa. Não é promessa de rentabilidade.",
+   "dur": 5.2
+  },
+  {
+   "linhas": [
+    "Carta de R$ 300 mil:",
+    "parcela entre",
+    "R$ 1.800 e R$ 3.000."
+   ],
+   "em": "O rendimento ajuda a pagar. Não paga tudo.",
+   "sub": "Simulação ilustrativa. Contemplação por sorteio ou lance, sem prazo garantido. Ágio sujeito a negociação de mercado. Não é promessa de rentabilidade.",
+   "dur": 5.8
+  },
+  {
+   "linhas": [
+    "Capital preservado,",
+    "nova carta andando."
+   ],
+   "em": "É assim que o patrimônio se repete.",
+   "sub": "Comente SIMULAR",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
