@@ -162,7 +162,7 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "pronto",
+  "status": "publicando",
   "media_id": "",
   "permalink": "",
   "tentativas": 0,
@@ -184,7 +184,7 @@
   "arcos": "s",
   "mecanismo": "pergunta / resposta no direct com palavra-chave",
   "estrutura": "afirmação + pergunta em itálico; sub chama para o Reels e pede palavra no direct",
-  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
+  "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. Checagem de decisões: nenhuma frase desatualizada."
  },
  {
   "perfil": "licitacoes",
