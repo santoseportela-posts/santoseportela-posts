@@ -1,5 +1,7 @@
 # Post "novo cliente" (extra, fora da grade)
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 Pedido do cliente em 04/12/2026: toda vez que um novo cliente for cadastrado no sistema da Santos & Portela, publicar um
 post anunciando o novo cliente **sem o nome da empresa**: só o **segmento** (pelos produtos/serviços da ficha) e o **local**
 (cidade/UF). Publicação automática, sem aprovação, como as demais rotinas do perfil @_santoseportelalicitacoes.
