@@ -1,0 +1,92 @@
+# DECISÕES DO CLIENTE: FONTE ÚNICA, ACIMA DE TODAS AS ROTINAS
+
+> **Regra nº 0 (cliente, 09/12/2026, em definitivo):** nenhuma atualização determinada pelo cliente pode ficar
+> barrada ou deixar de ser aplicada em algum lugar. Este arquivo vale para TODAS as tarefas e rotinas dos dois
+> perfis (@_santoseportelalicitacoes e @santoseportelaconsorcio): produção, conferência, publicação e rede de segurança.
+>
+> 1. **Toda tarefa lê este arquivo PRIMEIRO**, antes de qualquer ROTINA_*.md, PRODUCAO_PUBLICACAO.md, SISTEMA.md,
+>    HASHTAGS.md, fatos.json ou o próprio prompt da tarefa.
+> 2. **Onde houver conflito, vale este arquivo**, e dentro dele vale a decisão de data mais recente. Número, fato ou
+>    regra escrito no prompt de uma tarefa agendada ou numa rotina antiga NÃO prevalece sobre o que está aqui.
+> 3. **Frases desatualizadas (seção 3) nunca podem sair**: nem na arte, nem na legenda, nem no alt text, nem em
+>    Reels ou story. A produção não usa; a conferência das 03h45 refaz; o publicador e a rede de segurança conferem
+>    antes de publicar (seção 4).
+> 4. **Propagação obrigatória:** qualquer sessão (chat, projeto ou tarefa) que receber uma nova decisão do cliente
+>    registra aqui, na mesma hora, com data, e ajusta os arquivos de rotina afetados e os prompts das tarefas
+>    agendadas. Só depois avisa o cliente que está aplicado. Diretrizes completas ficam espelhadas em `decisoes/`.
+
+## 1. Consórcio (@santoseportelaconsorcio)
+
+### 1.1 Números oficiais (cliente, 09/12/2026): números da **Santos & Portela Consórcio**
+Usar exatamente assim (confirmado pelo cliente: são números da Santos & Portela Consórcio, "nós que vendemos"):
+- **+R$ 4,5 bi em vendas**
+- **+28 mil cotas vendidas**
+- **4 mil clientes contemplados**
+- **+R$ 700 mi em créditos entregues**
+- **+R$ 160 mil de ticket médio**
+- **Empresa associada à ABAC** (citar em texto; selo/logo da ABAC só com o arquivo oficial enviado pelo cliente).
+- Continuam valendo: atuando com consórcio **desde 2019**; marca Santos & Portela **desde 2009**; consultor dedicado;
+  representante autorizado de administradoras autorizadas pelo Banco Central; atendimento em todo o Brasil.
+
+Como usar: "4 mil clientes contemplados" e "+R$ 700 mi em créditos entregues" são a prova principal (mostram que a
+contemplação acontece, sem prometer prazo). "+R$ 160 mil de ticket médio" sinaliza o público de alto padrão. Esses
+números **não** comprovam ágio nem lucro: nunca ligar um ao outro ("4 mil clientes lucraram..."). Nunca usar números
+da Santos & Portela Licitações no consórcio, nem os do consórcio em licitações ("+28 mil cotas" ≠ "28 mil+ processos").
+
+### 1.2 Carro-chefe: consórcio como estratégia de patrimônio (cliente, 09/12/2026)
+Diretriz completa em `decisoes/consorcio-carro-chefe.md` (leitura obrigatória para produzir consórcio).
+- Público principal: pessoas físicas e investidores de médio e alto poder aquisitivo (capital, alavancagem,
+  patrimônio, renda de aluguel, liquidez). Nada de "realize seu sonho" ou linguagem de varejo.
+- As 4 teses: (1) carta como motor de capital; (2) o capital que paga a próxima carta; (3) imóvel quitado sem banco;
+  (4) carta contemplada pronta.
+- **Pelo menos 2 das 4 peças do dia** em uma das 4 teses. As demais personas da rotina continuam, como apoio.
+- Travas de verdade (obrigatórias): lucro ≠ valor da venda; contemplação sem data; ágio não garantido (faixa
+  20% a 40% só como exemplo/simulação); rendimento dimensionado com conta; taxa, fundo de reserva, seguro e reajuste
+  entram no custo; ganho tributável ("consulte seu contador"); rodapé de simulação em peça com números.
+- **Caso "Lucas"** (R$ 26 mil em parcelas → R$ 95 mil na venda, 18 meses): **NÃO publicar** até a autorização por
+  escrito do cliente estar registrada em `consorcio/depoimentos.json` ou `consorcio/conquistas.json`.
+- **Administradoras:** continua proibido citar nome ou logo até o cliente registrar a autorização de cada uma.
+
+## 2. Licitações (@_santoseportelalicitacoes)
+
+### 2.1 Público (cliente, 08/12/2026): regra nº 1
+Seção 0 do ROTINA_GRADE.md (dono/CEO/fundador, empreendedor, investidor, contador parceiro; nunca profissional de
+licitação) e HASHTAGS.md. Sem mudança hoje.
+
+### 2.2 Sistema próprio (cliente, 08 e 09/12/2026)
+Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o SISTEMA.md onde divergir.
+- **Liberados em posts públicos e anúncios:** robô de lances, IA e sistema, **sempre como próprios** ("robô próprio",
+  "IA própria", "sistema próprio"). IA sempre "com auxílio da IA" e potencializando os especialistas.
+- Envio de oportunidades **de segunda a sexta** (sábado só emergenciais).
+- **Trava de imagem:** nada que desabone o sistema ou a equipe (falhas, erros, correções, dependência de portais,
+  tarefas manuais como limitação, limites internos, atrasos, inadimplência, tecnologia substituindo especialistas).
+- **Não citar números operacionais** sem confirmação: alertas "10, 5 e 2 dias", "19 campos", frequência de busca,
+  dias de antecedência, horários de envio.
+- O sistema não tem nome comercial; "honorários", nunca "mensalidade"; nunca nome de cliente; nada de tela real.
+
+## 3. Frases desatualizadas: PROIBIDAS em qualquer peça nova
+
+| Proibido (desatualizado) | Usar no lugar | Perfil | Desde |
+|---|---|---|---|
+| "+1.000 contemplados", "mais de 1.000 clientes contemplados", "mil contemplados" | "4 mil clientes contemplados" | Consórcio | 09/12/2026 |
+| "milhões em carteira gerenciada" | "+R$ 4,5 bi em vendas" ou "+28 mil cotas vendidas" | Consórcio | 09/12/2026 |
+| "milhões em cartas (de crédito) liberadas" | "+R$ 700 mi em créditos entregues" | Consórcio | 09/12/2026 |
+| alertas "10, 5 e 2 dias" (ou qualquer número de alerta) | "a validade de cada documento acompanhada pela equipe" | Licitações | 08/12/2026 |
+| "formulário de 19 campos" (ou outra contagem do sistema) | "resumo com o que importa para decidir" | Licitações | 08/12/2026 |
+
+## 4. Como cada tarefa aplica este arquivo
+- **Produção (madrugada):** lê este arquivo antes de tudo; usa só os fatos vigentes; zero frases da seção 3.
+- **Conferência (03h45):** em cada item das filas do dia, procura as frases da seção 3 e qualquer fato que contrarie
+  as seções 1 e 2 (headline, legenda, alt_text e texto dos arquivos HTML/JSON da peça). Achou: REFAZ a peça.
+- **Publicador e rede de segurança:** antes de publicar, procuram as frases da seção 3 em headline, legenda e
+  alt_text do item. Na legenda ou no alt text: troca pelo texto da coluna "Usar no lugar" e publica. Na headline
+  (está na arte): não publica a arte desatualizada; produz na hora o plano B (seção 5 do PRODUCAO_PUBLICACAO.md) com
+  fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
+
+## 5. Registro de decisões (mais recente no topo)
+- **09/12/2026:** números do consórcio são da Santos & Portela Consórcio e substituem os de 05/12 (seção 1.1).
+  Carro-chefe de patrimônio (1.2). Regra nº 0 de propagação (topo).
+- **08/12/2026:** público-alvo de licitações (2.1). Sistema: robô/IA/sistema liberados como próprios, trava de
+  imagem, sem números operacionais, envio de segunda a sexta (2.2).
+- **05/12/2026:** fatos de autoridade do consórcio (desde 2019, marca desde 2009). Os números "milhões" e "+1.000"
+  deste dia foram substituídos em 09/12.

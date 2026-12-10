@@ -1,5 +1,7 @@
 # Produção em lote + publicação leve (desde 07/12/2026)
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 Pedido do cliente em 06/12/2026: manter o volume de publicações, mas gastar no máximo cerca de 40% do limite semanal
 do Claude (somando sistema, CRM e conversas) e **garantir que toda publicação saia no horário**.
 Vale para @_santoseportelalicitacoes (Windsor.ai) e @santoseportelaconsorcio (Supermetrics). As regras de conteúdo,
@@ -41,6 +43,9 @@ este arquivo só muda **quando** as peças são criadas e **como** são publicad
 ## 3. Publicação (tarefa do horário)
 Para cada perfil, pegue os itens da fila de hoje cujo `horario` está entre agora e os próximos 10 minutos e com
 `status` `pronto`:
+0. **Checagem de decisões (DECISOES_CLIENTE.md, seções 3 e 4):** procure as frases desatualizadas em `headline`, `legenda`
+   e `alt_text`. Na legenda/alt text: troque pelo texto vigente e siga. Na headline (arte): não publique a arte; faça o
+   plano B (seção 5) com fato vigente e publique no horário. Registre em `observacao` e avise o cliente.
 1. Marque `publicando` (commit/push com `git pull --rebase` antes).
 2. Espere até o minuto exato do `horario` (sleep em blocos de até 100 s, relógio de America/Sao_Paulo).
 3. Publique:
@@ -63,13 +68,14 @@ Item ausente na fila: PushNotification "ALERTA (perfil HHhMM): peça não encont
 ## 4. Rede de segurança (de hora em hora)
 Confira nas duas filas de hoje todo item com `horario` já passado há mais de 5 minutos:
 - `publicado`: nada a fazer. `publicando` há mais de 15 min, `pronto` ou `falhou`: confira se entrou (seção 3, passo 4);
-  se entrou, só registre; se não, publique na hora (seção 3) e registre com `observacao: "publicado pela rede de segurança"`.
+  se entrou, só registre; se não, publique na hora (seção 3, incluindo a checagem de decisões do passo 0) e registre com
+  `observacao: "publicado pela rede de segurança"`.
 - Item que deveria existir pela grade e não existe na fila: seção 5.
 Tudo certo: encerre em silêncio.
 
 ## 5. Plano B (peça ausente)
 Só a rede de segurança e a conferência das 03h45 usam: produza um **estático** simples (ou story, se o horário era de
-story) no padrão do perfil, com uma das frases-assinatura e um fato oficial, confira a imagem e publique. Nunca deixe o
+story) no padrão do perfil, com uma das frases-assinatura e um fato oficial **vigente no DECISOES_CLIENTE.md**, confira a imagem e publique. Nunca deixe o
 horário vazio.
 
 ## 6. Separação (inalterada)

@@ -1,11 +1,21 @@
 {
+  "atualizado_em": "2026-12-09",
+  "fonte": "cliente (Paulo) em 09/12/2026: números da Santos & Portela Consórcio; ver DECISOES_CLIENTE.md seção 1.1 (prevalece)",
   "desde": 2019,
   "marca_santos_e_portela_desde": 2009,
   "fatos": [
-    "Milhões em carteira gerenciada",
-    "Mais de 1.000 clientes contemplados",
-    "Milhões em cartas de crédito liberadas",
+    "+R$ 4,5 bi em vendas",
+    "+28 mil cotas vendidas",
+    "4 mil clientes contemplados",
+    "+R$ 700 mi em créditos entregues",
+    "+R$ 160 mil de ticket médio",
+    "Empresa associada à ABAC",
     "Atendimento em todo o Brasil"
   ],
-  "fonte": "informado pelo cliente (Paulo) em 05/12/2026"
+  "proibidos_desatualizados": [
+    "+1.000 contemplados",
+    "Mais de 1.000 clientes contemplados",
+    "Milhões em carteira gerenciada",
+    "Milhões em cartas de crédito liberadas"
+  ]
 }

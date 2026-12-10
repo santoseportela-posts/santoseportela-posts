@@ -1,5 +1,7 @@
 # Rotina das 12h30: terceiro post (complementar)
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 Roda todos os dias, inclusive sábado e domingo (pedido do cliente em 07/11/2026), perto das 12h30 (horário de Brasília). **Publicação automática, sem aprovação**
 (autorizada pelo cliente em 02/11/2026, que aprovou o Reels de teste).
 

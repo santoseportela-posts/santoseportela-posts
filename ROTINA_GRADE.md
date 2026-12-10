@@ -1,5 +1,7 @@
 # Grade de publicação: 4 horários por dia, rodízio de formatos (desde 05/12/2026)
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 > **Separação (05/12/2026):** esta rotina é só do @_santoseportelalicitacoes (Windsor.ai). Nunca leia, use ou publique nada da pasta `consorcio/`, nunca use o Supermetrics nem a conta 17841478458546998 (@santoseportelaconsorcio). Antes de cada push, `git pull --rebase origin main`.
 
 > **Desde 07/12/2026:** as peças são criadas de madrugada e publicadas por tarefas leves nos horários. Veja `PRODUCAO_PUBLICACAO.md` (prevalece sobre a seção 7 abaixo no que diz respeito a quando criar e como publicar).

@@ -1,5 +1,7 @@
 # Rotina diária das 17h: refazer um post antigo do Instagram
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 Todo dia, perto das 17h (horário de Brasília), um post antigo do @_santoseportelalicitacoes é refeito
 no padrão visual atual e publicado de novo. **Publicação automática, sem aprovação**, autorizada pelo
 cliente em 29/10/2026. A rotina das 8h (ROTINA.md) continua publicando posts novos.

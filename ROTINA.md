@@ -1,5 +1,7 @@
 # Rotina diária: post do Instagram @_santoseportelalicitacoes
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 Executada todos os dias, perto das 8h (horário de Brasília), por uma tarefa agendada.
 Publicação **automática, sem aprovação prévia**, conforme autorizado pelo cliente em 29/10/2026.
 

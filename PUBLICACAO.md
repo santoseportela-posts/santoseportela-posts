@@ -1,5 +1,7 @@
 # Protocolo de publicação à prova de falhas (vale para TODAS as rotinas)
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 Criado em 04/11/2026, a pedido do cliente, depois que o Reels das 12h30 não foi ao ar:
 o Windsor.ai expirou (timeout de 180 s) sem publicar, e a rotina parou sem tentar de novo.
 **Regra do cliente: o post do dia tem que ir ao ar.** Timeout ou erro NÃO é motivo para desistir.

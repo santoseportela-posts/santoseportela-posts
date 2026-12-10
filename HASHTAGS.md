@@ -1,5 +1,7 @@
 # Hashtags: perfil @_santoseportelalicitacoes
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
+
 Vale para todas as rotinas deste perfil: ROTINA.md (8h e 17h), ROTINA_1230.md (Reels e carrossel)
 e ROTINA_REFAZER.md. Definido pelo cliente em 16/11/2026, reforçado em 08/12/2026 (ver seção 0 do ROTINA_GRADE.md: público-alvo). Não vale para o perfil da Franquia,
 que segue o franquia/ROTINA_FRANQUIA.md.

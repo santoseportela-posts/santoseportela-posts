@@ -1,5 +1,7 @@
 # Rotina do Instagram @santoseportelaconsorcio (Santos & Portela Consórcio)
 
+> **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz).** Ele prevalece sobre este arquivo. Desde 09/12/2026 o tema principal é o **carro-chefe de patrimônio** (`decisoes/consorcio-carro-chefe.md`): pelo menos 2 das 4 peças do dia em uma das 4 teses.
+
 > **Desde 07/12/2026:** as peças do consórcio são criadas de madrugada e publicadas por tarefas leves nos horários. Veja `PRODUCAO_PUBLICACAO.md` na raiz (prevalece sobre a seção 8 no que diz respeito a quando criar e como publicar). Fila: `consorcio/fila/AAAA-MM-DD.json`.
 
 Definida pelo cliente em 04 e 05/12/2026. Publicação **automática, sem aprovação**, todos os dias, de segunda a domingo.
@@ -45,7 +47,7 @@ Se `consorcio/historico.json` já tiver a data de hoje + o mesmo horário com st
 Não é educativo. Impacta, provoca e leva a pessoa a pedir simulação: **PROVOCA → PROVA → CHAMA.**
 - Provoca: aluguel que vira patrimônio de outro; juros que fazem pagar dois para levar um; o caminhão que o concorrente
   já comprou; dinheiro parado que não vira patrimônio; a moto que resolve o dia a dia.
-- Prova: desde 2019 atuando com consórcio, consórcio sem juros, planejamento, consultor dedicado da Santos & Portela do primeiro contato até a carta na mão,
+- Prova: 4 mil clientes contemplados, +R$ 700 mi em créditos entregues, desde 2019 atuando com consórcio, consórcio sem juros, planejamento, consultor dedicado da Santos & Portela do primeiro contato até a carta na mão,
   administradoras autorizadas pelo Banco Central.
 - Chama (legenda): "Comente SIMULAR ou chame no direct que um consultor monta a sua simulação." (Quando o cliente
   informar o WhatsApp do consórcio, ele entra aqui.)
@@ -55,30 +57,38 @@ Teste: **"essa peça faz a pessoa querer simular agora?"**
 C alavancagem financeira · D cartas contempladas · E frota e caminhões · F categoria do dia (imóvel/carro/moto/caminhão) ·
 G conquista real (só com autorização registrada em `consorcio/conquistas.json`; sem ela, não use) · H segurança e confiança
 ("desconfie de quem promete contemplação") · I estratégia de lance com consultor (sem prometer resultado) ·
-J atendimento Santos & Portela · K autoridade (desde 2019, seção 4A). Categorias: não repetir a mesma categoria em peças seguidas.
+J atendimento Santos & Portela · K autoridade (números da seção 4A). Categorias: não repetir a mesma categoria em peças seguidas.
 
 Variação: não repetir headline, estrutura de frase, itálico dourado nem abertura de legenda das últimas 12 peças
 (registre `mecanismo` e `estrutura` no histórico).
 
-## 4A. Autoridade (pedido do cliente em 05/12/2026)
-Fatos oficiais do consórcio que PODEM ser usados (só estes; nada além):
-- **Atuando com consórcio desde 2019** (em 2026: 7 anos; calcule pelo ano atual: "desde 2019", "há N anos").
-- **Representante autorizado** de administradoras autorizadas pelo Banco Central (sem citar nomes ou marcas).
+## 4A. Autoridade (atualizada pelo cliente em 09/12/2026; substitui a versão de 05/12)
+Fatos oficiais da **Santos & Portela Consórcio** que PODEM ser usados (só estes; nada além). Fonte: `DECISOES_CLIENTE.md` seção 1.1.
+- **+R$ 4,5 bi em vendas**
+- **+28 mil cotas vendidas**
+- **4 mil clientes contemplados**
+- **+R$ 700 mi em créditos entregues**
+- **+R$ 160 mil de ticket médio**
+- **Empresa associada à ABAC** (em texto; selo gráfico só com o arquivo oficial).
+- **Atuando com consórcio desde 2019** (calcule pelo ano atual: "desde 2019", "há N anos").
+- **Marca Santos & Portela, presente no mercado desde 2009** (sem usar números, certificações ou endereço da Santos & Portela Licitações).
+- **Representante autorizado** de administradoras autorizadas pelo Banco Central (sem citar nomes ou marcas até a autorização de cada uma ser registrada).
 - **Consultor dedicado** do primeiro contato até a carta de crédito na mão.
-- Atuação em imóveis, automóveis, motos, caminhões, alavancagem financeira e cartas contempladas.
-- **Marca Santos & Portela, presente no mercado desde 2009** (autorizado pelo cliente em 05/12/2026; sem usar números,
-  certificações ou endereço da Santos & Portela Licitações).
-- **Milhões em carteira gerenciada** (exatamente assim, sem inventar valor).
-- **Mais de 1.000 clientes contemplados** ("+1.000 contemplados").
-- **Milhões em cartas de crédito liberadas** (exatamente assim, sem inventar valor).
-- **Atendimento em todo o Brasil.**
+- Atuação em imóveis, automóveis, motos, caminhões, alavancagem financeira e cartas contempladas. **Atendimento em todo o Brasil.**
 
-Regra: **todo dia, pelo menos 1 das 4 peças usa a autoridade como prova** (ângulo K: "Desde 2019 realizando conquistas",
-"7 anos ajudando famílias e empresas a planejar a próxima conquista", "Quem planeja com quem entende chega antes").
-Na legenda das demais peças, a autoridade pode entrar em uma frase curta ("Há 7 anos realizando conquistas.").
-Use só os números acima, do jeito que estão (nada de valores exatos inventados). **Depoimentos: só reais**, com texto e
-autorização registrados em `consorcio/depoimentos.json`; nunca criar, adaptar ou "ilustrar" depoimento.
+**PROIBIDO (desatualizado desde 09/12/2026):** "+1.000 contemplados", "mais de 1.000 clientes contemplados", "milhões em carteira gerenciada", "milhões em cartas de crédito liberadas". Lista completa na seção 3 do `DECISOES_CLIENTE.md`.
+
+Como usar: "4 mil clientes contemplados" e "+R$ 700 mi em créditos entregues" são a prova principal (a contemplação acontece, sem prometer prazo); "+R$ 160 mil de ticket médio" sinaliza alto padrão. Esses números **não** comprovam ágio nem lucro: nunca ligar um ao outro.
+
+Regra: **todo dia, pelo menos 1 das 4 peças usa a autoridade como prova** (ângulo K: "4 mil clientes contemplados. Todos começaram por uma estratégia.", "+R$ 700 mi em créditos entregues desde 2019", "Quem planeja com quem entende chega antes").
+Na legenda das demais peças, a autoridade pode entrar em uma frase curta ("Desde 2019, 4 mil clientes contemplados.").
+Use só os números acima, do jeito que estão. **Depoimentos e casos: só reais**, com texto e autorização registrados em `consorcio/depoimentos.json` ou `consorcio/conquistas.json`; nunca criar, adaptar ou "ilustrar" depoimento.
 Não use os números, certificações ou endereço da Santos & Portela Licitações como se fossem do consórcio.
+
+## 4B. Carro-chefe: consórcio como estratégia de patrimônio (cliente, 09/12/2026)
+Leitura obrigatória: `decisoes/consorcio-carro-chefe.md`. Público principal: pessoas físicas e investidores de médio e alto poder aquisitivo. **Pelo menos 2 das 4 peças do dia** em uma das 4 teses (registre `tese` no histórico e na fila):
+1. Carta como motor de capital · 2. O capital que paga a próxima carta · 3. Imóvel quitado sem banco · 4. Carta contemplada pronta.
+Travas de verdade da diretriz valem em toda peça (lucro ≠ valor da venda; contemplação sem data; ágio só como exemplo/simulação; rendimento com conta; custos da carta; imposto; rodapé de simulação em peça com números).
 
 ## 5. Regras que não podem ser quebradas
 - **Nunca prometer contemplação** nem prazo. A contemplação acontece por sorteio ou lance nas assembleias.
