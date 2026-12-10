@@ -1,0 +1,8 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Todo dia", "alguém fecha", "contrato com", "o governo."], "em": "Por que não a sua empresa?", "dur": 4.8},
+  {"linhas": ["115+ clientes", "ativos em", "todo o Brasil."], "em": "Com um departamento completo para vender ao governo.", "sub": "17 anos no mercado público.", "dur": 5.0}
+ ],
+ "final_dur": 2.6
+}

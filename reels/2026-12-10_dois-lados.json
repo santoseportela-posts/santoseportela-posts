@@ -1,0 +1,8 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Para vender bem", "a um cliente,", "conheça quem", "compra."], "em": "Nós já treinamos 123 órgãos públicos.", "dur": 4.8},
+  {"linhas": ["17 anos dos", "dois lados", "do balcão."], "em": "Hoje, esse conhecimento trabalha para a sua empresa.", "sub": "De Campos dos Goytacazes a Alphaville, em todo o Brasil.", "dur": 5.0}
+ ],
+ "final_dur": 2.6
+}
