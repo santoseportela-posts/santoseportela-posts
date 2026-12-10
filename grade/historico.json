@@ -632,5 +632,34 @@
     "estrutura": "número oficial + pergunta em itálico; sub chamando para o Reels e o WhatsApp",
     "data": "2026-12-09",
     "arquivo": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-09_2250_dez-anos.jpg"
+  },
+  {
+    "perfil": "licitacoes",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18095625518226485",
+    "permalink": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-10T05:00:10-03:00",
+    "erro": "",
+    "teste_publico": "ok",
+    "horario": "05h00",
+    "formato": "reels",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-10_dois-lados.mp4"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-10_dois-lados_capa.jpg",
+    "legenda": "Para vender bem a qualquer cliente, você precisa entender como ele compra. Com o governo, o maior comprador do país, não é diferente.\n\nA Santos & Portela conhece esse cliente por dentro: além de assessorar empresas há 17 anos, já treinamos e assessoramos 123 órgãos públicos. É a experiência dos dois lados do balcão trabalhando para a sua empresa vender ao governo, em todo o Brasil.\n\nMais do que participar de licitações, preparamos sua empresa para vencê-las.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#donodeempresa #expansaodenegocios #vendasparaogoverno #estrategiaempresarial #empresarios",
+    "alt_text": "Reels em fundo azul-marinho: 'Para vender bem a um cliente, conheça quem compra. Nós já treinamos 123 órgãos públicos.' Depois: 17 anos dos dois lados do balcão; hoje, esse conhecimento trabalha para a sua empresa; de Campos dos Goytacazes a Alphaville, em todo o Brasil. Logo Santos & Portela no final.",
+    "headline": "Para vender bem a um cliente, conheça quem compra. Nós já treinamos 123 órgãos públicos.",
+    "angulo": "H",
+    "publico": "dono/sócio/CEO de empresa",
+    "fundo": "escuro",
+    "arcos": "reels padrão (canto inferior direito)",
+    "mecanismo": "princípio de vendas + autoridade",
+    "estrutura": "máxima de vendas em 4 linhas + prova em itálico; cena 2 com história",
+    "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão.",
+    "data": "2026-12-10",
+    "arquivo": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-10_dois-lados.mp4"
   }
 ]
