@@ -120,10 +120,23 @@
     "tipo": "carteira",
     "contrato_desde": "2026",
     "origem": "[POST NOVO CLIENTE LOTE] 04/12/2026",
-    "status": "fila",
+    "status": "pronto",
     "ref": "NC-9",
     "segmento": "agência de viagens corporativas (passagens e hospedagem)",
     "local": "Brasília/DF",
-    "ordem": 6
+    "ordem": 6,
+    "data": "2026-12-10",
+    "headline": "Mais um painel configurado, em Brasília/DF. Desta vez, para uma agência de viagens que quer o governo como cliente.",
+    "sub": "",
+    "mecanismo": "bastidor (mais um painel de cliente configurado) + pergunta ao leitor + prova pelo robô próprio (limite respeitado)",
+    "estrutura": "afirmação curta de bastidor com o local (Mais um painel configurado, em Local.) + itálico 'Desta vez, para uma <segmento> que...'",
+    "abertura_legenda": "Uma <segmento> de <local> chegou à Santos & Portela em 2026 e ganhou o próprio painel...",
+    "fechamento_legenda": "prova: robô próprio nunca passa do valor mínimo + equipe de especialistas conduz",
+    "fundo": "escuro",
+    "arcos": "diagonal",
+    "arquivo": "novos-clientes/2026-12-10_nc-9.jpg",
+    "legenda": "Uma agência de viagens corporativas de Brasília/DF chegou à Santos & Portela em 2026 e ganhou o próprio painel no nosso sistema. É ali que ela acompanha cada oportunidade do setor, do momento em que é encontrada até o pagamento recebido.\n\nÓrgãos públicos de todo o Brasil compram passagem aérea e hospedagem o ano inteiro. Para quem tem agência, a pergunta é direta: o governo já está na sua lista de clientes?\n\nNa hora da disputa, o robô próprio da Santos & Portela dá os lances na reta final e nunca passa do valor mínimo que a empresa definiu. Quem conduz cada etapa é a nossa equipe de especialistas.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#viagenscorporativas #ceo #novosmercados #vendasparaogoverno #receitaprevisivel",
+    "publico": "dono/sócio de agência de viagens corporativas",
+    "teste_publico": "ok"
   }
 ]
