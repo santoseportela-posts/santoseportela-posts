@@ -120,7 +120,7 @@
     "tipo": "carteira",
     "contrato_desde": "2026",
     "origem": "[POST NOVO CLIENTE LOTE] 04/12/2026",
-    "status": "pronto",
+    "status": "publicado",
     "ref": "NC-9",
     "segmento": "agência de viagens corporativas (passagens e hospedagem)",
     "local": "Brasília/DF",
@@ -137,6 +137,9 @@
     "arquivo": "novos-clientes/2026-12-10_nc-9.jpg",
     "legenda": "Uma agência de viagens corporativas de Brasília/DF chegou à Santos & Portela em 2026 e ganhou o próprio painel no nosso sistema. É ali que ela acompanha cada oportunidade do setor, do momento em que é encontrada até o pagamento recebido.\n\nÓrgãos públicos de todo o Brasil compram passagem aérea e hospedagem o ano inteiro. Para quem tem agência, a pergunta é direta: o governo já está na sua lista de clientes?\n\nNa hora da disputa, o robô próprio da Santos & Portela dá os lances na reta final e nunca passa do valor mínimo que a empresa definiu. Quem conduz cada etapa é a nossa equipe de especialistas.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#viagenscorporativas #ceo #novosmercados #vendasparaogoverno #receitaprevisivel",
     "publico": "dono/sócio de agência de viagens corporativas",
-    "teste_publico": "ok"
+    "teste_publico": "ok",
+    "media_id": "18383139358210304",
+    "tentativas": 1,
+    "alt_text": "Arte em azul-marinho com o texto: Mais um painel configurado, em Brasília/DF. Desta vez, para uma agência de viagens que quer o governo como cliente. No rodapé, a logo da Santos & Portela Licitações."
   }
 ]
