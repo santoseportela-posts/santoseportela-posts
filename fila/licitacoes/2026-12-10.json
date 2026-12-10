@@ -29,11 +29,11 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18109557953371319",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-10T05:20:05-03:00",
     "erro": "",
     "teste_publico": "ok",
     "horario": "05h20",
@@ -50,7 +50,7 @@
     "arcos": "diagonal",
     "mecanismo": "afirmação de autoridade / pergunta no direct",
     "estrutura": "afirmação curta + número oficial em itálico; sub chama para o Reels e pede resposta",
-    "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
+    "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. Checagem de decisões: nenhuma frase desatualizada."
   },
   {
     "perfil": "licitacoes",

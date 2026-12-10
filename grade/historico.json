@@ -661,5 +661,33 @@
     "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão.",
     "data": "2026-12-10",
     "arquivo": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-10_dois-lados.mp4"
+  },
+  {
+    "perfil": "licitacoes",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18109557953371319",
+    "permalink": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-10T05:20:05-03:00",
+    "erro": "",
+    "teste_publico": "ok",
+    "horario": "05h20",
+    "formato": "story",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-10_0520_dois-lados.jpg"
+    ],
+    "legenda": "",
+    "alt_text": "Story em fundo claro: 'A gente conhece o governo por dentro. 123 órgãos públicos treinados e assessorados.' Vídeo novo no perfil: vale 30 segundos. Responda este story: sua empresa já vende para o governo? Logo Santos & Portela no rodapé.",
+    "headline": "A gente conhece o governo por dentro. 123 órgãos públicos treinados e assessorados.",
+    "angulo": "H",
+    "publico": "dono/sócio/CEO de empresa",
+    "fundo": "claro",
+    "arcos": "diagonal",
+    "mecanismo": "afirmação de autoridade / pergunta no direct",
+    "estrutura": "afirmação curta + número oficial em itálico; sub chama para o Reels e pede resposta",
+    "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. Checagem de decisões: nenhuma frase desatualizada.",
+    "data": "2026-12-10",
+    "arquivo": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-10_0520_dois-lados.jpg"
   }
 ]
