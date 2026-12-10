@@ -55,7 +55,7 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "pronto",
+    "status": "publicando",
     "media_id": "",
     "permalink": "",
     "tentativas": 0,
@@ -76,7 +76,7 @@
     "arcos": "canto",
     "mecanismo": "controle do dono + prova de tecnologia própria",
     "estrutura": "afirmação sobre o leitor + garantia em itálico; sub com o método",
-    "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
+    "observacao": "URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. Checagem de decisões: nenhuma frase desatualizada."
   },
   {
     "perfil": "licitacoes",
