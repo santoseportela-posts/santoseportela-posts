@@ -25,7 +25,7 @@
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "recorte cotidiano (madrugada) / possibilidade",
   "estrutura": "cena concreta em 4 linhas + convite em itálico; cena 2 com prova numérica",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada."
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -52,7 +52,7 @@
   "arcos": "diagonal",
   "mecanismo": "cena + pergunta / resposta no direct",
   "estrutura": "afirmação com horário + pergunta em itálico; sub chama para o Reels",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada."
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -84,7 +84,7 @@
   "arcos": "ancora, diagonal, canto, s, trio, diagonal, canto",
   "mecanismo": "paradoxo / transferência do processo",
   "estrutura": "negação + virada em itálico; slides de jornada do cliente; prova numérica; CTA",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada."
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -111,7 +111,7 @@
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "pergunta ao investidor / prova de certificação",
   "estrutura": "pergunta retórica em 4 linhas + resposta em itálico; cena 2 com certificações",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada."
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  },
  {
   "perfil": "licitacoes",
@@ -137,6 +137,6 @@
   "arcos": "canto",
   "mecanismo": "afirmação de governança / chamada para o Reels",
   "estrutura": "afirmação + prova em itálico; sub chama para o Reels e telefone",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada."
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
  }
 ]
