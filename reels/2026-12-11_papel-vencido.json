@@ -1,0 +1,8 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Preço certo.", "Produto certo.", "Contrato perdido", "por um papel."], "em": "Com o governo, o detalhe custa o contrato inteiro.", "dur": 4.8},
+  {"linhas": ["Com a gente,", "cada documento", "tem quem", "cuide dele."], "em": "A validade de cada documento acompanhada pela equipe.", "sub": "Estratégia, execução e segurança, há 17 anos.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}

@@ -1,0 +1,8 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["O governo", "contratou", "R$ 1 trilhão", "em 2025."], "em": "Quanto disso foi para a sua empresa?", "dur": 4.8},
+  {"linhas": ["Nossos clientes", "já somam", "R$ 9,8 bilhões+", "em licitações ganhas."], "em": "Especialistas e tecnologia própria, em todo o Brasil.", "sub": "Fonte do R$ 1 trilhão: MGI/PNCP, 2025.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}
