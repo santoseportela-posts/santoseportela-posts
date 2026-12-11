@@ -89,7 +89,7 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "pronto",
+    "status": "publicando",
     "media_id": "",
     "permalink": "",
     "tentativas": 0,
@@ -111,7 +111,7 @@
     "arcos": "reels padrão (canto inferior direito)",
     "mecanismo": "pergunta ao investidor / prova de certificação",
     "estrutura": "pergunta retórica em 4 linhas + resposta em itálico; cena 2 com certificações",
-    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão."
+    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. | Checagem de decisões pelo publicador (12h56): nenhuma frase desatualizada."
   },
   {
     "perfil": "licitacoes",
