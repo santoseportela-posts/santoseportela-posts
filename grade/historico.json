@@ -826,5 +826,20 @@
     "mecanismo": "paradoxo / transferência do processo",
     "estrutura": "negação + virada em itálico; slides de jornada do cliente; prova numérica; CTA",
     "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. | Checagem de decisões pelo publicador (11h57): nenhuma frase desatualizada."
+  },
+  {
+    "perfil": "licitacoes",
+    "horario": "13h00",
+    "formato": "reels",
+    "headline": "Você investiria numa empresa que vende ao governo no improviso? Nós também não. Por isso somos auditados.",
+    "angulo": "E",
+    "publico": "investidor",
+    "fundo": "claro",
+    "arcos": "reels padrão (canto inferior direito)",
+    "mecanismo": "pergunta ao investidor / prova de certificação",
+    "estrutura": "pergunta retórica em 4 linhas + resposta em itálico; cena 2 com certificações",
+    "media_id": "18656337724049930",
+    "publicado_em": "2026-12-11T13:00:52-03:00",
+    "data": "2026-12-11"
   }
 ]
