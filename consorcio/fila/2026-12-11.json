@@ -30,14 +30,14 @@
   {
     "perfil": "consorcio",
     "conferido": true,
-    "status": "pronto",
+    "status": "publicando",
     "media_id": "",
     "permalink": "",
     "tentativas": 0,
     "publicado_em": "",
     "erro": "",
     "cover_url": "",
-    "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma). Arquivos confirmados no main pela API do GitHub com o mesmo tamanho (o ambiente de produção não alcança raw.githubusercontent.com; repositório público).",
+    "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma). Arquivos confirmados no main pela API do GitHub com o mesmo tamanho (o ambiente de produção não alcança raw.githubusercontent.com; repositório público). | Checagem de decisões pelo publicador (11h57): nenhuma frase desatualizada.",
     "horario": "12h00",
     "formato": "carrossel",
     "arquivos": [
