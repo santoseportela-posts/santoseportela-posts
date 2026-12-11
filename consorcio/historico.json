@@ -472,5 +472,39 @@
     "media_id": "18119115683183414",
     "permalink": "https://www.instagram.com/stories/santoseportelaconsorcio/4049703567123891191",
     "publicado_em": "2026-12-11T06:45:03-03:00"
+  },
+  {
+    "perfil": "consorcio",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18149712088607172",
+    "permalink": "https://www.instagram.com/p/Dg0ARW7jnhZ/",
+    "tentativas": 1,
+    "publicado_em": "2026-12-11T12:02:26-03:00",
+    "erro": "",
+    "cover_url": "",
+    "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma). Arquivos confirmados no main pela API do GitHub com o mesmo tamanho (o ambiente de produção não alcança raw.githubusercontent.com; repositório público). | Checagem de decisões pelo publicador (11h57): nenhuma frase desatualizada.",
+    "horario": "12h00",
+    "formato": "carrossel",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/carrosseis/2026-12-11_caminhao-a-vista/01.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/carrosseis/2026-12-11_caminhao-a-vista/02.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/carrosseis/2026-12-11_caminhao-a-vista/03.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/carrosseis/2026-12-11_caminhao-a-vista/04.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/carrosseis/2026-12-11_caminhao-a-vista/05.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/carrosseis/2026-12-11_caminhao-a-vista/06.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/carrosseis/2026-12-11_caminhao-a-vista/07.jpg"
+    ],
+    "headline": "Quem paga à vista escolhe o caminhão. E dita o preço.",
+    "angulo": "E",
+    "tese": "3 - Imóvel quitado sem banco (mesma lógica para caminhão)",
+    "persona": "caminhoneiro / empresário com frota",
+    "categoria": "Caminhões",
+    "mecanismo": "consequência (à vista = poder de negociação)",
+    "estrutura": "afirmação + consequência em itálico",
+    "fundo": "escuro (capa), alternando",
+    "arcos": "canto, trio, diagonal, canto, trio, diagonal, ancora",
+    "legenda": "Quem chega à concessionária com o dinheiro na mão não negocia parcela. Negocia preço.\n\nA estratégia: uma carta de crédito maior do que o caminhão. Contemplada por sorteio ou lance, sem data prometida, a carta pode ser vendida com ágio negociado, e quem compra assume as parcelas restantes. Com o valor da venda, o caminhão sai à vista. Do valor saem as parcelas já pagas e o imposto sobre o ganho (consulte seu contador), e na conta entram taxa, fundo de reserva, seguro e reajuste. A mesma lógica vale para carro, moto e o próximo caminhão da frota.\n\nDesde 2019, 4 mil clientes contemplados.\n\nComente SIMULAR ou chame no direct que um consultor monta a sua simulação.\n\nSimulação ilustrativa. Contemplação por sorteio ou lance, sem prazo garantido. Ágio sujeito a negociação de mercado. Não é promessa de rentabilidade.\n\n#consorciodecaminhoes #consorcio #planejamentofinanceiro #santoseportelaconsorcio",
+    "alt_text": "Carrossel de 7 slides: Quem paga à vista escolhe o caminhão. E dita o preço. Financiar o caminhão é pagar juros antes do primeiro frete. A estratégia começa numa carta de crédito maior do que o caminhão. Contemplada, a carta pode ser vendida com ágio negociado, não garantido. Com o valor da venda, o caminhão sai à vista. A mesma lógica vale para carro e moto. Monte a conta da sua frota com um consultor: comente SIMULAR."
   }
 ]

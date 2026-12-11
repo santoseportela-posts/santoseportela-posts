@@ -794,5 +794,37 @@
     "media_id": "18109619525530626",
     "publicado_em": "2026-12-11T05:20:02-03:00",
     "permalink": ""
+  },
+  {
+    "perfil": "licitacoes",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18036690548681121",
+    "permalink": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-11T12:02:26-03:00",
+    "erro": "",
+    "teste_publico": "ok",
+    "horario": "12h00",
+    "formato": "carrossel",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-11_entenda-por-voce/01.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-11_entenda-por-voce/02.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-11_entenda-por-voce/03.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-11_entenda-por-voce/04.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-11_entenda-por-voce/05.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-11_entenda-por-voce/06.jpg",
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-11_entenda-por-voce/07.jpg"
+    ],
+    "legenda": "Você não precisa entender de governo para vender para ele. Precisa de quem entenda por você.\n\nSozinho, o dono acaba virando pesquisador, redator e despachante, e a própria empresa fica esperando. Com a Santos & Portela, as oportunidades chegam ao seu painel filtradas pelo que você vende. Você decide em um clique e informa o seu valor mínimo. Nossa equipe prepara a proposta, disputa com robô próprio que nunca passa do seu limite e acompanha tudo até o resultado.\n\nVocê se concentra em vender e entregar; nós cuidamos do processo inteiro. São 17 anos e R$ 9,8 bilhões+ em licitações ganhas por empresas em todo o Brasil.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#gestaoempresarial #socios #empresasbrasileiras #vendasparaogoverno #estrategiaempresarial",
+    "alt_text": "Carrossel de 7 slides em fundo azul-marinho: 1) Você não precisa entender de governo para vender para ele. Precisa de quem entenda por você. 2) Sozinho, o dono vira pesquisador, redator e despachante. 3) Com a gente, as oportunidades chegam ao seu painel, filtradas pelo que você vende. 4) Você decide em um clique e informa o seu valor mínimo. 5) Preparamos a proposta, disputamos e acompanhamos até o resultado, com robô próprio que nunca passa do seu limite. 6) R$ 9,8 bilhões+ em licitações ganhas, 17 anos. 7) O próximo contrato começa com uma conversa. (11) 93624-7039. Logo Santos & Portela em cada slide.",
+    "headline": "Você não precisa entender de governo para vender para ele. Precisa de quem entenda por você.",
+    "angulo": "I",
+    "publico": "dono/sócio/CEO de empresa",
+    "fundo": "escuro",
+    "arcos": "ancora, diagonal, canto, s, trio, diagonal, canto",
+    "mecanismo": "paradoxo / transferência do processo",
+    "estrutura": "negação + virada em itálico; slides de jornada do cliente; prova numérica; CTA",
+    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. | Checagem de decisões pelo publicador (11h57): nenhuma frase desatualizada."
   }
 ]
