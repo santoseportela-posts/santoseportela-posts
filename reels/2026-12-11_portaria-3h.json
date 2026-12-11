@@ -1,0 +1,27 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "Prédio público",
+    "também precisa",
+    "de vigilante",
+    "às 3 da manhã."
+   ],
+   "em": "Uma empresa é paga para estar lá. Pode ser a sua.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "A gente",
+    "leva a sua",
+    "empresa",
+    "até esse cliente."
+   ],
+   "em": "Especialistas do começo ao contrato, em todo o Brasil.",
+   "sub": "R$ 9,8 bilhões+ em licitações ganhas.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.6
+}
