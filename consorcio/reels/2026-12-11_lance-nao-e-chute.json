@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"kicker": "Estratégia de lance", "linhas": ["Lance não", "é chute."], "em": "É conta feita antes da assembleia.", "dur": 4.6},
+  {"linhas": ["Lance livre,", "lance embutido,", "lance fixo."], "em": "Cada grupo tem as suas regras.", "sub": "O lance embutido usa parte do próprio crédito.", "dur": 5.2},
+  {"linhas": ["O consultor estuda", "o grupo com você"], "em": "e monta o lance que cabe no seu plano.", "dur": 5.0},
+  {"linhas": ["Contemplação é", "por sorteio ou lance,", "sem data prometida."], "em": "A estratégia é o que se planeja.", "sub": "Comente SIMULAR", "dur": 5.0}
+ ],
+ "final_dur": 2.6
+}
