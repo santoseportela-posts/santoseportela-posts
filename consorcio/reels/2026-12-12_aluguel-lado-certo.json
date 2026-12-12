@@ -1,0 +1,53 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Estratégia de patrimônio",
+   "linhas": [
+    "Aluguel é renda."
+   ],
+   "em": "Para quem está do lado certo.",
+   "dur": 4.4
+  },
+  {
+   "linhas": [
+    "A estratégia:",
+    "uma carta maior",
+    "do que o imóvel."
+   ],
+   "em": "Contemplação por sorteio ou lance, sem data.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Exemplo:",
+    "carta de R$ 850 mil",
+    "para um imóvel",
+    "de R$ 250 mil."
+   ],
+   "em": "Contemplada, pode ser vendida com ágio.",
+   "sub": "Simulação ilustrativa. Contemplação por sorteio ou lance, sem prazo garantido. Ágio sujeito a negociação de mercado. Não é promessa de rentabilidade.",
+   "dur": 5.8
+  },
+  {
+   "linhas": [
+    "Imóvel comprado",
+    "à vista, com poder",
+    "de negociação."
+   ],
+   "em": "Os próximos podem ir para aluguel.",
+   "sub": "Do ganho saem as parcelas pagas e o imposto. Consulte seu contador.",
+   "dur": 5.4
+  },
+  {
+   "linhas": [
+    "Monte a conta",
+    "com um consultor."
+   ],
+   "em": "E veja se a estratégia cabe no seu plano.",
+   "sub": "Comente SIMULAR",
+   "dur": 4.6
+  }
+ ],
+ "final_dur": 2.6
+}
