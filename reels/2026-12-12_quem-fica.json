@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["O contrato", "com o governo", "pode durar", "anos."],
+   "em": "Quem cuida dele também precisa durar.", "dur": 4.8},
+  {"linhas": ["36 clientes", "estão conosco", "há mais de", "10 anos."],
+   "em": "31% da nossa carteira.",
+   "sub": "17 anos no mercado público. Key Account dedicado do primeiro passo ao contrato.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}

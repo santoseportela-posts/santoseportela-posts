@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Antes de vender", "para o governo,", "conheça", "quem compra."],
+   "em": "Já treinamos e assessoramos 123 órgãos públicos.", "dur": 4.8},
+  {"linhas": ["Sua empresa", "entra sabendo", "o que o outro", "lado espera."],
+   "em": "Experiência dos dois lados do balcão.",
+   "sub": "17 anos no mercado público. Atuação em todo o Brasil.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}
