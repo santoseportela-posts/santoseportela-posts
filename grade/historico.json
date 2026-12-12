@@ -979,5 +979,21 @@
     "publicado_em": "2026-12-12T13:20:05-03:00",
     "angulo": "F",
     "publico": "dono/sócio/CEO de empresa"
+  },
+  {
+    "perfil": "licitacoes",
+    "horario": "18h00",
+    "formato": "reels",
+    "headline": "Antes de vender para o governo, conheça quem compra. Já treinamos e assessoramos 123 órgãos públicos.",
+    "angulo": "H",
+    "publico": "empreendedor",
+    "fundo": "claro",
+    "arcos": "reels padrão (canto inferior direito)",
+    "mecanismo": "conhecer o comprador / autoridade dos dois lados",
+    "estrutura": "conselho de vendas + prova em itálico; cena 2 consequência + diferencial",
+    "media_id": "18028393847714161",
+    "permalink": "",
+    "publicado_em": "2026-12-12T18:00:05-03:00",
+    "data": "2026-12-12"
   }
 ]
