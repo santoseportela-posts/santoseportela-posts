@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Sua empresa", "vende para", "clínicas", "particulares?"],
+   "em": "O hospital público compra o mesmo produto.", "dur": 4.8},
+  {"linhas": ["Ele só", "ainda não", "comprou", "de você."],
+   "em": "Todo segmento tem espaço no mercado público.",
+   "sub": "Especialistas em todo o Brasil. 28 mil+ processos disputados em 17 anos.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}

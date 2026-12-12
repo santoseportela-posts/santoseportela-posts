@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Sua empresa", "tem comercial,", "financeiro", "e RH."],
+   "em": "E quem cuida das vendas para o governo?", "dur": 4.8},
+  {"linhas": ["Não falta", "oportunidade.", "Falta", "departamento."],
+   "em": "O departamento de licitações completo da sua empresa.",
+   "sub": "Há 17 anos. R$ 9,8 bilhões+ em licitações ganhas.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}
