@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Seu melhor", "vendedor não", "sabe vender", "para o governo."],
+   "em": "E nem precisa.", "dur": 4.8},
+  {"linhas": ["Aqui, sua empresa", "ganha um", "departamento", "inteiro."],
+   "em": "Key Account dedicado e especialistas.",
+   "sub": "Do primeiro passo à gestão do contrato. 115+&nbsp;clientes ativos em todo o&nbsp;Brasil.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}

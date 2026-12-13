@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Vender para", "o governo", "no improviso"],
+   "em": "é apostar o contrato.", "dur": 4.8},
+  {"linhas": ["Aqui, cada etapa", "tem método", "e tem dono."],
+   "em": "Estratégia, execução e segurança.",
+   "sub": "Especialistas e assessoria jurídica do começo ao contrato. 28&nbsp;mil+ processos disputados.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}
