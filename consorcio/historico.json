@@ -583,5 +583,34 @@
     "permalink": "https://www.instagram.com/p/Dg3OPGfDtzw/",
     "publicado_em": "2026-12-12T18:00:05-03:00",
     "data": "2026-12-12"
+  },
+  {
+    "perfil": "consorcio",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18105547274553437",
+    "permalink": "https://www.instagram.com/reel/Dg3mPCAhYS1/",
+    "tentativas": 2,
+    "publicado_em": "2026-12-12T21:31:00-03:00",
+    "erro": "",
+    "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-12_aluguel-lado-certo_capa.jpg",
+    "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma). Arquivos confirmados no main pela API do GitHub com o mesmo tamanho (o ambiente de produção não alcança raw.githubusercontent.com; repositório público). | Checagem de decisões pelo publicador (21h26): nenhuma frase desatualizada. | 21h30: raw.githubusercontent devolveu application/octet-stream (1 recusa, nada publicado); publicado via jsDelivr, mesmo arquivo do repositório.",
+    "horario": "21h30",
+    "formato": "reels",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-12_aluguel-lado-certo.mp4"
+    ],
+    "headline": "Aluguel é renda. Para quem está do lado certo.",
+    "angulo": "A",
+    "tese": "3 - Imóvel quitado sem banco (imóveis seguintes para aluguel)",
+    "persona": "proprietário que quer imóvel para renda",
+    "categoria": "Imóveis",
+    "mecanismo": "inversão (pagar aluguel x receber aluguel)",
+    "estrutura": "afirmação curta + condição em itálico",
+    "fundo": "claro",
+    "arcos": "padrão do reels.html",
+    "legenda": "Quem paga aluguel financia o patrimônio de alguém. Quem recebe está construindo o próprio.\n\nA estratégia: uma carta de crédito maior do que o imóvel. Exemplo: carta de R$ 850 mil para um imóvel de R$ 250 mil. Contemplada por sorteio ou lance, sem data prometida, a carta pode ser vendida com ágio negociado, e o imóvel sai à vista, com poder de negociação. Os próximos podem ir para aluguel tradicional ou por temporada. Do ganho saem as parcelas pagas e o imposto (consulte seu contador), e taxa, fundo de reserva, seguro e reajuste entram na conta.\n\nDesde 2019, 4 mil clientes contemplados.\n\nComente SIMULAR ou chame no direct que um consultor monta a sua simulação.\n\nSimulação ilustrativa. Contemplação por sorteio ou lance, sem prazo garantido. Ágio sujeito a negociação de mercado. Não é promessa de rentabilidade.\n\n#consorciodeimoveis #consorcio #investimento #santoseportelaconsorcio",
+    "alt_text": "Reels: Aluguel é renda. Para quem está do lado certo. Uma carta maior do que o imóvel. Exemplo: carta de R$ 850 mil para um imóvel de R$ 250 mil; contemplada, pode ser vendida com ágio. Imóvel comprado à vista; os próximos podem ir para aluguel. Simulação ilustrativa. Comente SIMULAR.",
+    "data": "2026-12-12"
   }
 ]
