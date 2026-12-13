@@ -1044,5 +1044,33 @@
     "mecanismo": "pergunta de investidor / concentração de carteira",
     "estrutura": "pergunta do investidor + resposta em itálico; risco → mercado → horizonte → método → longevidade → CTA",
     "data": "2026-12-12"
+  },
+  {
+    "perfil": "licitacoes",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18038608280854056",
+    "permalink": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-12T22:30:05-03:00",
+    "erro": "",
+    "teste_publico": "ok",
+    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. Checagem de decisões do publicador (22h26): nenhuma frase desatualizada.",
+    "horario": "22h30",
+    "formato": "reels",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-12_quem-fica.mp4"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-12_quem-fica_capa.jpg",
+    "legenda": "Um contrato com o governo pode acompanhar a sua empresa por anos. A pergunta é quem vai estar ao seu lado durante todo esse tempo.\n\nNa Santos & Portela, 36 clientes estão conosco há mais de 10 anos: 31% da carteira. Cada empresa tem um Key Account dedicado, do primeiro passo à gestão do contrato, e uma equipe de especialistas com 17 anos no mercado público, em todo o Brasil.\n\nContrato longo pede parceiro que fica.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#donodeempresa #gestaoempresarial #negociosnobrasil #vendasparaogoverno #planejamento2027",
+    "alt_text": "Reels em fundo azul-marinho: 'O contrato com o governo pode durar anos. Quem cuida dele também precisa durar.' Depois: '36 clientes estão conosco há mais de 10 anos. 31% da nossa carteira.' 17 anos no mercado público, Key Account dedicado do primeiro passo ao contrato. Logo Santos & Portela no final.",
+    "headline": "O contrato com o governo pode durar anos. Quem cuida dele também precisa durar.",
+    "angulo": "E",
+    "publico": "dono/sócio/CEO de empresa",
+    "fundo": "escuro",
+    "arcos": "reels padrão (canto inferior direito)",
+    "mecanismo": "consequência / longevidade",
+    "estrutura": "fato sobre duração + exigência em itálico; cena 2 prova numérica + Key Account",
+    "data": "2026-12-12"
   }
 ]
