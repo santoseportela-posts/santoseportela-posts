@@ -74,6 +74,20 @@ Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o
 | alertas "10, 5 e 2 dias" (ou qualquer número de alerta) | "a validade de cada documento acompanhada pela equipe" | Licitações | 08/12/2026 |
 | "formulário de 19 campos" (ou outra contagem do sistema) | "resumo com o que importa para decidir" | Licitações | 08/12/2026 |
 
+## 6. Facebook: tudo o que sai no Instagram sai também na página do Facebook (cliente, 13/12/2026)
+Pedido do cliente em 13/12/2026, em definitivo: **toda publicação** de licitações e de consórcio sai também na
+página do Facebook do mesmo perfil, **na mesma grade e no mesmo horário** do Instagram (Reels, carrossel, estático,
+story e o post de novo cliente das 15h). Mesma peça, mesma legenda, mesmo alt text, e as mesmas travas deste arquivo.
+- **Licitações:** página "Santos & Portela Licitações", Supermetrics `ds_id FB`, `account_id 1005182349341317`.
+- **Consórcio:** página "Santos & Portela Consórcio", Supermetrics `ds_id FB`, `account_id 1020504747816370`.
+- Nunca cruzar: peça de licitações só na página de licitações; peça do consórcio só na do consórcio.
+- Como publicar: seção 3A do PRODUCAO_PUBLICACAO.md. Publicação automática autorizada pelo cliente (aprovação das
+  duas páginas dada no Supermetrics em 13/12/2026).
+- Publicações anteriores (07 a 12/12, feed): republicadas no Facebook em 13/12/2026, na ordem do Instagram (registro
+  em `facebook/republicacao-2026-12-13.json`). Ficaram de fora os stories antigos (expiram em 24 h) e 5 peças cuja
+  arte tinha fato desatualizado ou proibido (consórcio 07/12 12h00, 08/12 18h00, 09/12 12h00, 09/12 21h30;
+  licitações 09/12 12h00, com horários de envio na arte, seção 2.2).
+
 ## 4. Como cada tarefa aplica este arquivo
 - **Produção (madrugada):** lê este arquivo antes de tudo; usa só os fatos vigentes; zero frases da seção 3.
 - **Conferência (03h45):** em cada item das filas do dia, procura as frases da seção 3 e qualquer fato que contrarie
@@ -84,6 +98,7 @@ Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o
   fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **13/12/2026:** toda publicação sai também na página do Facebook do perfil, na mesma grade do Instagram (seção 6).
 - **09/12/2026:** números do consórcio são da Santos & Portela Consórcio e substituem os de 05/12 (seção 1.1).
   Carro-chefe de patrimônio (1.2). Regra nº 0 de propagação (topo).
 - **08/12/2026:** público-alvo de licitações (2.1). Sistema: robô/IA/sistema liberados como próprios, trava de

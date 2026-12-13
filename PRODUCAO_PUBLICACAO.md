@@ -65,12 +65,32 @@ Para cada perfil, pegue os itens da fila de hoje cujo `horario` está entre agor
 8. Mensagem ao cliente: uma por execução, curta: perfil, horário, formato, headline e link.
 Item ausente na fila: PushNotification "ALERTA (perfil HHhMM): peça não encontrada na fila" e encerre (a rede resolve).
 
+## 3A. Facebook (cliente, 13/12/2026): mesma peça, mesmo horário, na página do perfil
+Logo depois de publicar um item no Instagram (seção 3, passo 3), publique o MESMO item na página do Facebook do
+perfil, pelo Supermetrics `manage_social_media` `action publish`, `ds_id FB`, sem `publish_at`:
+- Licitações: `account_id 1005182349341317` · Consórcio: `account_id 1020504747816370`. Nunca cruzar.
+- **URLs:** imagens (JPG) podem ir com a URL raw.githubusercontent.com do item. **Vídeo (MP4) NÃO**: o raw devolve
+  `application/octet-stream` e o Supermetrics recusa. Use o jsDelivr fixado no commit atual:
+  `https://cdn.jsdelivr.net/gh/santoseportela-posts/santoseportela-posts@<SHA de git rev-parse HEAD>/<caminho>`
+  (o `@main` do jsDelivr às vezes responde 403; com o SHA funciona).
+- reels → `content_type VIDEO`, `media_url`, `caption`, `platform_options {"video_type": "REEL"}`; acompanhe o job com
+  `status` (job_id, wait_seconds 50) · carrossel → `CAROUSEL`, `media_urls`, `caption`, `alt_text` · estático →
+  `IMAGE`, `media_url`, `caption`, `alt_text` · story → `STORY`, `media_url` (sem legenda).
+- A legenda é a mesma do Instagram, já com a checagem de decisões do passo 0 aplicada.
+- Grave no item da fila: `fb_status` (`publicado`/`falhou`), `fb_media_id`, `fb_permalink`, `fb_erro`.
+- Erro: confira com `status` antes de repetir; até 3 tentativas. Falha no Facebook **não** desfaz nem atrasa o
+  Instagram; registre `fb_status: "falhou"` e deixe para a rede de segurança.
+- `approval_required` ou `SCOPE_UPGRADE_REQUIRED`: não insista; PushNotification "FACEBOOK SEM PERMISSÃO (perfil):"
+  com o link que veio no erro, para o cliente aprovar.
+
 ## 4. Rede de segurança (de hora em hora)
 Confira nas duas filas de hoje todo item com `horario` já passado há mais de 5 minutos:
 - `publicado`: nada a fazer. `publicando` há mais de 15 min, `pronto` ou `falhou`: confira se entrou (seção 3, passo 4);
   se entrou, só registre; se não, publique na hora (seção 3, incluindo a checagem de decisões do passo 0) e registre com
   `observacao: "publicado pela rede de segurança"`.
 - Item que deveria existir pela grade e não existe na fila: seção 5.
+- Facebook (seção 3A): todo item `publicado` no Instagram cujo `fb_status` não seja `publicado` (vazio, `falhou`):
+  confira com Supermetrics `status` se entrou; se não, publique na página do perfil e registre.
 Tudo certo: encerre em silêncio.
 
 ## 5. Plano B (peça ausente)
