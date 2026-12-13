@@ -2,15 +2,15 @@
  {
   "perfil": "consorcio",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
-  "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "status": "publicado",
+  "media_id": "17895807612460371",
+  "permalink": "https://www.instagram.com/reel/Dg4lnBShRNT/",
+  "tentativas": 2,
+  "publicado_em": "2026-12-13T06:45-03:00",
   "erro": "",
   "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-13_contemplada-pronta_capa.jpg",
   "data": "2026-12-13",
-  "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma).",
+  "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma). IG: raw devolveu octet-stream (1ª tentativa recusada, nada publicado); publicado via jsDelivr fixado no SHA 9690dc6.",
   "horario": "06h45",
   "formato": "reels",
   "arquivos": [
@@ -26,7 +26,11 @@
   "fundo": "escuro",
   "arcos": "padrão do reels.html",
   "legenda": "Tem capital e não quer esperar a contemplação? Então esperar não precisa ser o seu plano.\n\nA carta já contemplada é para quem quer usar o crédito agora: uma entrada negociada, que no mercado costuma ficar entre 20% e 40% do crédito, e as parcelas restantes seguem na carta. Imóvel, carro ou caminhão comprado à vista, com poder de negociação. Taxa, fundo de reserva, seguro e reajuste entram no custo, e a disponibilidade de cada carta é consultada com o consultor.\n\nDesde 2019, 4 mil clientes contemplados.\n\nComente SIMULAR ou chame no direct que um consultor monta a sua simulação.\n\nSimulação ilustrativa. Contemplação por sorteio ou lance, sem prazo garantido. Ágio sujeito a negociação de mercado. Não é promessa de rentabilidade.\n\n#cartacontemplada #consorcio #investimento #santoseportelaconsorcio",
-  "alt_text": "Reels: Esperar a contemplação é uma escolha. Não uma obrigação. Para quem tem capital e não quer esperar, a carta já contemplada. Exemplo: entrada de 20% a 40% do crédito, negociada; o restante segue nas parcelas. Compra à vista, com poder de negociação. Simulação ilustrativa. Comente SIMULAR."
+  "alt_text": "Reels: Esperar a contemplação é uma escolha. Não uma obrigação. Para quem tem capital e não quer esperar, a carta já contemplada. Exemplo: entrada de 20% a 40% do crédito, negociada; o restante segue nas parcelas. Compra à vista, com poder de negociação. Simulação ilustrativa. Comente SIMULAR.",
+  "fb_status": "publicado",
+  "fb_media_id": "1020504747816370_122132962479122588",
+  "fb_permalink": "https://www.facebook.com/reel/2622092348269142/",
+  "fb_erro": ""
  },
  {
   "perfil": "consorcio",
