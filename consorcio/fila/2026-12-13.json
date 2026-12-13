@@ -67,11 +67,11 @@
   {
     "perfil": "consorcio",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
-    "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "status": "publicado",
+    "media_id": "17967701751253658",
+    "permalink": "https://www.instagram.com/stories/santoseportelaconsorcio/4051493286103010667",
+    "tentativas": 1,
+    "publicado_em": "2026-12-13T18:00-03:00",
     "erro": "",
     "cover_url": "",
     "data": "2026-12-13",
@@ -91,7 +91,11 @@
     "fundo": "escuro",
     "arcos": "canto",
     "legenda": "",
-    "alt_text": "Story: Prometeram o carro contemplado no mês que vem? Desconfie. Contemplação é por sorteio ou lance, sem data. Responda SIMULAR e um consultor te chama."
+    "alt_text": "Story: Prometeram o carro contemplado no mês que vem? Desconfie. Contemplação é por sorteio ou lance, sem data. Responda SIMULAR e um consultor te chama.",
+    "fb_status": "publicado",
+    "fb_media_id": "1763839658599639",
+    "fb_permalink": "",
+    "fb_erro": ""
   },
   {
     "perfil": "consorcio",
