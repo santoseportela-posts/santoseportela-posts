@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Toda escola", "nova chega", "vazia."],
+   "em": "Mesa, cadeira, armário: o governo compra.", "dur": 4.8},
+  {"linhas": ["Quem mobilia", "pode ser", "a sua empresa."],
+   "em": "Todo segmento tem espaço no mercado público.",
+   "sub": "Especialistas em todo o Brasil. 17 anos e 115+ clientes ativos.", "dur": 5.2}
+ ],
+ "final_dur": 2.6
+}
