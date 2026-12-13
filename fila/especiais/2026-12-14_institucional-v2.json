@@ -1,0 +1,32 @@
+{
+ "descricao": "Reels institucional avulso pedido pelo cliente em 13/12/2026 (vídeo v2, 89 s, enviado pelo cliente como o correto). Só feed (Reels) em 14/12/2026 às 10h10, no Instagram (Windsor.ai) e na página do Facebook (Supermetrics). Stories cancelados pelo cliente: o vídeo passa de 60 s e não cabe inteiro no story.",
+ "itens": [
+  {
+   "perfil": "licitacoes",
+   "data": "2026-12-14",
+   "horario": "10h10",
+   "formato": "reels",
+   "arquivos": [
+    "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-14_institucional-v2.mp4"
+   ],
+   "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-14_institucional-v2_capa.jpg",
+   "video_fb": "https://cdn.jsdelivr.net/gh/santoseportela-posts/santoseportela-posts@0f18917e7b3fab53a39f0cc59aec7d994b62f023/reels/2026-12-14_institucional-v2.mp4",
+   "legenda": "Sua empresa tem capacidade para vender ao governo. Então por que ainda perde contratos? Quase sempre, falta método.\n\nA Santos & Portela é o departamento de licitações completo da sua empresa. Desde 2009, são R$ 9,8 bilhões+ em licitações ganhas e 28 mil+ processos disputados em todo o Brasil, com matriz em Alphaville/SP.\n\nDo primeiro edital à gestão do contrato: captação das oportunidades certas para o seu negócio, documentos, propostas e sessões de disputa, suporte jurídico, um Key Account dedicado e análise de editais, preços e concorrentes com auxílio da IA.\n\nLicitação não admite improviso.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#gestaoempresarial #empresarios #negociosnobrasil #vendasparaogoverno #receitaprevisivel",
+   "alt_text": "Reels institucional de 89 segundos em azul-marinho e creme: 'Sua empresa tem capacidade para vender ao governo. Por que ainda perde contratos?' Depois: o departamento de licitações completo da sua empresa; R$ 9,8 bi+ em licitações ganhas; a trajetória de 2009 a 2026; diferenciais (Key Account dedicado, Nova Lei 14.133/2021, inteligência artificial); o que fazemos (captação nacional, gestão completa, suporte jurídico); o sistema no celular; final com WhatsApp (11) 93624-7039 e a logo Santos & Portela.",
+   "headline": "Sua empresa tem capacidade para vender ao governo. Por que ainda perde contratos?",
+   "publico": "dono/sócio/CEO de empresa",
+   "teste_publico": "ok",
+   "conferido": true,
+   "status": "pronto",
+   "media_id": "",
+   "permalink": "",
+   "tentativas": 0,
+   "publicado_em": "",
+   "erro": "",
+   "fb_status": "",
+   "fb_media_id": "",
+   "fb_permalink": "",
+   "fb_erro": ""
+  }
+ ]
+}
