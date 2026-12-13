@@ -56,7 +56,8 @@ licitação) e HASHTAGS.md. Sem mudança hoje.
 ### 2.2 Sistema próprio (cliente, 08 e 09/12/2026)
 Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o SISTEMA.md onde divergir.
 - **Liberados em posts públicos e anúncios:** robô de lances, IA e sistema, **sempre como próprios** ("robô próprio",
-  "IA própria", "sistema próprio"). IA sempre "com auxílio da IA" e potencializando os especialistas.
+  "IA própria", "sistema próprio"). IA sempre como **própria** e de apoio: "com auxílio da nossa IA própria"
+  (cliente, 13/12/2026: a IA é própria e isso tem de ser citado), potencializando os especialistas.
 - Envio de oportunidades **de segunda a sexta** (sábado só emergenciais).
 - **Trava de imagem:** nada que desabone o sistema ou a equipe (falhas, erros, correções, dependência de portais,
   tarefas manuais como limitação, limites internos, atrasos, inadimplência, tecnologia substituindo especialistas).
@@ -73,7 +74,10 @@ Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória pa
   expectativa ("Meta", "Rumo a", "Meta 2027"). Resultado real = só os números do site. Nunca meta como resultado
   alcançado; nunca promessa de resultado a uma empresa específica.
 - Painel do cliente em todo vídeo, sempre recriado e rotulado "Imagem ilustrativa" (nada de tela real, órgão real
-  ou cliente real). IA sempre "com auxílio da IA"; "sistema próprio"; "painel do cliente".
+  ou cliente real). IA sempre "com auxílio da nossa IA própria"; "sistema próprio"; "painel do cliente".
+- **Locução obrigatória** (cliente, 13/12/2026): todo vídeo âncora tem narração em português, no padrão do vídeo
+  institucional v2 (voz masculina grave e corporativa). Sem locução, não sai.
+- **Entrega por e-mail:** master 9:16, 4:5, cortes de 15 s e 30 s e os textos do anúncio vão por e-mail ao cliente.
 
 ## 3. Frases desatualizadas: PROIBIDAS em qualquer peça nova
 
@@ -109,6 +113,8 @@ story e o post de novo cliente das 15h). Mesma peça, mesma legenda, mesmo alt t
   fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **13/12/2026 (3):** IA sempre citada como própria (2.2 e 2.3); vídeo âncora com locução obrigatória e entrega
+  por e-mail (2.3).
 - **13/12/2026 (2):** vídeo âncora semanal de quinta para tráfego pago, no lugar do Reels 13h00/story 13h20;
   metas futuras de +40% a +57% liberadas como meta/expectativa (seção 2.3).
 - **13/12/2026:** toda publicação sai também na página do Facebook do perfil, na mesma grade do Instagram (seção 6).

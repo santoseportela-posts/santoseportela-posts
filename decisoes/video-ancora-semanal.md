@@ -28,7 +28,8 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
   benefícios da seção A do decisoes/sistema-beneficios-cliente.md. Pode mostrar uma parte do painel por vídeo
   (oportunidades no painel, decisão com um clique, acompanhamento por fases, resultado acumulado e relatório,
   empenhos e atas, app no celular).
-- IA sempre **"com auxílio da IA"**, potencializando os especialistas; nunca a tecnologia no lugar da equipe.
+- IA sempre como **própria**: **"com auxílio da nossa IA própria"** (cliente, 13/12/2026), potencializando os
+  especialistas; nunca a tecnologia no lugar da equipe. Sistema sempre "sistema próprio".
 
 ## 3. Números: reais x metas (regra do cliente)
 - **Resultado real** = só os números do site (instruções do projeto, seção 1): R$ 9,8 bilhões+ em licitações ganhas;
@@ -51,17 +52,35 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 - Nunca tela real; nunca nome de prefeitura, órgão ou cliente real; nunca "taxa de conversão 100%" nem valor que
   pareça resultado real de cliente. Use órgãos genéricos ("Prefeitura Municipal", "Secretaria de Saúde") e valores redondos.
 
+## 4A. Locução (obrigatória, cliente 13/12/2026)
+- Todo vídeo âncora tem **narração em português do Brasil**, no padrão do vídeo institucional v2 enviado pelo cliente
+  (reels/2026-12-14_institucional-v2.mp4): voz masculina grave, corporativa, ritmo firme. **Sem locução, não publica.**
+- Voz fixa: ElevenLabs **"Samuel - Deep & Corporate"**, voice_id `F6z5r8W1ZxTsvUyVlvpG`, modelo `eleven_v4`,
+  1 take (generations_count 1). Gere a locução em blocos por cena (ou inteira) e use os tempos das palavras
+  (campo `words`) para sincronizar as cenas e as legendas na tela.
+- Baixe o MP3 pelo `content_url` do creative_get_flow_run_status (domínio elevenlabsusercontent.com, que precisa estar
+  liberado nas configurações de rede do Claude). Mixe com ffmpeg (voz em -16 LUFS; trilha discreta opcional bem baixa).
+- Se o download da locução falhar: NÃO publique sem locução; PushNotification "ÂNCORA SEM LOCUÇÃO:" com o motivo e
+  deixe a rede de segurança cobrir 13h00 com o plano B.
+
 ## 5. Entregas por semana
 1. **Master 9:16** (1080x1920), 45 a 75 s, com legendas na tela (funciona sem som), gancho nos 2 primeiros segundos,
    CTA final com WhatsApp (11) 93624-7039 e logo oficial (PNG, nunca redesenhada). Publicado às 13h00.
 2. **Cortes para anúncio:** 15 s e 30 s em 9:16, e o master em **4:5** (1080x1350) para o feed dos anúncios.
-   Ficam em `ancora/AAAA-MM-DD/` e vão para o cliente por mensagem (não são publicados organicamente).
+   Ficam em `ancora/AAAA-MM-DD/` e vão para o cliente **por e-mail** (não são publicados organicamente).
 3. **Story 13h20** chamando para o vídeo (kit/story.py).
 4. **Pacote de anúncio** (`ancora/AAAA-MM-DD/anuncio.md`): 3 textos principais (dor, ambição, prova) com até
    125 caracteres, 3 títulos com até 40, descrição, CTA sugerido ("Enviar mensagem" / "Saiba mais"), público sugerido
    e a hipótese de performance.
 5. Legenda do feed no padrão (HASHTAGS.md, CTA "O próximo contrato começa com uma conversa. Fale com nosso time:
    (11) 93624-7039.").
+
+## 5A. Entrega por e-mail (cliente, 13/12/2026)
+- Gmail (send_message) para **paulohgport@gmail.com**. Assunto: "Vídeo âncora da semana (DD/MM): <headline>".
+- Corpo: tema, público, headline, roteiro da locução, metas usadas, legenda do feed e o pacote de anúncio completo
+  (textos, títulos, descrição, CTA, público, hipótese) + links de download de cada vídeo (raw.githubusercontent.com).
+- Anexos: os vídeos (master 9:16, 4:5, corte 30 s, corte 15 s), respeitando 25 MB por e-mail; se passar, divida em
+  mais e-mails ("parte 2/2"). Anexe pelo file reference `sha256:<hash>:<caminho absoluto>`.
 
 ## 6. Qualidade
 "Vídeo excepcional": movimento real (números contando, cenas do painel deslizando, transições), fotografia/tipografia
