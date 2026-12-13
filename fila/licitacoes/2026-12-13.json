@@ -9,14 +9,14 @@
   "publicado_em": "",
   "erro": "",
   "teste_publico": "ok",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão.",
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs conferidas pela API do GitHub (repositório público, arquivos no main, tamanhos iguais aos locais); o curl ao raw.githubusercontent.com é bloqueado pelo proxy desta sessão. | Conferência 03h45: refeito para a decisão de 13/12/2026 (IA sempre citada como própria): texto do vídeo e legenda passaram de \"com auxílio da IA\" para \"com auxílio da nossa IA própria\"; quadro conferido.",
   "horario": "05h00",
   "formato": "reels",
   "arquivos": [
    "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-13_proposta-pronta.mp4"
   ],
   "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-13_proposta-pronta_capa.jpg",
-  "legenda": "Proposta montada na véspera, preço fechado na pressa, documento conferido no susto. É assim que muita empresa boa perde um contrato que podia ser dela.\n\nNa Santos & Portela, a proposta chega pronta antes da hora: nossa equipe prepara, confere e cadastra cada detalhe, com auxílio da IA e de um sistema próprio, e a validade de cada documento é acompanhada pela equipe. Você define o seu limite de preço; nossos especialistas cuidam do resto. São 17 anos e 28 mil+ processos disputados em todo o Brasil.\n\nLicitação não admite improviso.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#gestaoempresarial #donodeempresa #empresasbrasileiras #vendasparaogoverno #gestaoderisco",
+  "legenda": "Proposta montada na véspera, preço fechado na pressa, documento conferido no susto. É assim que muita empresa boa perde um contrato que podia ser dela.\n\nNa Santos & Portela, a proposta chega pronta antes da hora: nossa equipe prepara, confere e cadastra cada detalhe, com auxílio da nossa IA própria e de um sistema próprio, e a validade de cada documento é acompanhada pela equipe. Você define o seu limite de preço; nossos especialistas cuidam do resto. São 17 anos e 28 mil+ processos disputados em todo o Brasil.\n\nLicitação não admite improviso.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#gestaoempresarial #donodeempresa #empresasbrasileiras #vendasparaogoverno #gestaoderisco",
   "alt_text": "Reels em fundo azul-marinho: 'Sua empresa ainda monta a proposta na véspera? Preço feito na pressa custa contrato.' Depois: 'Aqui, ela chega pronta e conferida. Sistema próprio e especialistas.' Final com a logo Santos & Portela.",
   "headline": "Sua empresa ainda monta a proposta na véspera? Aqui, ela chega pronta e conferida.",
   "angulo": "J",
