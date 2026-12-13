@@ -64,6 +64,17 @@ Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o
   dias de antecedência, horários de envio.
 - O sistema não tem nome comercial; "honorários", nunca "mensalidade"; nunca nome de cliente; nada de tela real.
 
+### 2.3 Vídeo âncora semanal para tráfego pago (cliente, 13/12/2026)
+Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória para produção e conferência de quinta).
+- **Toda quinta-feira**, logo depois das 08h00, a tarefa "ÂNCORA SEMANAL" produz UM vídeo focado 100% em captação
+  de lead (anúncio Meta Ads + feed). Ele ocupa o **Reels das 13h00 e o story das 13h20 de quinta**: às quintas a
+  Produção Licitações A **não produz** esses dois itens e a Conferência das 03h45 **não os cobra**.
+- **Metas futuras liberadas:** número real do site +40% a +57%, sempre rotulado como meta / resultado futuro /
+  expectativa ("Meta", "Rumo a", "Meta 2027"). Resultado real = só os números do site. Nunca meta como resultado
+  alcançado; nunca promessa de resultado a uma empresa específica.
+- Painel do cliente em todo vídeo, sempre recriado e rotulado "Imagem ilustrativa" (nada de tela real, órgão real
+  ou cliente real). IA sempre "com auxílio da IA"; "sistema próprio"; "painel do cliente".
+
 ## 3. Frases desatualizadas: PROIBIDAS em qualquer peça nova
 
 | Proibido (desatualizado) | Usar no lugar | Perfil | Desde |
@@ -98,6 +109,8 @@ story e o post de novo cliente das 15h). Mesma peça, mesma legenda, mesmo alt t
   fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **13/12/2026 (2):** vídeo âncora semanal de quinta para tráfego pago, no lugar do Reels 13h00/story 13h20;
+  metas futuras de +40% a +57% liberadas como meta/expectativa (seção 2.3).
 - **13/12/2026:** toda publicação sai também na página do Facebook do perfil, na mesma grade do Instagram (seção 6).
 - **09/12/2026:** números do consórcio são da Santos & Portela Consórcio e substituem os de 05/12 (seção 1.1).
   Carro-chefe de patrimônio (1.2). Regra nº 0 de propagação (topo).
