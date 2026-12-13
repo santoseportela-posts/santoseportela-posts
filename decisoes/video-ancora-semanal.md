@@ -58,8 +58,9 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 - Voz fixa: ElevenLabs **"Samuel - Deep & Corporate"**, voice_id `F6z5r8W1ZxTsvUyVlvpG`, modelo `eleven_v4`,
   1 take (generations_count 1). Gere a locução em blocos por cena (ou inteira) e use os tempos das palavras
   (campo `words`) para sincronizar as cenas e as legendas na tela.
-- Baixe o MP3 pelo `content_url` do creative_get_flow_run_status (domínio elevenlabsusercontent.com, que precisa estar
-  liberado nas configurações de rede do Claude). Mixe com ffmpeg (voz em -16 LUFS; trilha discreta opcional bem baixa).
+- Baixe o MP3 pelo `content_url` do creative_get_flow_run_status (domínio elevenlabsusercontent.com). A locução está
+  autorizada pelo cliente (o vídeo v2 foi narrado assim no Claude Code, área de sistemas). Se o domínio estiver
+  bloqueado no ambiente da tarefa, o problema é a configuração de rede do ambiente, não a autorização. Mixe com ffmpeg (voz em -16 LUFS; trilha discreta opcional bem baixa).
 - Se o download da locução falhar: NÃO publique sem locução; PushNotification "ÂNCORA SEM LOCUÇÃO:" com o motivo e
   deixe a rede de segurança cobrir 13h00 com o plano B.
 
@@ -76,7 +77,7 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
    (11) 93624-7039.").
 
 ## 5A. Entrega por e-mail (cliente, 13/12/2026)
-- Gmail (send_message) para **paulohgport@gmail.com**. Assunto: "Vídeo âncora da semana (DD/MM): <headline>".
+- Gmail (send_message) para **paulo@santoseportela.com.br**. Assunto: "Vídeo âncora da semana (DD/MM): <headline>".
 - Corpo: tema, público, headline, roteiro da locução, metas usadas, legenda do feed e o pacote de anúncio completo
   (textos, títulos, descrição, CTA, público, hipótese) + links de download de cada vídeo (raw.githubusercontent.com).
 - Anexos: os vídeos (master 9:16, 4:5, corte 30 s, corte 15 s), respeitando 25 MB por e-mail; se passar, divida em
