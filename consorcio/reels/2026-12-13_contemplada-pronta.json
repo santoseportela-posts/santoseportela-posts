@@ -1,0 +1,55 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Carta contemplada",
+   "linhas": [
+    "Esperar a contemplação",
+    "é uma escolha."
+   ],
+   "em": "Não uma obrigação.",
+   "dur": 4.4
+  },
+  {
+   "linhas": [
+    "Tem capital e não",
+    "quer esperar?",
+    "A carta já contemplada."
+   ],
+   "em": "O crédito está liberado para uso.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Exemplo:",
+    "entrada de 20%",
+    "a 40% do crédito,",
+    "negociada."
+   ],
+   "em": "O restante segue nas parcelas da carta.",
+   "sub": "Simulação ilustrativa. Entrada sujeita a negociação de mercado. Não é promessa de rentabilidade.",
+   "dur": 5.6
+  },
+  {
+   "linhas": [
+    "Imóvel, carro",
+    "ou caminhão,",
+    "comprado à vista."
+   ],
+   "em": "Com poder de negociação.",
+   "sub": "Taxa, fundo de reserva, seguro e reajuste entram no custo.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Consulte a",
+    "disponibilidade",
+    "com um consultor."
+   ],
+   "em": "E veja se a conta fecha para você.",
+   "sub": "Comente SIMULAR",
+   "dur": 4.6
+  }
+ ],
+ "final_dur": 2.6
+}
