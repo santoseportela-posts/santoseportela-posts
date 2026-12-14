@@ -63,11 +63,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17878698156649485",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-14T12:00:00-03:00",
   "erro": "",
   "teste_publico": "ok",
   "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok.",
@@ -90,7 +90,11 @@
   "fundo": "escuro",
   "arcos": "diagonal, trio, s, canto, ancora, diagonal, trio",
   "mecanismo": "pergunta direta / dinheiro na mesa",
-  "estrutura": "fato + pergunta em itálico; tamanho do mercado com fonte na legenda"
+  "estrutura": "fato + pergunta em itálico; tamanho do mercado com fonte na legenda",
+  "fb_status": "publicado",
+  "fb_media_id": "1005182349341317_122161672557221950",
+  "fb_permalink": "https://www.facebook.com/122161513263221950/posts/122161672557221950",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
