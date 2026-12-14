@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Cada praça", "reformada na sua", "cidade tem uma", "construtora por trás."],
+   "em": "Pode ser a sua.", "dur": 4.8},
+  {"linhas": ["Prefeituras e estados", "contratam obras", "em todo o Brasil."],
+   "em": "Todo segmento tem espaço no mercado público.",
+   "sub": "Especialistas do primeiro passo ao contrato.\u00a028\u00a0mil+ processos disputados.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}

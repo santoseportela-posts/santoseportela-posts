@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Decidir uma venda", "não deveria custar", "centenas de páginas."],
+   "em": "Seu tempo vale mais.", "dur": 4.8},
+  {"linhas": ["A leitura completa", "fica com a", "nossa equipe."],
+   "em": "Você recebe o que importa para decidir.",
+   "sub": "Especialistas com auxílio da nossa IA própria.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
