@@ -99,14 +99,14 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18017180426999378",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-14T13:00:00-03:00",
   "erro": "",
   "teste_publico": "ok",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok.",
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. Publicador 13h00: checagem de decisões ok, nenhuma troca.",
   "horario": "13h00",
   "formato": "reels",
   "arquivos": [
@@ -122,7 +122,11 @@
   "fundo": "claro",
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "cena cotidiana / possibilidade",
-  "estrutura": "observação concreta + virada curta em itálico"
+  "estrutura": "observação concreta + virada curta em itálico",
+  "fb_status": "publicado",
+  "fb_media_id": "1005182349341317_122161677633221950",
+  "fb_permalink": "https://www.facebook.com/reel/1686852702884779/",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
