@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Contratar.", "Treinar.", "Esperar aprender."],
+   "em": "Ou começar com um departamento pronto.", "dur": 4.6},
+  {"linhas": ["Do primeiro passo", "ao contrato assinado,", "um Key Account dedicado."],
+   "em": "O departamento de licitações completo da sua empresa.",
+   "sub": "Especialistas, sistema próprio e 17 anos de mercado público.", "dur": 5.6}
+ ],
+ "final_dur": 2.6
+}

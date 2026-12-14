@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Começar do zero", "para vender", "ao governo?"],
+   "em": "A gente já tem R$ 9,8 bilhões de caminho.", "dur": 4.6},
+  {"linhas": ["R$ 9,8 bilhões+", "em licitações ganhas.", "28 mil+ processos disputados."],
+   "em": "Sua empresa não começa sozinha.",
+   "sub": "17 anos no mercado público, de Campos a Alphaville.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
