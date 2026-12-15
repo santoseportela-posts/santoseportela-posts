@@ -50,13 +50,17 @@
     "mecanismo": "ambição / chamada para o Reels",
     "estrutura": "constatação + próximo passo em itálico; sub chama vídeo e telefone",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18104338031151053",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-15T05:20:10-03:00",
     "erro": "",
-    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
+    "fb_status": "publicado",
+    "fb_media_id": "1934756834567105",
+    "fb_permalink": "",
+    "fb_erro": ""
   },
   {
     "perfil": "licitacoes",
