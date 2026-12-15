@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["A meta de 2027", "da sua empresa", "já está na mesa."],
+   "em": "O maior comprador<br>do país está nela?", "dur": 4.8},
+  {"linhas": ["Colocar o governo", "no plano de vendas", "é decisão de dono."],
+   "em": "Executar<br>é com a gente.",
+   "sub": "R$&nbsp;9,8&nbsp;bilhões+ em licitações ganhas em 17&nbsp;anos de mercado público.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}

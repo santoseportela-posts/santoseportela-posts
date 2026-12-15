@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Sua empresa", "entrega em", "outro estado?"],
+   "em": "Lá também tem<br>governo comprando.", "dur": 4.6},
+  {"linhas": ["Seu próximo cliente", "pode estar longe", "da sua sede."],
+   "em": "Nós encontramos.<br>Você decide.",
+   "sub": "28&nbsp;mil+ processos disputados em 17&nbsp;anos, com atuação em todo o Brasil.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
