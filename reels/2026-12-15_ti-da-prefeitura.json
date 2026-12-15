@@ -1,0 +1,26 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "Computador, rede,",
+    "sistema, suporte.",
+    "Toda prefeitura",
+    "precisa disso."
+   ],
+   "em": "Quem atende a sua?",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "O governo compra",
+    "tecnologia em",
+    "todo o Brasil."
+   ],
+   "em": "Sua empresa de TI<br>já faz o que ele precisa.",
+   "sub": "Encontramos as oportunidades e conduzimos cada etapa. 17 anos no mercado público.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}

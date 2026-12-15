@@ -1,0 +1,25 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "O nome da sua",
+    "empresa levou anos",
+    "para ser construído."
+   ],
+   "em": "Quem vai levá-lo<br>até o governo?",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Integridade,",
+    "para nós, é",
+    "compromisso público."
+   ],
+   "em": "Seu nome<br>em boas mãos.",
+   "sub": "Pacto Brasil pela Integridade Empresarial (CGU), Selo Empresa Limpa e RA1000 no Reclame Aqui.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}
