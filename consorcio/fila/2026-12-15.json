@@ -3,7 +3,7 @@
   "perfil": "consorcio",
   "data": "2026-12-15",
   "conferido": true,
-  "status": "pronto",
+  "status": "publicando",
   "media_id": "",
   "permalink": "",
   "tentativas": 0,
@@ -11,7 +11,7 @@
   "erro": "",
   "cover_url": "",
   "tese": "",
-  "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma).",
+  "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma). | checagem de decisões (publicador 06h40): nenhuma frase desatualizada.",
   "horario": "06h45",
   "formato": "estatico",
   "arquivos": [
