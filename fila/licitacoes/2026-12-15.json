@@ -80,13 +80,17 @@
     "mecanismo": "quebra de expectativa / ciclo completo",
     "estrutura": "máxima em duas metades; segunda em itálico",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18083416172722372",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-15T12:00:20-03:00",
     "erro": "",
-    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
+    "fb_status": "publicado",
+    "fb_media_id": "1005182349341317_122161767747221950",
+    "fb_permalink": "https://www.facebook.com/122161513263221950/posts/122161767747221950",
+    "fb_erro": ""
   },
   {
     "perfil": "licitacoes",
