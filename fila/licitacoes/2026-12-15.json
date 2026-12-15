@@ -172,13 +172,17 @@
   "mecanismo": "planejamento do ano / lacuna na meta",
   "estrutura": "fato sobre o leitor + pergunta em itálico; cena 2 divide decisão e execução",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18168468640434396",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-15T18:00-03:00",
   "erro": "",
-  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). FB: 1ª tentativa falhou (jsDelivr 403 com SHA do push), 2ª com SHA do commit original OK.",
+  "fb_status": "publicado",
+  "fb_media_id": "1005182349341317_122161790511221950",
+  "fb_permalink": "https://www.facebook.com/reel/1169332629036289/",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
