@@ -253,11 +253,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18397432057224135",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-14T22:30-03:00",
   "erro": "",
   "teste_publico": "ok",
   "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok.",
@@ -275,7 +275,11 @@
   "fundo": "escuro",
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "enumeração / escolha",
-  "estrutura": "três verbos secos + alternativa em itálico"
+  "estrutura": "três verbos secos + alternativa em itálico",
+  "fb_status": "publicado",
+  "fb_media_id": "1005182349341317_122161716009221950",
+  "fb_permalink": "https://www.facebook.com/reel/1703237161174307/",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
