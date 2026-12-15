@@ -1423,5 +1423,35 @@
     "formato": "reels",
     "headline": "O nome da sua empresa levou anos para ser construído. Quem vai levá-lo até o governo?",
     "media_id": "18149788774578953"
+  },
+  {
+    "perfil": "licitacoes",
+    "horario": "13h20",
+    "formato": "story",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-15_1320_nome-da-empresa.jpg"
+    ],
+    "legenda": "",
+    "alt_text": "Story em fundo azul-marinho: 'Reputação leva anos. Escolha bem quem cuida da sua.' Vídeo novo no perfil. Responda este story ou fale com nosso time: (11) 93624-7039. Logo Santos & Portela.",
+    "headline": "Reputação leva anos. Escolha bem quem cuida da sua.",
+    "angulo": "E",
+    "publico": "dono/sócio/CEO de empresa",
+    "teste_publico": "ok",
+    "fundo": "escuro",
+    "arcos": "ancora",
+    "mecanismo": "máxima / resposta no direct",
+    "estrutura": "frase curta + conselho em itálico; sub chama vídeo e direct",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18130119442906647",
+    "permalink": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-15T13:20:00-03:00",
+    "erro": "",
+    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
+    "fb_status": "publicado",
+    "fb_media_id": "2173148820754256",
+    "fb_permalink": "",
+    "fb_erro": ""
   }
 ]
