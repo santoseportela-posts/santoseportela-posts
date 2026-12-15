@@ -57,7 +57,7 @@ Com dezenas de clientes na fila, os posts não podem parecer o mesmo modelo troc
   (sozinho x com departamento), dado oficial da casa, tempo de casa (só carteira com ano), orgulho do estado/região,
   oportunidade do segmento no mercado público, bastidor ("mais um painel de cliente configurado hoje").
 - Gire a prova da Santos & Portela: um número oficial diferente a cada post, ou um ponto do sistema próprio do SISTEMA.md
-  (sempre "com auxílio da IA" quando citar IA).
+  (sempre "com auxílio da nossa IA própria" quando citar IA).
 - Registre no histórico o `mecanismo` e a `estrutura` usados, para a próxima execução conferir.
 
 ## Formato

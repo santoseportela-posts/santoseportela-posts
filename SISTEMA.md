@@ -16,8 +16,8 @@ Fonte: roteiro do sistema (repositório `sistema-licitacoes`, docs/roteiro.md), 
 ## Banco de funcionalidades (só estas; nada além do que está escrito)
 
 ### Regra de tom sobre a IA (obrigatória)
-**Pedido do cliente em 04/12/2026: sempre que citar IA, escreva "com auxílio da IA"** (ex.: "editais analisados pela
-nossa equipe com auxílio da IA", "resumo feito pelos especialistas com auxílio da IA"). Nunca "a IA faz", "IA analisa",
+**Decisão do cliente em 13/12/2026 (substitui a de 04/12): sempre que citar IA, escreva "com auxílio da nossa IA própria"** (ex.: "editais analisados pela
+nossa equipe com auxílio da nossa IA própria", "resumo feito pelos especialistas com auxílio da nossa IA própria"). Nunca "a IA faz", "IA analisa",
 "feito por IA" ou "inteligência artificial" sozinha como sujeito da frase. Vale para arte, legenda, Reels, carrossel e story.
 A IA **sempre** aparece como ferramenta que auxilia os especialistas da Santos & Portela, nunca como
 quem faz tudo sozinha. Quem lê, decide, confere e conduz é a equipe; a tecnologia dá velocidade,

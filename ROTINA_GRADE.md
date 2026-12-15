@@ -71,6 +71,8 @@ Se esta seção conflitar com qualquer outra regra, arquivo antigo, exemplo ou r
 | Sábado | Estático | Carrossel |
 | Domingo | Estático | Carrossel |
 
+**Quinta-feira (cliente, 13/12/2026):** o Reels das 13h00 e o story das 13h20 são do **vídeo âncora semanal** (`decisoes/video-ancora-semanal.md`), feitos pela tarefa própria; a Produção A não os produz e a conferência das 03h45 não os cobra.
+
 Total: 4 Reels + 4 stories + 1 carrossel + 1 estático = 10 por dia (6 no feed). Os 4 Reels do dia **nunca** repetem ângulo,
 tema, mecanismo nem composição entre si. Horários no histórico (`horario`): "05h00", "05h20", "12h00", "13h00", "13h20",
 "18h00", "18h20", "21h30", "22h30", "22h50".
@@ -119,15 +121,15 @@ com "Fonte: MGI/PNCP, 2025" na legenda; não divulgar preço da assessoria. Nome
 | F | Segmento do dia (um dos 10) | "Todo segmento tem espaço no mercado público" + atuação nacional |
 | G | Risco de perder contrato sozinho | Método Estratégia → Execução → Segurança, assessoria jurídica |
 | H | Autoridade e história | 17 anos, dois lados do balcão (123 órgãos), Campos → Alphaville, Paulo Portela presidente da ABPL |
-| I | O sistema a favor do cliente (painel do cliente) | SISTEMA.md, seção A: oportunidades pré-analisadas às 7h e 14h, resumo no lugar do edital extenso, decisão em um clique, prazo maior para decidir, quadro de acompanhamento, perguntas direto à equipe |
-| J | O sistema por trás da equipe (painel do escritório) | SISTEMA.md, seção B: análise de editais com auxílio da IA, checklist de habilitação na data da sessão, alertas de vencimento, pasta de documentos criptografada, proposta montada e conferida pelo especialista |
+| I | O sistema a favor do cliente (painel do cliente) | SISTEMA.md, seção A: oportunidades pré-analisadas pela equipe, de segunda a sexta (nunca citar horários), resumo no lugar do edital extenso, decisão em um clique, prazo maior para decidir, quadro de acompanhamento, perguntas direto à equipe |
+| J | O sistema por trás da equipe (painel do escritório) | SISTEMA.md, seção B: análise de editais com auxílio da nossa IA própria, robô de lances próprio (sempre dentro do limite do cliente), checklist de habilitação na data da sessão, validade de cada documento acompanhada pela equipe (sem números), pasta de documentos criptografada, proposta montada e conferida pelo especialista |
 
 Regras: não repetir o ângulo de nenhuma das **3 últimas** publicações da grade; no mesmo dia, 4 ângulos diferentes;
 no ângulo F, não repetir o segmento dos últimos 7 dias; ângulos C, I e J juntos no máximo 1x por dia.
 **Pedido do cliente em 04/12/2026: todo dia, pelo menos 1 das 4 peças usa o ângulo I ou J** (o sistema que favorece o
 cliente), sempre como prova dentro do PROVOCA → PROVA → CHAMA, nunca como tutorial do sistema. Siga as proibições do
-SISTEMA.md (nada de Financeiro, CRM, robô de lances, telas simuladas, números do sistema).
-**IA: sempre "com auxílio da IA"** (ex.: "nossa equipe lê o edital com auxílio da IA"). Nunca a IA como quem faz sozinha.
+SISTEMA.md (nada de Financeiro, CRM, telas reais ou simuladas (exceção: painel ilustrativo no vídeo âncora de quinta), números operacionais do sistema). Robô de lances, IA e sistema estão **liberados, sempre como próprios** (DECISOES_CLIENTE.md 2.2).
+**IA: sempre "com auxílio da nossa IA própria"** (cliente, 13/12/2026; ex.: "nossa equipe analisa cada oportunidade com auxílio da nossa IA própria"). Nunca a IA como quem faz sozinha.
 
 ## 4. Formatos
 
