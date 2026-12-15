@@ -1,0 +1,62 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Carro novo",
+   "linhas": [
+    "Vai resgatar",
+    "o investimento",
+    "para pagar o carro?"
+   ],
+   "em": "Existe outra conta.",
+   "dur": 4.4
+  },
+  {
+   "linhas": [
+    "O dinheiro sai.",
+    "O carro desvaloriza."
+   ],
+   "em": "E o capital para<br>de render.",
+   "dur": 4.2
+  },
+  {
+   "linhas": [
+    "A outra conta:",
+    "uma carta de crédito",
+    "maior que o carro."
+   ],
+   "em": "Dimensionada<br>com um consultor.",
+   "dur": 4.6
+  },
+  {
+   "linhas": [
+    "Contemplada,",
+    "a carta pode ser",
+    "vendida com ágio."
+   ],
+   "em": "Quem compra assume as parcelas.",
+   "sub": "Contemplação por sorteio ou lance, sem data. Ágio negociado, não garantido.",
+   "dur": 5.6
+  },
+  {
+   "linhas": [
+    "Com a venda,",
+    "o carro pode sair",
+    "à vista."
+   ],
+   "em": "E o seu investimento, seguir investido.",
+   "sub": "Ganho real: venda menos o que foi pago e o imposto. Consulte seu contador.",
+   "dur": 5.6
+  },
+  {
+   "linhas": [
+    "Faça a conta",
+    "antes do resgate."
+   ],
+   "em": "Comente SIMULAR.",
+   "sub": "Simulação ilustrativa. Sem prazo garantido. Ágio sujeito a negociação. Não é promessa de rentabilidade.",
+   "dur": 4.8
+  }
+ ],
+ "final_dur": 2.6
+}
