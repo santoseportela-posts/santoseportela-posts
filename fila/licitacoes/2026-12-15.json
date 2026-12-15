@@ -111,13 +111,17 @@
     "mecanismo": "reputação do dono / pergunta de confiança",
     "estrutura": "fato sobre o leitor + pergunta em itálico; cena 2 prova de integridade",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18149788774578953",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-15T13:00:10-03:00",
     "erro": "",
-    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+    "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
+    "fb_status": "publicado",
+    "fb_media_id": "1005182349341317_122161771257221950",
+    "fb_permalink": "https://www.facebook.com/reel/1703347208121233/",
+    "fb_erro": ""
   },
   {
     "perfil": "licitacoes",
