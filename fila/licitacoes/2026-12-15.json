@@ -202,13 +202,17 @@
   "mecanismo": "pergunta de planejamento / chamada para o Reels",
   "estrutura": "pergunta + convite em itálico; sub chama vídeo e telefone",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18110197223455720",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 2,
+  "publicado_em": "2026-12-15T18:21:00-03:00",
   "erro": "",
-  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). 1ª tentativa no Instagram deu erro de mídia não encontrada (sem entrada confirmada); 2ª publicou. Checagem de decisões: ok.",
+  "fb_status": "publicado",
+  "fb_media_id": "1890675985275150",
+  "fb_permalink": "",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
