@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Você abriu", "a empresa", "para crescer."],
+   "em": "Não para virar a noite<br>na papelada<br>do governo.", "dur": 4.8},
+  {"linhas": ["Sua energia", "vale mais vendendo", "e entregando."],
+   "em": "Da papelada,<br>cuida o nosso time.",
+   "sub": "O departamento de licitações completo da sua empresa. 36&nbsp;clientes conosco há mais de 10&nbsp;anos.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}

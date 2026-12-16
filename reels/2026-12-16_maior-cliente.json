@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Se o seu maior", "cliente saísse", "amanhã,"],
+   "em": "quanto sobraria<br>do faturamento?", "dur": 4.8},
+  {"linhas": ["O maior comprador", "do país pode ser", "o seu próximo", "cliente."],
+   "em": "Você entrega.<br>Nós conduzimos.",
+   "sub": "Um Key Account dedicado e especialistas em cada etapa, do primeiro passo ao contrato.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
