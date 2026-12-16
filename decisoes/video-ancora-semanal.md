@@ -4,13 +4,13 @@ Decisão do cliente (Paulo Portela) em 13/12/2026, em definitivo. Vale para @_sa
 do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde divergir; abaixo só do DECISOES_CLIENTE.md.
 
 ## 1. O que é
-- **Um vídeo por semana**, produzido **toda quinta-feira logo depois das 08h00** (hora em que o limite semanal do
-  Claude renova). Nunca mais de um por semana.
+- **Dois vídeos por semana (cliente, 16/12/2026): segunda e quinta-feira**, produzidos logo depois das 08h00
+  (a quinta é logo depois da renovação do limite semanal do Claude). Um por dia de âncora, nunca mais de dois por semana.
 - É **a âncora da página**: a peça mais forte da semana, feita para ser usada **em campanha de tráfego pago** (Meta Ads)
   e também publicada no feed.
-- **Lugar na grade (quinta):** o vídeo âncora ocupa o **Reels das 13h00** e o story das **13h20** chama para ele.
-  A Produção Licitações A NÃO produz esses dois itens às quintas; a Conferência das 03h45 NÃO cobra 13h00/13h20 às
-  quintas (quem produz é a tarefa do vídeo âncora, até 11h30). Se às 13h05 não houver item na fila, a rede de
+- **Lugar na grade (segunda e quinta):** o vídeo âncora ocupa o **Reels das 13h00** e o story das **13h20** chama para ele.
+  A Produção Licitações A NÃO produz esses dois itens às segundas e quintas; a Conferência das 03h45 NÃO cobra 13h00/13h20
+  nesses dias (quem produz é a tarefa do vídeo âncora, até 11h30). Se às 13h05 não houver item na fila, a rede de
   segurança aplica o plano B normal.
 - Instagram (Windsor.ai) + página do Facebook no mesmo horário (seção 6 do DECISOES_CLIENTE.md).
 
@@ -21,7 +21,8 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 - Público em rodízio semanal (um por vídeo):
   1. **Pequena empresa / empreendedor** que acha que vender para o governo "não é para ele": com a assessoria certa, pode.
   2. **Média e grande empresa** que já vende ou poderia vender e pode ganhar mais do que ganha hoje.
-- **Temas em rodízio** (não repetir o tema das 3 últimas semanas): números oficiais · certificações (ISO 9001,
+- **Temas em rodízio** (não repetir o tema dos 3 últimos vídeos âncora; o de segunda e o de quinta da mesma semana
+  têm tema e público diferentes): números oficiais · certificações (ISO 9001,
   ISO 27001, CRA-SP, MCTI, Pacto pela Integridade, Selo Empresa Limpa, ABMES, RA1000) · time comercial e Key Account
   dedicado · sistema próprio e painel do cliente · método do início ao fim · 17 anos e a trajetória.
 - **Painel do cliente em TODOS os vídeos**, nem que seja em uma cena: "sistema próprio", "painel do cliente",
@@ -76,12 +77,15 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 5. Legenda do feed no padrão (HASHTAGS.md, CTA "O próximo contrato começa com uma conversa. Fale com nosso time:
    (11) 93624-7039.").
 
-## 5A. Entrega por e-mail (cliente, 13/12/2026)
-- Gmail (send_message) para **paulo@santoseportela.com.br**. Assunto: "Vídeo âncora da semana (DD/MM): <headline>".
-- Corpo: tema, público, headline, roteiro da locução, metas usadas, legenda do feed e o pacote de anúncio completo
-  (textos, títulos, descrição, CTA, público, hipótese) + links de download de cada vídeo (raw.githubusercontent.com).
-- Anexos: os vídeos (master 9:16, 4:5, corte 30 s, corte 15 s), respeitando 25 MB por e-mail; se passar, divida em
-  mais e-mails ("parte 2/2"). Anexe pelo file reference `sha256:<hash>:<caminho absoluto>`.
+## 5A. Entrega por e-mail (obrigatória; cliente 13/12 e 16/12/2026)
+- Gmail (send_message) para **paulo@santoseportela.com.br**, a cada vídeo âncora, sem exceção.
+- O conector do Gmail recusa envio acima de ~10 MB por chamada (cabem ~7 MB de anexo). Por isso: **um e-mail por versão**
+  (master 9:16, 4:5, corte 30 s, corte 15 s), assunto "Vídeo âncora DD/MM (1/4): <versão> · <headline>".
+- Versão com mais de 6,8 MB: anexe uma **cópia de envio** nas MESMAS dimensões, comprimida com ffmpeg em 2 passadas
+  até ~6,5 MB (nome "...-envio.mp4"), e ponha no corpo o link da qualidade máxima (raw.githubusercontent.com).
+- O 1º e-mail leva no corpo: tema, público, headline, texto da locução, metas usadas, legenda do feed, pacote de anúncio
+  completo e os links de download de todas as versões. Anexe pelo file reference `sha256:<hash>:<caminho absoluto>`.
+- Se um envio falhar, tente de novo uma vez; continuando, PushNotification "E-MAIL DO ÂNCORA NÃO ENVIADO:" com o motivo.
 
 ## 6. Qualidade
 "Vídeo excepcional": movimento real (números contando, cenas do painel deslizando, transições), fotografia/tipografia

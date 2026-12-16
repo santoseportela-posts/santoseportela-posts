@@ -17,6 +17,14 @@
 
 ## 1. Consórcio (@santoseportelaconsorcio)
 
+### 1.0 CONSÓRCIO PAUSADO (cliente, 16/12/2026): vale acima de toda a seção 1
+**Todas as atividades do consórcio estão pausadas até o cliente mandar retomar.** Nenhuma tarefa produz, confere,
+publica ou cobre com plano B nada do consórcio: nem Instagram (@santoseportelaconsorcio), nem a página do Facebook
+"Santos & Portela Consórcio" (1020504747816370), nem story. A Produção Consórcio (02h30) e o publicador das 06h45
+foram desligados. Conferência: não cobra consorcio/fila. Rede de segurança: não cobra os horários do consórcio
+(06h45, 12h00, 18h00, 21h30). Publicadores: ignoram consorcio/fila. Item do consórcio que aparecer em fila: status
+"pausado", não publica. As regras abaixo (1.1 e 1.2) ficam guardadas para a retomada.
+
 ### 1.1 Números oficiais (cliente, 09/12/2026): números da **Santos & Portela Consórcio**
 Usar exatamente assim (confirmado pelo cliente: são números da Santos & Portela Consórcio, "nós que vendemos"):
 - **+R$ 4,5 bi em vendas**
@@ -67,9 +75,10 @@ Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o
 
 ### 2.3 Vídeo âncora semanal para tráfego pago (cliente, 13/12/2026)
 Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória para produção e conferência de quinta).
-- **Toda quinta-feira**, logo depois das 08h00, a tarefa "ÂNCORA SEMANAL" produz UM vídeo focado 100% em captação
-  de lead (anúncio Meta Ads + feed). Ele ocupa o **Reels das 13h00 e o story das 13h20 de quinta**: às quintas a
-  Produção Licitações A **não produz** esses dois itens e a Conferência das 03h45 **não os cobra**.
+- **Dois vídeos âncora por semana (cliente, 16/12/2026): segunda e quinta-feira**, produzidos logo depois das 08h00
+  pela tarefa "ÂNCORA", focados 100% em captação de lead (anúncio Meta Ads + feed). Cada um ocupa o **Reels das 13h00
+  e o story das 13h20 do seu dia**: às segundas e quintas a Produção Licitações A **não produz** esses dois itens e a
+  Conferência das 03h45 **não os cobra**.
 - **Metas futuras liberadas:** número real do site +40% a +57%, sempre rotulado como meta / resultado futuro /
   expectativa ("Meta", "Rumo a", "Meta 2027"). Resultado real = só os números do site. Nunca meta como resultado
   alcançado; nunca promessa de resultado a uma empresa específica.
@@ -77,7 +86,10 @@ Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória pa
   ou cliente real). IA sempre "com auxílio da nossa IA própria"; "sistema próprio"; "painel do cliente".
 - **Locução obrigatória** (cliente, 13/12/2026): todo vídeo âncora tem narração em português, no padrão do vídeo
   institucional v2 (voz masculina grave e corporativa). Sem locução, não sai.
-- **Entrega por e-mail:** master 9:16, 4:5, cortes de 15 s e 30 s e os textos do anúncio vão por e-mail ao cliente.
+- **Entrega por e-mail (obrigatória, reforçada pelo cliente em 16/12/2026):** master 9:16, 4:5, cortes de 15 s e 30 s
+  e os textos do anúncio vão por e-mail ao cliente (paulo@santoseportela.com.br), um e-mail por versão (o conector do
+  Gmail aceita no máximo ~7 MB de anexo por envio; versão maior vai numa cópia de envio comprimida, nas mesmas
+  dimensões, mais o link da qualidade máxima).
 
 ## 3. Frases desatualizadas: PROIBIDAS em qualquer peça nova
 
@@ -113,6 +125,8 @@ story e o post de novo cliente das 15h). Mesma peça, mesma legenda, mesmo alt t
   fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **16/12/2026:** consórcio PAUSADO em tudo (seção 1.0). Vídeo âncora passa a 2 por semana: segunda e quinta,
+  13h00 (seção 2.3). Entrega por e-mail obrigatória, um e-mail por versão (2.3).
 - **13/12/2026 (3):** IA sempre citada como própria (2.2 e 2.3); vídeo âncora com locução obrigatória e entrega
   por e-mail (2.3).
 - **13/12/2026 (2):** vídeo âncora semanal de quinta para tráfego pago, no lugar do Reels 13h00/story 13h20;
