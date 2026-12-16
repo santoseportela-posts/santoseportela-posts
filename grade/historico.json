@@ -1581,5 +1581,35 @@
     "fb_media_id": "1005182349341317_122161803249221950",
     "fb_permalink": "https://www.facebook.com/reel/1183760354092254/",
     "fb_erro": ""
+  },
+  {
+    "perfil": "licitacoes",
+    "horario": "22h50",
+    "formato": "story",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-15_2250_outro-estado.jpg"
+    ],
+    "legenda": "",
+    "alt_text": "Story em fundo creme: 'Até onde a sua empresa entrega? O próximo contrato pode estar lá.' Responda este story com o seu estado ou fale com nosso time: (11) 93624-7039. Logo Santos & Portela.",
+    "headline": "Até onde a sua empresa entrega? O próximo contrato pode estar lá.",
+    "angulo": "D",
+    "publico": "empreendedor",
+    "teste_publico": "ok",
+    "fundo": "claro",
+    "arcos": "ancora",
+    "mecanismo": "pergunta aberta / resposta no direct",
+    "estrutura": "pergunta + possibilidade em itálico; sub pede o estado no direct",
+    "conferido": true,
+    "status": "publicado",
+    "media_id": "18185691499430890",
+    "permalink": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-15T22:50:05-03:00",
+    "erro": "",
+    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). | Checagem de decisões (publicador 22h47): nenhuma frase desatualizada.",
+    "fb_status": "publicado",
+    "fb_media_id": "1467299248388780",
+    "fb_permalink": "",
+    "fb_erro": ""
   }
 ]

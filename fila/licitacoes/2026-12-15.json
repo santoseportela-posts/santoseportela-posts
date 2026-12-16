@@ -299,12 +299,16 @@
     "mecanismo": "pergunta aberta / resposta no direct",
     "estrutura": "pergunta + possibilidade em itálico; sub pede o estado no direct",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18185691499430890",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-15T22:50:05-03:00",
     "erro": "",
-    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). | Checagem de decisões (publicador 22h47): nenhuma frase desatualizada.",
+    "fb_status": "publicado",
+    "fb_media_id": "1467299248388780",
+    "fb_permalink": "",
+    "fb_erro": ""
   }
 ]
