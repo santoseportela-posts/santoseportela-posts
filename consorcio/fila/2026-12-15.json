@@ -108,15 +108,15 @@
     "perfil": "consorcio",
     "data": "2026-12-15",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
-    "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "status": "publicado",
+    "media_id": "18402356605207771",
+    "permalink": "https://www.instagram.com/reel/Dg_UpEttmXV/",
+    "tentativas": 2,
+    "publicado_em": "2026-12-15T21:30-03:00",
     "erro": "",
     "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/consorcio/reels/2026-12-15_carro-sem-resgate_capa.jpg",
     "tese": "3 - Imóvel quitado sem banco (mesma lógica para carro)",
-    "observacao": "conferido: imagens e quadros abertos; frases da seção 3 do DECISOES_CLIENTE.md procuradas (nenhuma).",
+    "observacao": "conferido; 1a tentativa recusada (raw = octet-stream), publicado pelo jsDelivr fixado no SHA 1d0afec.",
     "horario": "21h30",
     "formato": "reels",
     "arquivos": [
@@ -131,6 +131,10 @@
     "fundo": "escuro",
     "arcos": "padrão do reels.html",
     "legenda": "Resgatar o investimento para pagar o carro parece a decisão mais simples. O dinheiro sai, o carro desvaloriza e aquele capital para de render.\n\nExiste outra conta: uma carta de crédito maior que o carro, dimensionada com um consultor. Contemplada por sorteio ou lance, sem data prometida, ela pode ser vendida com ágio negociado, não garantido, e quem compra assume as parcelas restantes. Com o valor da venda, o carro pode sair à vista, com poder de negociação. O ganho real é a venda menos tudo o que foi pago e o imposto sobre o ganho (consulte seu contador). Taxa, fundo de reserva, seguro e reajuste entram no custo da carta.\n\nComente SIMULAR ou chame no direct que um consultor monta a sua simulação.\n\nSimulação ilustrativa. Contemplação por sorteio ou lance, sem prazo garantido. Ágio sujeito a negociação de mercado. Não é promessa de rentabilidade.\n\n#consorciodeveiculos #investimento #planejamentofinanceiro #santoseportelaconsorcio",
-    "alt_text": "Reels em fundo escuro: Vai resgatar o investimento para pagar o carro? Existe outra conta. Uma carta de crédito maior que o carro. Contemplada por sorteio ou lance, sem data, pode ser vendida com ágio negociado, não garantido. Com a venda, o carro pode sair à vista. Comente SIMULAR. Simulação ilustrativa, não é promessa de rentabilidade."
+    "alt_text": "Reels em fundo escuro: Vai resgatar o investimento para pagar o carro? Existe outra conta. Uma carta de crédito maior que o carro. Contemplada por sorteio ou lance, sem data, pode ser vendida com ágio negociado, não garantido. Com a venda, o carro pode sair à vista. Comente SIMULAR. Simulação ilustrativa, não é promessa de rentabilidade.",
+    "fb_status": "publicado",
+    "fb_media_id": "1020504747816370_122133198291122588",
+    "fb_permalink": "https://www.facebook.com/reel/1195669319551159/",
+    "fb_erro": ""
   }
 ]
