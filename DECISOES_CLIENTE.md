@@ -90,6 +90,8 @@ Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória pa
   e os textos do anúncio vão por e-mail ao cliente (paulo@santoseportela.com.br), um e-mail por versão (o conector do
   Gmail aceita no máximo ~7 MB de anexo por envio; versão maior vai numa cópia de envio comprimida, nas mesmas
   dimensões, mais o link da qualidade máxima).
+- **WhatsApp (cliente, 16/12/2026):** as 4 versões também vão ao WhatsApp do dono (+55 11 95504-7292) pelo número
+  oficial, em qualidade máxima, pelo Sistema 9.1.7 (lista `ancora/whatsapp.json`, seção 5B da diretriz).
 
 ## 3. Frases desatualizadas: PROIBIDAS em qualquer peça nova
 
@@ -125,6 +127,7 @@ story e o post de novo cliente das 15h). Mesma peça, mesma legenda, mesmo alt t
   fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **16/12/2026 (2):** vídeos âncora também pelo WhatsApp oficial, no celular do dono (2.3; diretriz 5B).
 - **16/12/2026:** consórcio PAUSADO em tudo (seção 1.0). Vídeo âncora passa a 2 por semana: segunda e quinta,
   13h00 (seção 2.3). Entrega por e-mail obrigatória, um e-mail por versão (2.3).
 - **13/12/2026 (3):** IA sempre citada como própria (2.2 e 2.3); vídeo âncora com locução obrigatória e entrega

@@ -1,0 +1,33 @@
+{
+ "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
+ "videos": [
+  {
+   "id": "2026-12-14-institucional",
+   "data": "2026-12-16",
+   "titulo": "Vídeo institucional (versões para anúncio)",
+   "mensagem": "Vídeo institucional (publicado em 14/12) nas versões para o tráfego pago.\n\nTextos do anúncio:\n1) Dor: Sua empresa tem capacidade para vender ao governo. Então por que ainda perde contratos? Fale com um especialista.\n2) Ambição: Tenha o departamento de licitações completo da sua empresa, do primeiro edital à gestão do contrato.\n3) Prova: R$ 9,8 bilhões+ em licitações ganhas e 17 anos no mercado público. Fale com nosso time no WhatsApp.\n\nTítulos: Venda para o governo com método · Seu departamento de licitações · R$ 9,8 bi+ em licitações ganhas\nChamada: Enviar mensagem. Métrica: custo por conversa.\n\nAtenção: as versões completas mostram a tela real do sistema (prefeituras e 100%) e os números de 2017. Os cortes de 15 s e 30 s não têm esses trechos.",
+   "arquivos": [
+    {
+     "nome": "Santos-Portela-anuncio-completo-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-14_institucional-v2.mp4",
+     "legenda": "Completo 9:16 (1080x1920) · Reels e Stories"
+    },
+    {
+     "nome": "Santos-Portela-anuncio-completo-4x5.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-14_institucional-v2/Santos-Portela-anuncio-completo-4x5.mp4",
+     "legenda": "Completo 4:5 (1080x1350) · feed dos anúncios"
+    },
+    {
+     "nome": "Santos-Portela-anuncio-30s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-14_institucional-v2/Santos-Portela-anuncio-30s-9x16.mp4",
+     "legenda": "Corte 30 s (9:16)"
+    },
+    {
+     "nome": "Santos-Portela-anuncio-15s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-14_institucional-v2/Santos-Portela-anuncio-15s-9x16.mp4",
+     "legenda": "Corte 15 s (9:16)"
+    }
+   ]
+  }
+ ]
+}

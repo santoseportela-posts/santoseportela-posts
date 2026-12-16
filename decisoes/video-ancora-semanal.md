@@ -87,6 +87,14 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
   completo e os links de download de todas as versões. Anexe pelo file reference `sha256:<hash>:<caminho absoluto>`.
 - Se um envio falhar, tente de novo uma vez; continuando, PushNotification "E-MAIL DO ÂNCORA NÃO ENVIADO:" com o motivo.
 
+## 5B. Entrega pelo WhatsApp oficial (cliente, 16/12/2026)
+- Além do e-mail, as 4 versões vão ao WhatsApp do dono (+55 11 95504-7292) pelo número oficial (11 93624-7039), em
+  qualidade máxima (documento). Quem envia é o Sistema (AncoraWhats, versão 9.1.7), não a tarefa.
+- A tarefa só acrescenta o vídeo do dia NO TOPO de `ancora/whatsapp.json` (lista "videos"): id (AAAA-MM-DD), data,
+  titulo (headline), mensagem (tema, público, headline, textos/títulos do anúncio, CTA, métrica; até ~3.000 caracteres)
+  e arquivos [{nome, url raw.githubusercontent.com/.../main/..., legenda}] das 4 versões em qualidade máxima. Commit/push.
+- Conversa de 24 h fechada: o Sistema manda o modelo "ancora_pronto" e entrega assim que o dono responder.
+
 ## 6. Qualidade
 "Vídeo excepcional": movimento real (números contando, cenas do painel deslizando, transições), fotografia/tipografia
 editorial, paleta oficial (#051A34, #AE7435, creme), nada de banco de imagens genérico, nada de clichê (Brasília,
