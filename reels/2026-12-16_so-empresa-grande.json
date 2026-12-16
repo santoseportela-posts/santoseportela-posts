@@ -1,0 +1,11 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Só empresa grande", "vende para", "o governo?"],
+   "em": "Ele também compra<br>das pequenas.", "dur": 4.6},
+  {"linhas": ["Nós saímos do", "interior do Rio", "e chegamos", "a Alphaville."],
+   "em": "Tamanho nunca foi<br>ponto de partida.",
+   "sub": "17&nbsp;anos no mercado público,<br>com atuação em todo o Brasil.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}

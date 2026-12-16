@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Veículo parado", "no pátio custa", "todo dia."],
+   "em": "O governo precisa<br>de transporte todo dia.", "dur": 4.6},
+  {"linhas": ["Alunos, pacientes,", "equipes, cargas:", "alguém é pago", "para levar."],
+   "em": "Pode ser você.",
+   "sub": "Encontramos as oportunidades e conduzimos cada etapa. 115+ clientes ativos.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
