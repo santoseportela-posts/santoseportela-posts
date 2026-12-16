@@ -73,8 +73,8 @@ Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o
   dias de antecedência, horários de envio.
 - O sistema não tem nome comercial; "honorários", nunca "mensalidade"; nunca nome de cliente; nada de tela real.
 
-### 2.3 Vídeo âncora semanal para tráfego pago (cliente, 13/12/2026)
-Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória para produção e conferência de quinta).
+### 2.3 Vídeo âncora de segunda e quinta para tráfego pago (cliente, 13/12 e 16/12/2026)
+Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória para produção e conferência de segunda e quinta).
 - **Dois vídeos âncora por semana (cliente, 16/12/2026): segunda e quinta-feira**, produzidos logo depois das 08h00
   pela tarefa "ÂNCORA", focados 100% em captação de lead (anúncio Meta Ads + feed). Cada um ocupa o **Reels das 13h00
   e o story das 13h20 do seu dia**: às segundas e quintas a Produção Licitações A **não produz** esses dois itens e a

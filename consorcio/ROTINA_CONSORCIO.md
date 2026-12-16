@@ -1,5 +1,7 @@
 # Rotina do Instagram @santoseportelaconsorcio (Santos & Portela Consórcio)
 
+> **PAUSADO pelo cliente em 16/12/2026** (seção 1.0 do `DECISOES_CLIENTE.md`): nada é produzido nem publicado até o cliente mandar retomar.
+
 > **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz).** Ele prevalece sobre este arquivo. Desde 09/12/2026 o tema principal é o **carro-chefe de patrimônio** (`decisoes/consorcio-carro-chefe.md`): pelo menos 2 das 4 peças do dia em uma das 4 teses.
 
 > **Desde 07/12/2026:** as peças do consórcio são criadas de madrugada e publicadas por tarefas leves nos horários. Veja `PRODUCAO_PUBLICACAO.md` na raiz (prevalece sobre a seção 8 no que diz respeito a quando criar e como publicar). Fila: `consorcio/fila/AAAA-MM-DD.json`.

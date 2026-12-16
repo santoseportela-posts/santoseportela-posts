@@ -1,5 +1,9 @@
 # Produção em lote + publicação leve (desde 07/12/2026)
 
+> **CONSÓRCIO PAUSADO (cliente, 16/12/2026, seção 1.0 do DECISOES_CLIENTE.md):** até o cliente mandar retomar, ignore tudo
+> o que este arquivo diz do consórcio (produção, `consorcio/fila`, publicação no Instagram e no Facebook, rede de segurança
+> e plano B). Fila do consórcio ausente NÃO é falha e não gera alerta.
+
 > **LEIA PRIMEIRO `DECISOES_CLIENTE.md` (raiz): decisões do cliente, acima deste arquivo. Onde divergir, vale ele (a mais recente). Frases da seção 3 dele nunca podem sair.**
 
 Pedido do cliente em 06/12/2026: manter o volume de publicações, mas gastar no máximo cerca de 40% do limite semanal
@@ -10,10 +14,12 @@ este arquivo só muda **quando** as peças são criadas e **como** são publicad
 
 ## 1. Fluxo do dia
 1. **Produção (madrugada, modelo forte):** cria TODAS as peças do dia, confere e grava cada uma pronta na fila do dia.
-   - 00h20 · Licitações A: janela 05h00/05h20, peça das 12h00, janela 13h00/13h20.
+   - 00h20 · Licitações A: janela 05h00/05h20, peça das 12h00, janela 13h00/13h20
+     (às segundas e quintas, 13h00/13h20 são do vídeo âncora: a Produção A não os produz).
+   - 08h12, segunda e quinta · ÂNCORA: 13h00/13h20, na fila até 11h30 (`decisoes/video-ancora-semanal.md`).
    - 01h25 · Licitações B: janela 18h00/18h20, peça das 21h30, janela 22h30/22h50.
-   - 02h30 · Consórcio: 06h45, 12h00, 18h00 e 21h30 (rodízio do consorcio/ROTINA_CONSORCIO.md).
-   - 03h45 · Conferência da produção: confere as duas filas do dia; o que faltar ou estiver com defeito, produz agora.
+   - 02h30 · Consórcio (PAUSADO desde 16/12/2026): 06h45, 12h00, 18h00 e 21h30 (rodízio do consorcio/ROTINA_CONSORCIO.md).
+   - 03h45 · Conferência da produção: confere a fila de licitações do dia (consórcio pausado); o que faltar ou estiver com defeito, produz agora.
 2. **Publicação (nos horários, modelo leve):** a tarefa do horário só pega a peça pronta na fila, espera o minuto exato
    e publica. Não cria nem altera conteúdo.
 3. **Rede de segurança (de hora em hora, :36, das 5h às 23h, modelo leve):** confere tudo que já devia ter saído no dia

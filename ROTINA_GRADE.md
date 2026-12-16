@@ -71,7 +71,7 @@ Se esta seção conflitar com qualquer outra regra, arquivo antigo, exemplo ou r
 | Sábado | Estático | Carrossel |
 | Domingo | Estático | Carrossel |
 
-**Quinta-feira (cliente, 13/12/2026):** o Reels das 13h00 e o story das 13h20 são do **vídeo âncora semanal** (`decisoes/video-ancora-semanal.md`), feitos pela tarefa própria; a Produção A não os produz e a conferência das 03h45 não os cobra.
+**Segunda e quinta-feira (cliente, 13/12 e 16/12/2026):** o Reels das 13h00 e o story das 13h20 são do **vídeo âncora** (`decisoes/video-ancora-semanal.md`), feitos pela tarefa própria; a Produção A não os produz e a conferência das 03h45 não os cobra.
 
 Total: 4 Reels + 4 stories + 1 carrossel + 1 estático = 10 por dia (6 no feed). Os 4 Reels do dia **nunca** repetem ângulo,
 tema, mecanismo nem composição entre si. Horários no histórico (`horario`): "05h00", "05h20", "12h00", "13h00", "13h20",
@@ -128,7 +128,7 @@ Regras: não repetir o ângulo de nenhuma das **3 últimas** publicações da gr
 no ângulo F, não repetir o segmento dos últimos 7 dias; ângulos C, I e J juntos no máximo 1x por dia.
 **Pedido do cliente em 04/12/2026: todo dia, pelo menos 1 das 4 peças usa o ângulo I ou J** (o sistema que favorece o
 cliente), sempre como prova dentro do PROVOCA → PROVA → CHAMA, nunca como tutorial do sistema. Siga as proibições do
-SISTEMA.md (nada de Financeiro, CRM, telas reais ou simuladas (exceção: painel ilustrativo no vídeo âncora de quinta), números operacionais do sistema). Robô de lances, IA e sistema estão **liberados, sempre como próprios** (DECISOES_CLIENTE.md 2.2).
+SISTEMA.md (nada de Financeiro, CRM, telas reais ou simuladas (exceção: painel ilustrativo no vídeo âncora de segunda e quinta), números operacionais do sistema). Robô de lances, IA e sistema estão **liberados, sempre como próprios** (DECISOES_CLIENTE.md 2.2).
 **IA: sempre "com auxílio da nossa IA própria"** (cliente, 13/12/2026; ex.: "nossa equipe analisa cada oportunidade com auxílio da nossa IA própria"). Nunca a IA como quem faz sozinha.
 
 ## 4. Formatos
