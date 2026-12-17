@@ -89,6 +89,52 @@
   "fb_permalink": "https://www.facebook.com/122161513263221950/posts/122161964775221950"
  },
  {
+  "perfil": "licitacoes",
+  "conferido": true,
+  "publico": "dono/sócio/CEO de empresa",
+  "teste_publico": "ok",
+  "status": "pronto",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "observacao": "Plano B da rede de segurança (vídeo âncora de quinta ausente da fila às 13h37). Checagem de decisões: nenhuma frase desatualizada.",
+  "horario": "13h00",
+  "formato": "estatico",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/posts/2026-12-17_1300_todo-segmento.jpg"
+  ],
+  "legenda": "Todo segmento tem espaço no mercado público. Limpeza, obras, tecnologia, saúde, alimentação, transporte, segurança, mobiliário, medicamentos, engenharia: se a sua empresa vende, o governo também pode ser cliente.\n\nA Santos & Portela encontra as oportunidades que combinam com o que você vende e conduz cada etapa com especialistas, em todo o Brasil. São 17 anos no mercado público.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#empresarios #novosmercados #vendasparaogoverno #crescimentoempresarial #estrategiaempresarial",
+  "alt_text": "Post em fundo creme: 'Todo segmento tem espaço no mercado público. O da sua empresa também.' 17 anos no mercado público. Logo Santos & Portela.",
+  "headline": "Todo segmento tem espaço no mercado público. O da sua empresa também.",
+  "fundo": "claro",
+  "arcos": "canto"
+ },
+ {
+  "perfil": "licitacoes",
+  "conferido": true,
+  "publico": "dono/sócio/CEO de empresa",
+  "teste_publico": "ok",
+  "status": "pronto",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "observacao": "Plano B da rede de segurança (vídeo âncora de quinta ausente da fila às 13h37). Checagem de decisões: nenhuma frase desatualizada.",
+  "horario": "13h20",
+  "formato": "story",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-17_1320_todo-segmento.jpg"
+  ],
+  "legenda": "",
+  "alt_text": "Story em fundo azul-marinho: 'O que a sua empresa vende o governo compra? Vamos descobrir.' Responda este story ou fale com nosso time: (11) 93624-7039. Logo Santos & Portela.",
+  "headline": "O que a sua empresa vende o governo compra? Vamos descobrir.",
+  "fundo": "escuro",
+  "arcos": "diagonal"
+ },
+ {
   "horario": "18h00",
   "formato": "reels",
   "arquivos": [
