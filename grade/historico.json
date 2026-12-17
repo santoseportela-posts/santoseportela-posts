@@ -1748,5 +1748,41 @@
   "publicado_em": "2026-12-17T12:00-03:00",
   "angulo": "I",
   "perfil": "licitacoes"
+ },
+ {
+  "data": "2026-12-17",
+  "horario": "13h00",
+  "dia_semana": "quinta",
+  "formato": "estatico",
+  "angulo": "F",
+  "headline": "Todo segmento tem espaço no mercado público. O da sua empresa também.",
+  "fundo": "claro",
+  "arcos": "canto",
+  "arquivo": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/posts/2026-12-17_1300_todo-segmento.jpg"
+  ],
+  "media_id": "18122010362118015",
+  "status": "publicado",
+  "tentativas": 1,
+  "destaque": null,
+  "observacao": "publicado pela rede de segurança (plano B: vídeo âncora de quinta ausente da fila). Checagem de decisões ok."
+ },
+ {
+  "data": "2026-12-17",
+  "horario": "13h20",
+  "dia_semana": "quinta",
+  "formato": "story",
+  "angulo": "F",
+  "headline": "O que a sua empresa vende o governo compra? Vamos descobrir.",
+  "fundo": "escuro",
+  "arcos": "diagonal",
+  "arquivo": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-17_1320_todo-segmento.jpg"
+  ],
+  "media_id": "18134615758837386",
+  "status": "publicado",
+  "tentativas": 2,
+  "destaque": "pendente_cliente",
+  "observacao": "publicado pela rede de segurança (plano B: vídeo âncora de quinta ausente da fila). Checagem de decisões ok."
  }
 ]
