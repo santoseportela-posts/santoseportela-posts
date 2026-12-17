@@ -1,0 +1,27 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Tentou vender",
+    "para o governo,",
+    "não deu certo",
+    "e desistiu?"
+   ],
+   "em": "Talvez só faltasse<br>companhia.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Você entra com",
+    "o que sabe vender.",
+    "Nós entramos com",
+    "todo o resto."
+   ],
+   "em": "Cada etapa tem<br>um especialista.",
+   "sub": "36&nbsp;clientes estão conosco há mais de 10&nbsp;anos.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}
