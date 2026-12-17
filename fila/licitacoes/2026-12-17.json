@@ -77,13 +77,16 @@
   "publico": "dono/sócio/CEO de empresa",
   "teste_publico": "ok",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17961596706333449",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-17T12:00-03:00",
   "erro": "",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). Publicador 12h00: checagem de decisões sem frases desatualizadas; URL raw 200.",
+  "fb_status": "publicado",
+  "fb_media_id": "1005182349341317_122161964775221950",
+  "fb_permalink": "https://www.facebook.com/122161513263221950/posts/122161964775221950"
  },
  {
   "horario": "18h00",
