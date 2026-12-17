@@ -1,0 +1,11 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Antes de toda", "obra pública,", "existe um projeto."],
+   "em": "Alguém é pago<br>para assiná-lo.", "dur": 4.6},
+  {"linhas": ["O governo contrata", "quem projeta,", "calcula e fiscaliza."],
+   "em": "É o que a sua<br>empresa faz?",
+   "sub": "Encontramos as oportunidades e nossos especialistas conduzem cada etapa. 28 mil+ processos disputados.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
