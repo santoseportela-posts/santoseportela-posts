@@ -1784,5 +1784,15 @@
   "tentativas": 2,
   "destaque": "pendente_cliente",
   "observacao": "publicado pela rede de segurança (plano B: vídeo âncora de quinta ausente da fila). Checagem de decisões ok."
+ },
+ {
+  "perfil": "licitacoes",
+  "data": "2026-12-17",
+  "horario": "18h00",
+  "formato": "reels",
+  "headline": "Tentou vender para o governo, não deu certo e desistiu? Talvez só faltasse companhia.",
+  "media_id": "17879571228593474",
+  "fb_media_id": "1005182349341317_122161987407221950",
+  "status": "publicado"
  }
 ]

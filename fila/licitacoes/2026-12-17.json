@@ -158,13 +158,16 @@
   "perfil": "licitacoes",
   "teste_publico": "ok",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17879571228593474",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-17T18:00-03:00",
   "erro": "",
-  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). Publicador 18h00: checagem de decisões sem frases desatualizadas.",
+  "fb_status": "publicado",
+  "fb_media_id": "1005182349341317_122161987407221950",
+  "fb_permalink": "https://www.facebook.com/reel/4410034802641667/"
  },
  {
   "horario": "18h20",
