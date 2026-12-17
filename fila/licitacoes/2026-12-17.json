@@ -1,0 +1,83 @@
+[
+ {
+  "horario": "05h00",
+  "formato": "reels",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-17_quem-assina-o-projeto.mp4"
+  ],
+  "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-17_quem-assina-o-projeto_capa.jpg",
+  "legenda": "Antes da escola, da ponte ou do posto de saúde, existe um projeto. E existe uma empresa de engenharia contratada para fazê-lo.\n\nSe a sua empresa projeta, calcula ou fiscaliza obras, o governo também pode ser seu cliente, em todo o Brasil. A Santos & Portela encontra as oportunidades que combinam com a sua equipe e conduz cada etapa com especialistas. São 28 mil+ processos disputados em 17 anos. Você faz o que sabe fazer: engenharia.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#engenharia #socios #novosmercados #vendasparaogoverno #planejamento2027",
+  "alt_text": "Reels em fundo azul-marinho: 'Antes de toda obra pública, existe um projeto. Alguém é pago para assiná-lo.' Depois: 'O governo contrata quem projeta, calcula e fiscaliza. É o que a sua empresa faz? Encontramos as oportunidades e nossos especialistas conduzem cada etapa. 28 mil+ processos disputados.' Final com a logo Santos & Portela.",
+  "headline": "Antes de toda obra pública, existe um projeto. Alguém é pago para assiná-lo.",
+  "angulo": "F",
+  "segmento": "Engenharia",
+  "fundo": "escuro",
+  "arcos": "reels padrão (canto inferior direito)",
+  "mecanismo": "o que vem antes da obra / quem é pago por isso",
+  "estrutura": "constatação em três linhas + revelação em itálico",
+  "perfil": "licitacoes",
+  "publico": "dono/sócio/CEO de empresa",
+  "teste_publico": "ok",
+  "conferido": true,
+  "status": "pronto",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+ },
+ {
+  "horario": "05h20",
+  "formato": "story",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-17_0520_quem-assina-o-projeto.jpg"
+  ],
+  "legenda": "",
+  "alt_text": "Story em fundo creme: 'Sua empresa de engenharia projeta para quem? O governo também contrata projeto.' Vídeo novo no perfil: vale 13 segundos. Fale com nosso time: (11) 93624-7039. Logo Santos & Portela.",
+  "headline": "Sua empresa de engenharia projeta para quem? O governo também contrata projeto.",
+  "angulo": "F",
+  "segmento": "Engenharia",
+  "fundo": "claro",
+  "arcos": "trio",
+  "mecanismo": "pergunta sobre a carteira / chamada para o Reels",
+  "estrutura": "pergunta + afirmação em itálico",
+  "perfil": "licitacoes",
+  "publico": "dono/sócio/CEO de empresa",
+  "teste_publico": "ok",
+  "conferido": true,
+  "status": "pronto",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+ },
+ {
+  "horario": "12h00",
+  "formato": "estatico",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/posts/2026-12-17_correr-atras.jpg"
+  ],
+  "legenda": "Dono de empresa não deveria gastar o dia procurando o que o governo quer comprar. Esse trabalho é nosso.\n\nNossos especialistas, com auxílio da nossa IA própria, selecionam o que combina com o que a sua empresa vende. De segunda a sexta, as oportunidades chegam ao seu painel com um resumo do que importa para decidir. Você escolhe onde quer entrar; nossa equipe cuida do resto do caminho com você. Mais de 115 clientes ativos já trabalham com a gente.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#crescimentoempresarial #empresarios #empresasbrasileiras #vendasparaogoverno #estrategiaempresarial",
+  "alt_text": "Post em fundo azul-marinho com dois arcos em diagonal: 'Pare de correr atrás do governo. A oportunidade chega até você.' Selecionada por especialistas, direto no painel da sua empresa. Logo Santos & Portela.",
+  "headline": "Pare de correr atrás do governo. A oportunidade chega até você.",
+  "angulo": "I",
+  "fundo": "escuro",
+  "arcos": "diagonal",
+  "mecanismo": "inversão de esforço / ordem direta",
+  "estrutura": "imperativo + promessa de serviço em itálico; sub com especialistas e painel",
+  "perfil": "licitacoes",
+  "publico": "dono/sócio/CEO de empresa",
+  "teste_publico": "ok",
+  "conferido": true,
+  "status": "pronto",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200)."
+ }
+]
