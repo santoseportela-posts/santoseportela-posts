@@ -192,11 +192,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18125061913962486",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-18T18:20:20-03:00",
   "erro": "",
   "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
   "horario": "18h20",
@@ -212,7 +212,11 @@
   "arcos": "s",
   "mecanismo": "pergunta direta + afirmação curta / chamada para o Reels",
   "estrutura": "pergunta + resposta em itálico de duas palavras",
-  "publico": "investidor"
+  "publico": "investidor",
+  "fb_status": "publicado",
+  "fb_media_id": "1617715120043899",
+  "fb_permalink": "",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
