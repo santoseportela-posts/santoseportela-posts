@@ -1,0 +1,8 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Contador:", "qual dos seus", "clientes poderia", "vender ao governo?"], "em": "Ele talvez<br>ainda não saiba.", "dur": 4.8},
+  {"linhas": ["28 mil+ processos", "disputados em", "17 anos, em", "todo o Brasil."], "em": "Você indica.<br>Nós cuidamos<br>do resto.", "sub": "Seu cliente cresce. A parceria também.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}

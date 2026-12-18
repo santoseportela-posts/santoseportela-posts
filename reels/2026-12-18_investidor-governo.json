@@ -1,0 +1,8 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Você investe", "em empresas.", "Quantas delas", "vendem ao governo?"], "em": "O maior comprador<br>do país.", "dur": 4.8},
+  {"linhas": ["36 clientes", "estão conosco há", "mais de 10 anos:", "31% da carteira."], "em": "Relação longa<br>é o nosso padrão.", "sub": "17 anos no mercado público, em todo o Brasil.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
