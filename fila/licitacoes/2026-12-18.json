@@ -161,11 +161,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18057938624598454",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-18T18:00:30-03:00",
   "erro": "",
   "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
   "horario": "18h00",
@@ -182,7 +182,11 @@
   "arcos": "reels padrão (canto inferior direito)",
   "mecanismo": "pergunta ao investidor sobre a carteira",
   "estrutura": "pergunta em quatro linhas + itálico com o comprador; cena 2 prova (36 clientes há 10+ anos)",
-  "publico": "investidor"
+  "publico": "investidor",
+  "fb_status": "publicado",
+  "fb_media_id": "1005182349341317_122162085633221950",
+  "fb_permalink": "https://www.facebook.com/reel/973141479064995/",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
