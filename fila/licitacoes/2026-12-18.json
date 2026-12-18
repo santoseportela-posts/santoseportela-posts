@@ -131,11 +131,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18115813991235089",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-18T13:20:00-03:00",
   "erro": "",
   "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
   "horario": "13h20",
@@ -151,7 +151,11 @@
   "arcos": "diagonal",
   "mecanismo": "tempo de montar x 17 anos prontos / direct",
   "estrutura": "constatação + virada em itálico",
-  "publico": "empreendedor"
+  "publico": "empreendedor",
+  "fb_status": "publicado",
+  "fb_media_id": "1045937431146281",
+  "fb_permalink": "",
+  "fb_erro": ""
  },
  {
   "perfil": "licitacoes",
