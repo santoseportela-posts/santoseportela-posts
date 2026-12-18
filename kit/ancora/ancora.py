@@ -1,5 +1,6 @@
 """Vídeo âncora (tráfego pago) — kit/ancora. Uso:
-  python3 kit/ancora/ancora.py plano.json palavras.json saida.mp4 [--audio locucao.mp3] [--stills t1,t2,...]
+  python3 kit/ancora/ancora.py plano.json palavras.json|--fake saida.mp4 [--audio locucao.mp3] [--stills t1,t2,...]
+  (--fake + --audio: tempos estimados pelo texto e ajustados à duração do MP3)
 
 plano.json  = {"cenas":[{"tipo":"texto"|"numero"|"meta"|"painel"|"final", "fala":"texto da locução da cena", ...campos visuais}]}
 palavras.json = lista de {"text","start","end"} (campo "words" do ElevenLabs). Com --fake, os tempos são estimados.
@@ -71,8 +72,17 @@ def montar(plano, words):
 def main():
     a = sys.argv
     plano = json.load(open(a[1], encoding="utf-8"))
-    words = palavras_falsas(plano) if a[2] == "--fake" else json.load(open(a[2], encoding="utf-8"))
     saida = a[3]
+    audio = a[a.index("--audio") + 1] if "--audio" in a else None
+    if a[2] == "--fake":
+        words = palavras_falsas(plano)
+        if audio:  # sem tempos por palavra: estima e ajusta à duração real da locução
+            dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audio]).decode())
+            k = (dur - 0.3) / (words[-1]["end"] - 0.3)
+            for w in words:
+                w["start"] = round(0.3 + (w["start"] - 0.3) * k, 3); w["end"] = round(0.3 + (w["end"] - 0.3) * k, 3)
+    else:
+        words = json.load(open(a[2], encoding="utf-8"))
     rot = montar(plano, words)
     json.dump(rot, open(saida[:-4] + ".roteiro.json", "w"), ensure_ascii=False, indent=1)
     with sync_playwright() as p:
@@ -97,6 +107,11 @@ def main():
             pg.evaluate(f"setT({n / FPS})")
             ff.stdin.write(pg.screenshot(type="jpeg", quality=90))
         ff.stdin.close(); ff.wait(); b.close()
+        if audio:  # junta a locução (começa em 0 s) ao vídeo
+            mudo = saida[:-4] + ".mudo.mp4"; pathlib.Path(saida).rename(mudo)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mudo, "-i", audio, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                            "-af", "apad", "-shortest", "-movflags", "+faststart", saida], check=True)
+            pathlib.Path(mudo).unlink()
         print("quadros", n1 - n0, "→", saida)
 
 
