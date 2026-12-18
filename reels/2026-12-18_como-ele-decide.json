@@ -1,0 +1,26 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "Você venderia",
+    "para um cliente",
+    "sem saber como",
+    "ele decide?"
+   ],
+   "em": "O governo também<br>é um cliente.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Já treinamos",
+    "e assessoramos",
+    "123 órgãos públicos."
+   ],
+   "em": "Estivemos dos<br>dois lados do balcão.",
+   "sub": "17&nbsp;anos no mercado público, em todo o Brasil.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}

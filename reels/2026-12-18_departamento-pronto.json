@@ -1,0 +1,27 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Para vender",
+    "ao governo, você",
+    "precisaria montar",
+    "um departamento."
+   ],
+   "em": "Ou contar com<br>um pronto.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "Especialistas,",
+    "assessoria jurídica,",
+    "sistema próprio",
+    "e um Key Account."
+   ],
+   "em": "O departamento<br>completo da<br>sua empresa.",
+   "sub": "Do primeiro passo à gestão do contrato.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}
