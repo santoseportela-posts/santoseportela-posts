@@ -1,0 +1,25 @@
+{"tema": "sistema próprio e painel do cliente + números", "publico": "pequena empresa / empreendedor",
+ "headline": "Vender para o governo é coisa de empresa grande?",
+ "cenas": [
+  {"tipo": "texto", "kicker": "Pequena empresa", "linhas": ["Vender para o", "governo é coisa de"], "em": "empresa grande?",
+   "fala": "Você acha que vender para o governo é coisa de empresa grande?"},
+  {"tipo": "texto", "linhas": ["Não precisa de", "contato."], "em": "Precisa de método.",
+   "fala": "Que precisa de contato, de um departamento inteiro, de um tempo que você não tem? Não precisa. Precisa de método."},
+  {"tipo": "texto", "kicker": "Santos & Portela", "linhas": ["O departamento", "de licitações"], "em": "completo da sua empresa.",
+   "fala": "A Santos e Portela é o departamento de licitações completo da sua empresa."},
+  {"tipo": "numero", "kicker": "Resultado real", "itens": [
+     {"v": 17, "rot": "anos no mercado público"},
+     {"pre": "R$ ", "v": 9.8, "dec": 1, "suf": " bi+", "rot": "em licitações ganhas"},
+     {"v": 28, "suf": " mil+", "rot": "processos disputados"}],
+   "fala": "São dezessete anos no mercado público, mais de nove vírgula oito bilhões de reais em licitações ganhas e mais de vinte e oito mil processos disputados."},
+  {"tipo": "painel",
+   "fala": "E você acompanha tudo pelo painel do cliente, no nosso sistema próprio: a oportunidade certa para o seu negócio, a sua decisão com um clique e cada etapa até o contrato, com auxílio da nossa IA própria."},
+  {"tipo": "meta", "tag": "NOSSA PRÓXIMA META", "itens": [
+     {"pre": "R$ ", "v": 14, "suf": " bi+", "rot": "em licitações ganhas"},
+     {"v": 170, "suf": "+", "rot": "clientes ativos"}],
+   "fala": "Nossa próxima meta: catorze bilhões de reais em licitações ganhas e mais de cento e setenta clientes ativos."},
+  {"tipo": "texto", "linhas": ["Todo segmento tem", "espaço no mercado", "público."], "em": "Inclusive o seu.",
+   "fala": "Todo segmento tem espaço no mercado público. Inclusive o seu."},
+  {"tipo": "final",
+   "fala": "O próximo contrato começa com uma conversa. Chame a gente no WhatsApp."}
+ ]}
