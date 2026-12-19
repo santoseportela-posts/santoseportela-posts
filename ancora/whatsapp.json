@@ -2,6 +2,19 @@
   "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
   "videos": [
     {
+      "id": "post-2026-12-19-13h20-licitacoes",
+      "data": "2026-12-19",
+      "titulo": "Publicado 13h20 · story · Do clipe à ponte, o governo compra. Inclusive o que você vende.",
+      "mensagem": "Publicado 13h20 · Story\nDo clipe à ponte, o governo compra. Inclusive o que você vende.\n\n(Story sem legenda; publicado no Instagram e no Facebook, sem link permanente.)",
+      "arquivos": [
+        {
+          "nome": "Story-2026-12-19-13h20.jpg",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-19_1320_compra-de-tudo.jpg",
+          "legenda": "Story publicado 13h20"
+        }
+      ]
+    },
+    {
       "id": "post-2026-12-19-13h00-licitacoes",
       "data": "2026-12-19",
       "titulo": "Publicado 13h00 · reels · O governo compra caneta, merenda, ponte e software. E ainda não comprou de você.",

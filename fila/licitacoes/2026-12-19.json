@@ -124,11 +124,11 @@
     "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "17999580026845999",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-19T13:20:00-03:00",
     "erro": "",
     "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). Checagem de decisões (publicador 13h15): nenhuma frase desatualizada.",
     "horario": "13h20",
@@ -144,7 +144,11 @@
     "arcos": "s",
     "mecanismo": "chamada para o Reels + direct",
     "estrutura": "amplitude (do clipe à ponte) + inclusão em itálico",
-    "publico": "empreendedor"
+    "publico": "empreendedor",
+    "fb_status": "publicado",
+    "fb_media_id": "1850032736304925",
+    "fb_permalink": "",
+    "fb_erro": ""
   },
   {
     "perfil": "licitacoes",
