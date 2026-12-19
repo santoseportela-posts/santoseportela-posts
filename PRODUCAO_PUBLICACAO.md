@@ -66,6 +66,10 @@ Para cada perfil, pegue os itens da fila de hoje cujo `horario` está entre agor
    media_id/media_caption/media_type; Supermetrics `status`). Se não entrou, tente de novo em 2 min; até 3 tentativas.
 5. Grave `status`, `media_id`, `permalink`, `publicado_em`, `tentativas` na fila **e** acrescente a entrada no histórico
    do perfil (`grade/historico.json` ou `consorcio/historico.json`). Commit/push.
+5B. **WhatsApp do dono (cliente, 19/12/2026, seção 7 do DECISOES_CLIENTE.md):** logo depois de publicado, acrescente a
+   peça NO TOPO da lista "videos" de `ancora/whatsapp.json` (id "post-AAAA-MM-DD-HHhMM-licitacoes", titulo
+   "Publicado HHhMM · <formato> · <headline>", mensagem com a legenda e os links do Instagram e do Facebook, arquivos =
+   URLs raw da main). Um post por entrada; o Sistema (AncoraWhats) envia. Não envie pelo WhatsApp você mesmo.
 6. Story publicado: PushNotification "Story HHhMM (perfil) no ar: fixe no destaque se for um dos melhores do dia".
 7. Falhou 3 vezes: `status: "falhou"` com `erro`, PushNotification "NÃO PUBLICADO (perfil HHhMM):" e deixe para a rede.
 8. Mensagem ao cliente: uma por execução, curta: perfil, horário, formato, headline e link.

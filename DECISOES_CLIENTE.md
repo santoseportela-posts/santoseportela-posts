@@ -126,7 +126,16 @@ story e o post de novo cliente das 15h). Mesma peça, mesma legenda, mesmo alt t
   (está na arte): não publica a arte desatualizada; produz na hora o plano B (seção 5 do PRODUCAO_PUBLICACAO.md) com
   fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
 
+## 7. WhatsApp do dono: tudo o que for publicado (cliente, 19/12/2026)
+Pedido do cliente em 19/12/2026, em definitivo: **tudo o que for publicado** no Instagram e no Facebook de licitações
+vai também ao WhatsApp do dono, **um post de cada vez, logo depois de publicado** (arquivos da peça, legenda e links).
+- Publicadores, rede de segurança e post de novo cliente acrescentam a peça no topo da lista "videos" de
+  `ancora/whatsapp.json` (id "post-AAAA-MM-DD-HHhMM-licitacoes"); o Sistema (AncoraWhats) envia pelo número oficial.
+- Prompts das tarefas agendadas já ajustados em 19/12/2026.
+
 ## 5. Registro de decisões (mais recente no topo)
+- **19/12/2026:** todo post publicado vai também ao WhatsApp do dono, um por um (seção 7). Locução da ElevenLabs
+  liberada e testada; vídeo âncora de quinta remarcado para sábado 19/12 às 07h00 (item extra "07h00" na fila do dia).
 - **16/12/2026 (2):** vídeos âncora também pelo WhatsApp oficial, no celular do dono (2.3; diretriz 5B).
 - **16/12/2026:** consórcio PAUSADO em tudo (seção 1.0). Vídeo âncora passa a 2 por semana: segunda e quinta,
   13h00 (seção 2.3). Entrega por e-mail obrigatória, um e-mail por versão (2.3).
