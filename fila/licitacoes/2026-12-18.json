@@ -284,11 +284,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18021512414976375",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-18T22:50-03:00",
   "erro": "",
   "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
   "horario": "22h50",
@@ -304,6 +304,10 @@
   "arcos": "trio",
   "mecanismo": "hipótese sobre o cliente do contador / chamada para o Reels",
   "estrutura": "constatação curta + pergunta hipotética em itálico",
-  "publico": "contador parceiro"
+  "publico": "contador parceiro",
+  "fb_status": "publicado",
+  "fb_media_id": "1877891856885330",
+  "fb_permalink": "",
+  "fb_erro": ""
  }
 ]
