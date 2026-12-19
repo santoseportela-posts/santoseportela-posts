@@ -1,0 +1,26 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "O governo compra",
+    "caneta, merenda,",
+    "ponte e software."
+   ],
+   "em": "E ainda não<br>comprou de você.",
+   "dur": 4.8
+  },
+  {
+   "linhas": [
+    "R$ 1 trilhão",
+    "em contratações",
+    "homologadas",
+    "em 2025."
+   ],
+   "em": "R$ 9,8 bilhões+<br>já conquistados<br>ao nosso lado.",
+   "sub": "Todo segmento tem espaço no mercado público.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}

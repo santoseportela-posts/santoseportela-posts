@@ -1,0 +1,25 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "Sábado,",
+    "você descansa."
+   ],
+   "em": "O prazo do seu<br>próximo contrato,<br>não.",
+   "dur": 4.6
+  },
+  {
+   "linhas": [
+    "Sistema próprio,",
+    "todos os dias.",
+    "Especialistas",
+    "em cada prazo."
+   ],
+   "em": "Você descansa.<br>A gente acompanha.",
+   "sub": "17 anos no mercado público, em todo o Brasil.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}
