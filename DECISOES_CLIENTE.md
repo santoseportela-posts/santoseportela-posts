@@ -137,6 +137,7 @@ vai também ao WhatsApp do dono, **um post de cada vez, logo depois de publicado
 - Prompts das tarefas agendadas já ajustados em 19/12/2026.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **19/12/2026 (4):** versões do tráfego pago sempre no formato aceito pela Meta (kit/ancora/meta.sh; diretriz seção 5).
 - **19/12/2026 (3):** vozes da locução em rodízio (Samuel, Gabi e Joana); todo vídeo âncora vai ao WhatsApp do dono
   nas 4 dimensões do tráfego pago (2.3; diretriz 4A e 5B).
 - **19/12/2026 (2):** vídeo âncora passa a 3 por semana (segunda, quarta e sexta) no primeiro horário da grade

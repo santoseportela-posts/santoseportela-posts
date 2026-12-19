@@ -77,6 +77,8 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 1. **Master 9:16** (1080x1920), 45 a 75 s, com legendas na tela (funciona sem som), gancho nos 2 primeiros segundos,
    CTA final com WhatsApp (11) 93624-7039 e logo oficial (PNG, nunca redesenhada). Publicado às 05h00.
 2. **Cortes para anúncio:** 15 s e 30 s em 9:16, e o master em **4:5** (1080x1350) para o feed dos anúncios.
+   **Formato Meta Ads obrigatório (cliente, 19/12/2026):** as 4 versões passam por `kit/ancora/meta.sh` (MP4, H.264 High 4.1,
+   yuv420p, 30 fps constante, BT.709, AAC estéreo 48 kHz 192 kbps, moov no início) antes de e-mail e WhatsApp.
    Ficam em `ancora/AAAA-MM-DD/` e vão para o cliente **por e-mail** (não são publicados organicamente).
 3. **Story 05h20** chamando para o vídeo (kit/story.py).
 4. **Pacote de anúncio** (`ancora/AAAA-MM-DD/anuncio.md`): 3 textos principais (dor, ambição, prova) com até
