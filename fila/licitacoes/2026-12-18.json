@@ -222,11 +222,11 @@
     "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18425698015093386",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-18T21:30:05-03:00",
     "erro": "",
     "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
     "horario": "21h30",
@@ -243,7 +243,11 @@
     "arcos": "ancora",
     "mecanismo": "cena cotidiana do comprador + virada para o leitor",
     "estrutura": "constatação em três linhas + itálico 'pode ser você'",
-    "publico": "dono/sócio/CEO de empresa"
+    "publico": "dono/sócio/CEO de empresa",
+    "fb_status": "publicado",
+    "fb_media_id": "1005182349341317_122162095335221950",
+    "fb_permalink": "https://www.facebook.com/122161513263221950/posts/122162095335221950",
+    "fb_erro": ""
   },
   {
     "perfil": "licitacoes",
