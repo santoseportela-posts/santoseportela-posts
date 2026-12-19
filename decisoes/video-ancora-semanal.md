@@ -54,10 +54,18 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
   pareça resultado real de cliente. Use órgãos genéricos ("Prefeitura Municipal", "Secretaria de Saúde") e valores redondos.
 
 ## 4A. Locução (obrigatória, cliente 13/12/2026)
-- Todo vídeo âncora tem **narração em português do Brasil**, no padrão do vídeo institucional v2 enviado pelo cliente
-  (reels/2026-12-14_institucional-v2.mp4): voz masculina grave, corporativa, ritmo firme. **Sem locução, não publica.**
-- Voz fixa: ElevenLabs **"Samuel - Deep & Corporate"**, voice_id `F6z5r8W1ZxTsvUyVlvpG`, modelo `eleven_v4`,
-  1 take (generations_count 1). Gere a locução em blocos por cena (ou inteira) e use os tempos das palavras
+- Todo vídeo âncora tem **narração em português do Brasil**, no ritmo do vídeo institucional v2 enviado pelo cliente
+  (reels/2026-12-14_institucional-v2.mp4): ritmo firme, tom de quem convida para uma conversa. **Sem locução, não publica.**
+- **Vozes em rodízio (cliente, 19/12/2026: "para diversificar")**, todas ElevenLabs, modelo `eleven_v4`, 1 take
+  (generations_count 1):
+  | Voz | voice_id |
+  |---|---|
+  | Samuel - Deep & Corporate (masculina, corporativa) | `F6z5r8W1ZxTsvUyVlvpG` |
+  | Gabi - Santos & Portela (feminina, suave) | `Xiz5aPyO7VK8rGqvyhqc` |
+  | Joana - Santos & Portela (feminina, suave) | `v9Oo6CEWJroSnPIbcCDU` |
+  Nunca repita a voz do vídeo âncora anterior: siga a ordem Samuel → Gabi → Joana → Samuel… pelo campo `voz` da
+  última entrada de `ancora/historico.json` (e grave `voz` em cada entrada nova). Com voz feminina, o texto da
+  locução fala no feminino quando for o caso e mantém o tom firme e comercial. Gere a locução em blocos por cena (ou inteira) e use os tempos das palavras
   (campo `words`) para sincronizar as cenas e as legendas na tela.
 - Baixe o MP3 pelo `content_url` do creative_get_flow_run_status (domínio elevenlabsusercontent.com). A locução está
   autorizada pelo cliente (o vídeo v2 foi narrado assim no Claude Code, área de sistemas). Se o domínio estiver
@@ -90,6 +98,8 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 ## 5B. Entrega pelo WhatsApp oficial (cliente, 16/12/2026)
 - Além do e-mail, as 4 versões vão ao WhatsApp do dono (+55 11 95504-7292) pelo número oficial (11 93624-7039), em
   qualidade máxima (documento). Quem envia é o Sistema (AncoraWhats, versão 9.1.7), não a tarefa.
+- **Reforçado pelo cliente em 19/12/2026: todo vídeo âncora criado vai ao WhatsApp dele nas 4 dimensões do tráfego
+  pago (completo 9:16, completo 4:5, 30 s e 15 s), sem exceção.**
 - A tarefa só acrescenta o vídeo do dia NO TOPO de `ancora/whatsapp.json` (lista "videos"): id (AAAA-MM-DD), data,
   titulo (headline), mensagem (tema, público, headline, textos/títulos do anúncio, CTA, métrica; até ~3.000 caracteres)
   e arquivos [{nome, url raw.githubusercontent.com/.../main/..., legenda}] das 4 versões em qualidade máxima. Commit/push.

@@ -80,19 +80,20 @@ Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória pa
   **primeiro horário da grade: Reels das 05h00 e story das 05h20 do seu dia**, na fila até 04h30: nesses dias a
   Produção Licitações A **não produz** 05h00/05h20 e a Conferência das 03h45 **não os cobra**. Às terças, quintas,
   sábados e domingos a grade é a normal (13h00/13h20 voltam a ser da Produção A todos os dias).
-- Locução pela ElevenLabs (voz Samuel, aprovada pelo dono em 19/12/2026); o download do MP3 funciona desde 19/12.
+- Locução pela ElevenLabs em rodízio de vozes (cliente, 19/12/2026): Samuel, Gabi e Joana, nunca a mesma do vídeo
+  anterior (seção 4A da diretriz). O download do MP3 funciona desde 19/12.
 - **Metas futuras liberadas:** número real do site +40% a +57%, sempre rotulado como meta / resultado futuro /
   expectativa ("Meta", "Rumo a", "Meta 2027"). Resultado real = só os números do site. Nunca meta como resultado
   alcançado; nunca promessa de resultado a uma empresa específica.
 - Painel do cliente em todo vídeo, sempre recriado e rotulado "Imagem ilustrativa" (nada de tela real, órgão real
   ou cliente real). IA sempre "com auxílio da nossa IA própria"; "sistema próprio"; "painel do cliente".
 - **Locução obrigatória** (cliente, 13/12/2026): todo vídeo âncora tem narração em português, no padrão do vídeo
-  institucional v2 (voz masculina grave e corporativa). Sem locução, não sai.
+  institucional v2 (vozes em rodízio: Samuel, Gabi e Joana). Sem locução, não sai.
 - **Entrega por e-mail (obrigatória, reforçada pelo cliente em 16/12/2026):** master 9:16, 4:5, cortes de 15 s e 30 s
   e os textos do anúncio vão por e-mail ao cliente (paulo@santoseportela.com.br), um e-mail por versão (o conector do
   Gmail aceita no máximo ~7 MB de anexo por envio; versão maior vai numa cópia de envio comprimida, nas mesmas
   dimensões, mais o link da qualidade máxima).
-- **WhatsApp (cliente, 16/12/2026):** as 4 versões também vão ao WhatsApp do dono (+55 11 95504-7292) pelo número
+- **WhatsApp (cliente, 16/12/2026; reforçado em 19/12/2026):** de TODO vídeo âncora criado, as 4 versões vão ao WhatsApp do dono (+55 11 95504-7292) pelo número
   oficial, em qualidade máxima, pelo Sistema 9.1.7 (lista `ancora/whatsapp.json`, seção 5B da diretriz).
 
 ## 3. Frases desatualizadas: PROIBIDAS em qualquer peça nova
@@ -136,6 +137,8 @@ vai também ao WhatsApp do dono, **um post de cada vez, logo depois de publicado
 - Prompts das tarefas agendadas já ajustados em 19/12/2026.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **19/12/2026 (3):** vozes da locução em rodízio (Samuel, Gabi e Joana); todo vídeo âncora vai ao WhatsApp do dono
+  nas 4 dimensões do tráfego pago (2.3; diretriz 4A e 5B).
 - **19/12/2026 (2):** vídeo âncora passa a 3 por semana (segunda, quarta e sexta) no primeiro horário da grade
   (Reels 05h00 + story 05h20), produzido às 01h12 (seção 2.3). Voz Samuel aprovada; 1º com locução publicado em 19/12.
 - **19/12/2026:** todo post publicado vai também ao WhatsApp do dono, um por um (seção 7). Locução da ElevenLabs
