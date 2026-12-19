@@ -152,6 +152,33 @@
   },
   {
     "perfil": "licitacoes",
+    "horario": "15h45",
+    "formato": "reels",
+    "ancora": true,
+    "status": "publicado",
+    "conferido": true,
+    "teste_publico": "ok",
+    "media_id": "18256787011309761",
+    "permalink": "https://www.instagram.com/reel/DhI_vj7BW79/",
+    "publicado_em": "2026-12-19T15:45:00-03:00",
+    "tentativas": 1,
+    "erro": "",
+    "fb_status": "publicado",
+    "fb_media_id": "1005182349341317_122162168445221950",
+    "fb_permalink": "https://www.facebook.com/reel/1483917823915285/",
+    "fb_erro": "",
+    "arquivos": [
+      "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-19_ancora.mp4"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-19_ancora_capa.jpg",
+    "video_fb": "https://cdn.jsdelivr.net/gh/santoseportela-posts/santoseportela-posts@852dc68774e88cc59b54fbd0b078e2db511ac79f/reels/2026-12-19_ancora.mp4",
+    "headline": "Vender para o governo é coisa de empresa grande?",
+    "legenda": "Vender para o governo é coisa de empresa grande? Não é. É coisa de empresa preparada.\n\nA Santos & Portela é o departamento de licitações completo da sua empresa: 17 anos no mercado público, R$ 9,8 bilhões+ em licitações ganhas e 28 mil+ processos disputados. E você acompanha tudo pelo painel do cliente, no nosso sistema próprio, com auxílio da nossa IA própria.\n\nNossa próxima meta: R$ 14 bilhões em licitações ganhas e mais de 170 clientes ativos.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#donodeempresa #pequenasempresas #vendasparaogoverno #crescimentoempresarial #empresasbrasileiras",
+    "alt_text": "Vídeo em fundo azul-marinho com locução: 'Vender para o governo é coisa de empresa grande?'. Números reais (17 anos, R$ 9,8 bi+ em licitações ganhas, 28 mil+ processos), o painel do cliente num celular (imagem ilustrativa), a próxima meta (R$ 14 bi+ e 170+ clientes) e o WhatsApp (11) 93624-7039.",
+    "observacao": "Vídeo âncora (o de quinta 17/12), com locução, publicado pelo Gabriel a pedido do dono em 19/12 15h45."
+  },
+  {
+    "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
     "status": "pronto",

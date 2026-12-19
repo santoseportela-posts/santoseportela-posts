@@ -2,6 +2,34 @@
   "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
   "videos": [
     {
+      "id": "2026-12-19",
+      "data": "2026-12-19",
+      "titulo": "Vender para o governo é coisa de empresa grande?",
+      "mensagem": "Vídeo âncora publicado hoje às 15h45.\nInstagram: https://www.instagram.com/reel/DhI_vj7BW79/\nFacebook: https://www.facebook.com/reel/1483917823915285/\nSeguem as versões para o tráfego pago.",
+      "arquivos": [
+        {
+          "nome": "completo-9x16.mp4",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-19/Santos-Portela-anuncio-completo-9x16.mp4",
+          "legenda": "Completo 9:16 (56 s) · Reels e Stories"
+        },
+        {
+          "nome": "completo-4x5.mp4",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-19/Santos-Portela-anuncio-completo-4x5.mp4",
+          "legenda": "Completo 4:5 (56 s) · Feed"
+        },
+        {
+          "nome": "30s-9x16.mp4",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-19/Santos-Portela-anuncio-30s-9x16.mp4",
+          "legenda": "30 s 9:16"
+        },
+        {
+          "nome": "15s-9x16.mp4",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-19/Santos-Portela-anuncio-15s-9x16.mp4",
+          "legenda": "15 s 9:16"
+        }
+      ]
+    },
+    {
       "id": "post-2026-12-19-13h20-licitacoes",
       "data": "2026-12-19",
       "titulo": "Publicado 13h20 · story · Do clipe à ponte, o governo compra. Inclusive o que você vende.",
