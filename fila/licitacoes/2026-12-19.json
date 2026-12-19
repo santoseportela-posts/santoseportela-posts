@@ -94,11 +94,11 @@
     "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
-    "status": "publicando",
-    "media_id": "",
-    "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "status": "publicado",
+    "media_id": "18072051950632893",
+    "permalink": "https://www.instagram.com/reel/DhItVTrtZKM/",
+    "tentativas": 1,
+    "publicado_em": "2026-12-19T13:00:00-03:00",
     "erro": "",
     "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
     "horario": "13h00",
@@ -115,7 +115,10 @@
     "arcos": "reels padrão (canto inferior direito)",
     "mecanismo": "enumeração do que o governo compra + provocação",
     "estrutura": "lista de produtos + virada em itálico; cena 2 prova (R$ 1 tri com fonte + R$ 9,8 bi+)",
-    "publico": "empreendedor"
+    "publico": "empreendedor",
+    "fb_status": "publicado",
+    "fb_media_id": "1005182349341317_122162157141221950",
+    "fb_permalink": "https://www.facebook.com/reel/30521071784248127/"
   },
   {
     "perfil": "licitacoes",
