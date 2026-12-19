@@ -1,0 +1,17 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": ["Antes de investir,", "você olha", "o histórico."],
+   "em": "Faça o mesmo<br>com quem leva<br>empresas ao governo.",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["R$ 9,8 bilhões+", "em licitações", "ganhas.", "28 mil+ processos."],
+   "em": "17 anos de<br>mercado público.",
+   "sub": "Contrato público: receita recorrente e previsível.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}

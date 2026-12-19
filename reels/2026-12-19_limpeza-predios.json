@@ -1,0 +1,17 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": ["Sua empresa limpa", "escritórios", "e condomínios."],
+   "em": "O governo tem<br>escolas, hospitais<br>e repartições.",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Limpeza é", "serviço contínuo.", "O contrato pode", "chegar a 10 anos."],
+   "em": "Todo segmento<br>tem espaço no<br>mercado público.",
+   "sub": "R$ 9,8 bilhões+ conquistados ao nosso lado.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}
