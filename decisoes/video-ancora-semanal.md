@@ -4,13 +4,13 @@ Decisão do cliente (Paulo Portela) em 13/12/2026, em definitivo. Vale para @_sa
 do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde divergir; abaixo só do DECISOES_CLIENTE.md.
 
 ## 1. O que é
-- **Dois vídeos por semana (cliente, 16/12/2026): segunda e quinta-feira**, produzidos logo depois das 08h00
-  (a quinta é logo depois da renovação do limite semanal do Claude). Um por dia de âncora, nunca mais de dois por semana.
+- **Três vídeos por semana (cliente, 19/12/2026): segunda, quarta e sexta-feira**, produzidos de madrugada (01h12).
+  Um por dia de âncora.
 - É **a âncora da página**: a peça mais forte da semana, feita para ser usada **em campanha de tráfego pago** (Meta Ads)
   e também publicada no feed.
-- **Lugar na grade (segunda e quinta):** o vídeo âncora ocupa o **Reels das 13h00** e o story das **13h20** chama para ele.
-  A Produção Licitações A NÃO produz esses dois itens às segundas e quintas; a Conferência das 03h45 NÃO cobra 13h00/13h20
-  nesses dias (quem produz é a tarefa do vídeo âncora, até 11h30). Se às 13h05 não houver item na fila, a rede de
+- **Lugar na grade (segunda, quarta e sexta):** o vídeo âncora ocupa o **primeiro horário: Reels das 05h00** e o story
+  das **05h20** chama para ele. A Produção Licitações A NÃO produz 05h00/05h20 nesses dias; a Conferência das 03h45 NÃO
+  os cobra (quem produz é a tarefa do vídeo âncora, na fila até 04h30). Se às 05h05 não houver item na fila, a rede de
   segurança aplica o plano B normal.
 - Instagram (Windsor.ai) + página do Facebook no mesmo horário (seção 6 do DECISOES_CLIENTE.md).
 
@@ -21,7 +21,7 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 - Público em rodízio semanal (um por vídeo):
   1. **Pequena empresa / empreendedor** que acha que vender para o governo "não é para ele": com a assessoria certa, pode.
   2. **Média e grande empresa** que já vende ou poderia vender e pode ganhar mais do que ganha hoje.
-- **Temas em rodízio** (não repetir o tema dos 3 últimos vídeos âncora; o de segunda e o de quinta da mesma semana
+- **Temas em rodízio** (não repetir o tema dos 3 últimos vídeos âncora; os da mesma semana
   têm tema e público diferentes): números oficiais · certificações (ISO 9001,
   ISO 27001, CRA-SP, MCTI, Pacto pela Integridade, Selo Empresa Limpa, ABMES, RA1000) · time comercial e Key Account
   dedicado · sistema próprio e painel do cliente · método do início ao fim · 17 anos e a trajetória.
@@ -61,16 +61,16 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
   (campo `words`) para sincronizar as cenas e as legendas na tela.
 - Baixe o MP3 pelo `content_url` do creative_get_flow_run_status (domínio elevenlabsusercontent.com). A locução está
   autorizada pelo cliente (o vídeo v2 foi narrado assim no Claude Code, área de sistemas). Se o domínio estiver
-  bloqueado no ambiente da tarefa, o problema é a configuração de rede do ambiente, não a autorização. Mixe com ffmpeg (voz em -16 LUFS; trilha discreta opcional bem baixa).
+  bloqueado no ambiente da tarefa, o problema é a configuração de rede do ambiente, não a autorização. **Desde 19/12/2026 o domínio está liberado e o download funciona** (creative_generate_speech → creative_get_flow_run_status → `generation_links[0].download_url` ou `content_url` → curl; tempos por palavra em `media[0].words`). Mixe com ffmpeg (voz em -16 LUFS; trilha discreta opcional bem baixa).
 - Se o download da locução falhar: NÃO publique sem locução; PushNotification "ÂNCORA SEM LOCUÇÃO:" com o motivo e
-  deixe a rede de segurança cobrir 13h00 com o plano B.
+  deixe a rede de segurança cobrir 05h00 com o plano B.
 
 ## 5. Entregas por semana
 1. **Master 9:16** (1080x1920), 45 a 75 s, com legendas na tela (funciona sem som), gancho nos 2 primeiros segundos,
-   CTA final com WhatsApp (11) 93624-7039 e logo oficial (PNG, nunca redesenhada). Publicado às 13h00.
+   CTA final com WhatsApp (11) 93624-7039 e logo oficial (PNG, nunca redesenhada). Publicado às 05h00.
 2. **Cortes para anúncio:** 15 s e 30 s em 9:16, e o master em **4:5** (1080x1350) para o feed dos anúncios.
    Ficam em `ancora/AAAA-MM-DD/` e vão para o cliente **por e-mail** (não são publicados organicamente).
-3. **Story 13h20** chamando para o vídeo (kit/story.py).
+3. **Story 05h20** chamando para o vídeo (kit/story.py).
 4. **Pacote de anúncio** (`ancora/AAAA-MM-DD/anuncio.md`): 3 textos principais (dor, ambição, prova) com até
    125 caracteres, 3 títulos com até 40, descrição, CTA sugerido ("Enviar mensagem" / "Saiba mais"), público sugerido
    e a hipótese de performance.

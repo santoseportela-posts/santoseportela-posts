@@ -15,8 +15,8 @@ este arquivo só muda **quando** as peças são criadas e **como** são publicad
 ## 1. Fluxo do dia
 1. **Produção (madrugada, modelo forte):** cria TODAS as peças do dia, confere e grava cada uma pronta na fila do dia.
    - 00h20 · Licitações A: janela 05h00/05h20, peça das 12h00, janela 13h00/13h20
-     (às segundas e quintas, 13h00/13h20 são do vídeo âncora: a Produção A não os produz).
-   - 08h12, segunda e quinta · ÂNCORA: 13h00/13h20, na fila até 11h30 (`decisoes/video-ancora-semanal.md`).
+     (às segundas, quartas e sextas, 05h00/05h20 são do vídeo âncora: a Produção A não os produz).
+   - 01h12, segunda, quarta e sexta · ÂNCORA: 05h00/05h20, na fila até 04h30 (`decisoes/video-ancora-semanal.md`).
    - 01h25 · Licitações B: janela 18h00/18h20, peça das 21h30, janela 22h30/22h50.
    - 02h30 · Consórcio (PAUSADO desde 16/12/2026): 06h45, 12h00, 18h00 e 21h30 (rodízio do consorcio/ROTINA_CONSORCIO.md).
    - 03h45 · Conferência da produção: confere a fila de licitações do dia (consórcio pausado); o que faltar ou estiver com defeito, produz agora.

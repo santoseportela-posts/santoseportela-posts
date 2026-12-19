@@ -73,12 +73,14 @@ Diretriz completa em `decisoes/sistema-beneficios-cliente.md`; prevalece sobre o
   dias de antecedência, horários de envio.
 - O sistema não tem nome comercial; "honorários", nunca "mensalidade"; nunca nome de cliente; nada de tela real.
 
-### 2.3 Vídeo âncora de segunda e quinta para tráfego pago (cliente, 13/12 e 16/12/2026)
-Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória para produção e conferência de segunda e quinta).
-- **Dois vídeos âncora por semana (cliente, 16/12/2026): segunda e quinta-feira**, produzidos logo depois das 08h00
-  pela tarefa "ÂNCORA", focados 100% em captação de lead (anúncio Meta Ads + feed). Cada um ocupa o **Reels das 13h00
-  e o story das 13h20 do seu dia**: às segundas e quintas a Produção Licitações A **não produz** esses dois itens e a
-  Conferência das 03h45 **não os cobra**.
+### 2.3 Vídeo âncora de segunda, quarta e sexta para tráfego pago (cliente, 13/12, 16/12 e 19/12/2026)
+Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória para produção e conferência de segunda, quarta e sexta).
+- **Três vídeos âncora por semana (cliente, 19/12/2026): segunda, quarta e sexta-feira**, produzidos de madrugada
+  (01h12) pela tarefa "ÂNCORA", focados 100% em captação de lead (anúncio Meta Ads + feed). Cada um ocupa o
+  **primeiro horário da grade: Reels das 05h00 e story das 05h20 do seu dia**, na fila até 04h30: nesses dias a
+  Produção Licitações A **não produz** 05h00/05h20 e a Conferência das 03h45 **não os cobra**. Às terças, quintas,
+  sábados e domingos a grade é a normal (13h00/13h20 voltam a ser da Produção A todos os dias).
+- Locução pela ElevenLabs (voz Samuel, aprovada pelo dono em 19/12/2026); o download do MP3 funciona desde 19/12.
 - **Metas futuras liberadas:** número real do site +40% a +57%, sempre rotulado como meta / resultado futuro /
   expectativa ("Meta", "Rumo a", "Meta 2027"). Resultado real = só os números do site. Nunca meta como resultado
   alcançado; nunca promessa de resultado a uma empresa específica.
@@ -134,6 +136,8 @@ vai também ao WhatsApp do dono, **um post de cada vez, logo depois de publicado
 - Prompts das tarefas agendadas já ajustados em 19/12/2026.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **19/12/2026 (2):** vídeo âncora passa a 3 por semana (segunda, quarta e sexta) no primeiro horário da grade
+  (Reels 05h00 + story 05h20), produzido às 01h12 (seção 2.3). Voz Samuel aprovada; 1º com locução publicado em 19/12.
 - **19/12/2026:** todo post publicado vai também ao WhatsApp do dono, um por um (seção 7). Locução da ElevenLabs
   liberada e testada; vídeo âncora de quinta remarcado para sábado 19/12 às 07h00 (item extra "07h00" na fila do dia).
 - **16/12/2026 (2):** vídeos âncora também pelo WhatsApp oficial, no celular do dono (2.3; diretriz 5B).
