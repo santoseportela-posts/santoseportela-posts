@@ -2,6 +2,19 @@
   "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
   "videos": [
     {
+      "id": "post-2026-12-19-18h20-licitacoes",
+      "data": "2026-12-19",
+      "titulo": "Publicado 18h20 · story · Escolas e hospitais são limpos todos os dias. Por que não pela sua empresa?",
+      "mensagem": "Publicado 18h20 · Story\nEscolas e hospitais são limpos todos os dias. Por que não pela sua empresa?\n\n(Story sem legenda)\n\nInstagram: story publicado (media id 18052416824823717)\nFacebook: story publicado (media id 1881546666368628)",
+      "arquivos": [
+        {
+          "nome": "2026-12-19_1820_limpeza-predios.jpg",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-19_1820_limpeza-predios.jpg",
+          "legenda": "Story publicado 18h20"
+        }
+      ]
+    },
+    {
       "id": "post-2026-12-19-18h00-licitacoes",
       "data": "2026-12-19",
       "titulo": "Publicado 18h00 · reels · Sua empresa limpa escritórios e condomínios. O governo tem escolas, hospitais e repartições.",
