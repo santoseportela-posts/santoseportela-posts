@@ -253,11 +253,11 @@
     "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18111349583556788",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-18T22h30",
     "erro": "",
     "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
     "horario": "22h30",
@@ -274,7 +274,11 @@
     "arcos": "reels padrão (canto inferior direito)",
     "mecanismo": "pergunta direta ao parceiro que indica",
     "estrutura": "vocativo + pergunta; cena 2 prova (28 mil+ processos) + papel do parceiro",
-    "publico": "contador parceiro"
+    "publico": "contador parceiro",
+    "fb_status": "publicado",
+    "fb_media_id": "1005182349341317_122162098647221950",
+    "fb_permalink": "https://www.facebook.com/reel/4657371284589900/",
+    "fb_erro": ""
   },
   {
     "perfil": "licitacoes",
