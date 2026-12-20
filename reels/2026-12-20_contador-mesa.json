@@ -1,0 +1,18 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Contador,",
+   "linhas": ["você conhece", "o faturamento", "dos seus clientes."],
+   "em": "E o que eles<br>deixam na mesa?",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["R$ 1 trilhão", "em contratações", "homologadas", "em 2025."],
+   "em": "Seus clientes<br>podem estar<br>nessa conta.",
+   "sub": "Fonte: MGI/PNCP, 2025. Nós: R$ 9,8 bilhões+ conquistados ao lado das empresas.",
+   "dur": 5.6
+  }
+ ],
+ "final_dur": 2.6
+}

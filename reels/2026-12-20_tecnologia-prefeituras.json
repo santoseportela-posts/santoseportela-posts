@@ -1,0 +1,18 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Empresa de tecnologia?",
+   "linhas": ["Prefeituras também", "trocam computadores,", "redes e sistemas."],
+   "em": "A pergunta é<br>de quem compram.",
+   "dur": 4.8
+  },
+  {
+   "linhas": ["Todo segmento", "tem espaço no", "mercado público.", "O seu também."],
+   "em": "28 mil+ processos<br>disputados em<br>17 anos.",
+   "sub": "Oportunidades em todo o Brasil, filtradas pelo perfil da sua empresa.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.6
+}
