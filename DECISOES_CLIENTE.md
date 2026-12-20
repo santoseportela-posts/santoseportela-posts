@@ -129,14 +129,18 @@ story e o post de novo cliente das 15h). Mesma peça, mesma legenda, mesmo alt t
   (está na arte): não publica a arte desatualizada; produz na hora o plano B (seção 5 do PRODUCAO_PUBLICACAO.md) com
   fato vigente e publica no horário. Registra a troca em `erro`/`observacao` e avisa o cliente.
 
-## 7. WhatsApp do dono: tudo o que for publicado (cliente, 19/12/2026)
-Pedido do cliente em 19/12/2026, em definitivo: **tudo o que for publicado** no Instagram e no Facebook de licitações
-vai também ao WhatsApp do dono, **um post de cada vez, logo depois de publicado** (arquivos da peça, legenda e links).
-- Publicadores, rede de segurança e post de novo cliente acrescentam a peça no topo da lista "videos" de
-  `ancora/whatsapp.json` (id "post-AAAA-MM-DD-HHhMM-licitacoes"); o Sistema (AncoraWhats) envia pelo número oficial.
-- Prompts das tarefas agendadas já ajustados em 19/12/2026.
+## 7. WhatsApp do dono: SÓ os vídeos âncora (cliente, 19/12/2026, 22h50; substitui a regra do mesmo dia)
+Pedido do cliente em 19/12/2026 às 22h50, em definitivo: **no WhatsApp ele só quer receber os vídeos com narração
+(vídeos âncora) nas dimensões do tráfego pago** (completo 9:16, completo 4:5, 30 s e 15 s, formato Meta Ads).
+**Stories, Reels do feed e posts estáticos NÃO vão ao WhatsApp.**
+- Publicadores, rede de segurança e post de novo cliente **não acrescentam mais** nada em `ancora/whatsapp.json`
+  (o passo "WHATSAPP DO DONO" dos prompts deixa de valer; este arquivo prevalece). Só a tarefa ÂNCORA acrescenta o
+  vídeo do dia (seção 2.3).
+- O Sistema 9.4.5 ignora as entradas "post-..." da lista, por garantia.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **19/12/2026 (5, 22h50):** WhatsApp do dono só com os vídeos âncora (narração, 4 dimensões do tráfego pago);
+  stories, Reels do feed e posts estáticos não vão mais (seção 7, substitui a regra de 19/12 manhã).
 - **19/12/2026 (4):** versões do tráfego pago sempre no formato aceito pela Meta (kit/ancora/meta.sh; diretriz seção 5).
 - **19/12/2026 (3):** vozes da locução em rodízio (Samuel, Gabi e Joana); todo vídeo âncora vai ao WhatsApp do dono
   nas 4 dimensões do tráfego pago (2.3; diretriz 4A e 5B).
