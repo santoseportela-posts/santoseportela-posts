@@ -1,0 +1,8 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Você abriu a empresa", "para crescer."], "em": "Não para decifrar<br>o governo.", "dur": 4.6},
+  {"linhas": ["Departamento completo:", "Key Account dedicado,", "especialistas e", "sistema próprio."], "em": "Você vende e entrega.<br>O caminho é nosso.", "sub": "115+ clientes ativos em todo o Brasil.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}

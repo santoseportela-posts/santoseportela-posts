@@ -1,0 +1,8 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Você quer vender", "para o governo."], "em": "Nós já treinamos<br>quem compra.", "dur": 4.6},
+  {"linhas": ["123 órgãos públicos", "treinados e assessorados", "pela nossa equipe."], "em": "Agora, esse olhar<br>trabalha para você.", "sub": "17 anos no mercado público, em todo o Brasil.", "dur": 5.4}
+ ],
+ "final_dur": 2.6
+}
