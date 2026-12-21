@@ -2,6 +2,34 @@
  "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
  "videos": [
   {
+   "id": "2026-12-21",
+   "data": "2026-12-21",
+   "titulo": "Quanto a sua empresa deixa de vender para o governo?",
+   "mensagem": "Vídeo âncora de segunda, 21/12 (sai às 05h00 no Instagram e no Facebook).\nTema: time comercial e Key Account dedicado + painel do cliente\nPúblico: média e grande empresa\nHeadline: Quanto a sua empresa deixa de vender para o governo?\nVoz: Samuel (ElevenLabs)\nDuração: 37,6 s\n\nTextos principais (Meta Ads):\n1. Dor: Seu time cuida dos clientes de hoje. Quem cuida das vendas para o governo? Tenha um Key Account dedicado.\n2. Ambição: Sua empresa pode vender mais ao maior comprador do país, com Key Account dedicado e painel no nosso sistema próprio.\n3. Prova: 115+ clientes ativos, 36 deles há mais de 10 anos, e R$ 9,8 bi+ em licitações ganhas. Fale com nosso time.\n\nTítulos:\n- Um Key Account só para a sua empresa\n- Quanto você deixa de vender ao governo?\n- 115+ clientes ativos. Meta: 175+\n\nCTA: Enviar mensagem (WhatsApp (11) 93624-7039)\nMétrica principal: custo por conversa iniciada no WhatsApp.\n\nSeguem as 4 versões para o tráfego pago (formato Meta Ads).",
+   "arquivos": [
+    {
+     "nome": "completo-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-21/Santos-Portela-anuncio-completo-9x16.mp4",
+     "legenda": "Completo 9:16 (1080x1920, 37,6 s) · Reels e Stories"
+    },
+    {
+     "nome": "completo-4x5.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-21/Santos-Portela-anuncio-completo-4x5.mp4",
+     "legenda": "Completo 4:5 (1080x1350, 37,6 s) · Feed"
+    },
+    {
+     "nome": "30s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-21/Santos-Portela-anuncio-30s-9x16.mp4",
+     "legenda": "30 s 9:16 (1080x1920, 28,3 s) · Reels e Stories"
+    },
+    {
+     "nome": "15s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-21/Santos-Portela-anuncio-15s-9x16.mp4",
+     "legenda": "15 s 9:16 (1080x1920, 14,0 s) · Stories e retargeting"
+    }
+   ]
+  },
+  {
    "id": "post-2026-12-20-22h30-licitacoes",
    "data": "2026-12-20",
    "titulo": "Publicado 22h30 · reels · Contador, você conhece o faturamento dos seus clientes. E o que eles deixam na mesa?",
