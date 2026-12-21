@@ -2086,5 +2086,20 @@
     "mecanismo": "pergunta ao parceiro (o que o cliente deixa na mesa)",
     "fundo": "escuro",
     "arcos": "reels padrão (canto inferior direito)"
+  },
+  {
+    "data": "2026-12-20",
+    "horario": "22h50",
+    "dia_semana": "domingo",
+    "formato": "Story",
+    "angulo": "A",
+    "headline": "Qual cliente seu venderia bem ao governo? Responda este story.",
+    "mecanismo": "pergunta que pede resposta no direct",
+    "estrutura": "pergunta ao contador + chamada em itálico; remete ao Reels",
+    "fundo": "claro",
+    "arcos": "ancora",
+    "arquivo": "stories/2026-12-20_2250_contador-mesa.jpg",
+    "legenda": "",
+    "media_id": "18190110544424158"
   }
 ]
