@@ -1,0 +1,8 @@
+{"para": "paulo@santoseportela.com.br", "status": "falhou",
+ "erro": "Conector do Gmail respondeu 'Gmail is not enabled for this Google Account.' em todas as chamadas (4 envios + 1 nova tentativa, 21/12 ~01h25). Nenhum e-mail saiu.",
+ "versoes": [
+  {"n": 1, "versao": "Completo 9:16", "arquivo": "Santos-Portela-anuncio-completo-9x16.mp4", "enviado": false},
+  {"n": 2, "versao": "Completo 4:5", "arquivo": "Santos-Portela-anuncio-completo-4x5.mp4", "enviado": false},
+  {"n": 3, "versao": "Corte 30 s 9:16", "arquivo": "Santos-Portela-anuncio-30s-9x16.mp4", "enviado": false},
+  {"n": 4, "versao": "Corte 15 s 9:16", "arquivo": "Santos-Portela-anuncio-15s-9x16.mp4", "enviado": false}],
+ "observacao": "Todas as versões ficam abaixo de 6,8 MB (sem cópia de envio). Próxima execução refaz o envio (passo 2 da tarefa) se o Gmail voltar."}
