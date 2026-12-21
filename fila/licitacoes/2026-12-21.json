@@ -3,11 +3,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18659897935023773",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-21T05:00:10-03:00",
   "erro": "",
   "publico": "dono/sócio/CEO de média e grande empresa",
   "horario": "05h00",
@@ -26,7 +26,9 @@
   "narracao": "Samuel",
   "fundo": "escuro",
   "mecanismo": "pergunta de perda",
-  "observacao": "Vídeo âncora de segunda (tarefa ÂNCORA 01h12). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw e jsDelivr conferidas (200)."
+  "observacao": "Vídeo âncora de segunda (tarefa ÂNCORA 01h12). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw e jsDelivr conferidas (200).",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste gratis expirou em 19/12/2026): plano sem a fonte Facebook; nao repetir ate assinar/renovar."
  },
  {
   "perfil": "licitacoes",
