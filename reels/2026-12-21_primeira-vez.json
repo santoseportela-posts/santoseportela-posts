@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Primeira vez", "vendendo para", "o governo?"], "em": "Ao seu lado, uma<br>equipe com mais de<br>28 mil processos<br>disputados.", "dur": 6.4},
+  {"linhas": ["Você decide onde", "quer vender e qual", "é o seu limite."], "em": "O resto é<br>com a gente.", "dur": 5.0},
+  {"linhas": ["Um Key Account", "dedicado, do início", "à gestão do contrato."], "em": "Licitação não<br>admite improviso.", "sub": "17 anos levando empresas de todo o Brasil a vender para o governo.", "dur": 5.6}
+ ],
+ "final_dur": 2.8
+}

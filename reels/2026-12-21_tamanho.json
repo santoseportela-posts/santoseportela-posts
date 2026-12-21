@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Tamanho não é", "o que separa", "sua empresa"], "em": "do governo.", "dur": 4.6},
+  {"linhas": ["Nós começamos", "no interior do Rio,", "em 2009."], "em": "Hoje a matriz<br>fica em Alphaville.", "dur": 5.4},
+  {"linhas": ["O que separa é", "método, preparo e", "quem está ao", "seu lado."], "em": "115+ clientes<br>ativos.", "sub": "Do interior do Rio para o centro do mercado público brasileiro.", "dur": 6.0}
+ ],
+ "final_dur": 2.8
+}
