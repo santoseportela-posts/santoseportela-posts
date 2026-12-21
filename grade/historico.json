@@ -2064,5 +2064,16 @@
     "headline": "Sua empresa vende tecnologia? O governo também compra.",
     "media_id": "18475894036140339",
     "permalink": ""
+  },
+  {
+    "data": "2026-12-20",
+    "horario": "21h30",
+    "formato": "carrossel",
+    "media_id": "18113189246367810",
+    "headline": "Vender ao governo sozinho parece barato. Até o primeiro contrato perdido.",
+    "angulo": "G",
+    "mecanismo": "custo escondido (parece barato × contrato perdido)",
+    "fundo": "claro",
+    "arcos": "trio (capa e fecho) / s (meio)"
   }
 ]
