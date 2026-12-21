@@ -56,16 +56,10 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 ## 4A. Locução (obrigatória, cliente 13/12/2026)
 - Todo vídeo âncora tem **narração em português do Brasil**, no ritmo do vídeo institucional v2 enviado pelo cliente
   (reels/2026-12-14_institucional-v2.mp4): ritmo firme, tom de quem convida para uma conversa. **Sem locução, não publica.**
-- **Vozes em rodízio (cliente, 19/12/2026: "para diversificar")**, todas ElevenLabs, modelo `eleven_v4`, 1 take
-  (generations_count 1):
-  | Voz | voice_id |
-  |---|---|
-  | Samuel - Deep & Corporate (masculina, corporativa) | `F6z5r8W1ZxTsvUyVlvpG` |
-  | Gabi - Santos & Portela (feminina, suave) | `Xiz5aPyO7VK8rGqvyhqc` |
-  | Joana - Santos & Portela (feminina, suave) | `v9Oo6CEWJroSnPIbcCDU` |
-  Nunca repita a voz do vídeo âncora anterior: siga a ordem Samuel → Gabi → Joana → Samuel… pelo campo `voz` da
-  última entrada de `ancora/historico.json` (e grave `voz` em cada entrada nova). Com voz feminina, o texto da
-  locução fala no feminino quando for o caso e mantém o tom firme e comercial. Gere a locução em blocos por cena (ou inteira) e use os tempos das palavras
+- **Voz única da marca (cliente, 20/12/2026; substitui o rodízio de 19/12): Samuel - Deep & Corporate** (masculina,
+  corporativa), voice_id `F6z5r8W1ZxTsvUyVlvpG`, ElevenLabs, modelo `eleven_v4`, 1 take (generations_count 1). É a
+  mesma voz da narração dos Reels do dia a dia (DECISOES_CLIENTE.md, seção 2.4). Grave `voz` em cada entrada nova de
+  `ancora/historico.json`. Gere a locução em blocos por cena (ou inteira) e use os tempos das palavras
   (campo `words`) para sincronizar as cenas e as legendas na tela.
 - Baixe o MP3 pelo `content_url` do creative_get_flow_run_status (domínio elevenlabsusercontent.com). A locução está
   autorizada pelo cliente (o vídeo v2 foi narrado assim no Claude Code, área de sistemas). Se o domínio estiver
@@ -74,7 +68,8 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
   deixe a rede de segurança cobrir 05h00 com o plano B.
 
 ## 5. Entregas por semana
-1. **Master 9:16** (1080x1920), 45 a 75 s, com legendas na tela (funciona sem som), gancho nos 2 primeiros segundos,
+1. **Master 9:16** (1080x1920), **30 a 40 s** (cliente, 20/12/2026; antes 45 a 75 s; locução de ~500 caracteres),
+   com legendas na tela (funciona sem som), gancho nos 2 primeiros segundos,
    CTA final com WhatsApp (11) 93624-7039 e logo oficial (PNG, nunca redesenhada). Publicado às 05h00.
 2. **Cortes para anúncio:** 15 s e 30 s em 9:16, e o master em **4:5** (1080x1350) para o feed dos anúncios.
    **Formato Meta Ads obrigatório (cliente, 19/12/2026):** as 4 versões passam por `kit/ancora/meta.sh` (MP4, H.264 High 4.1,

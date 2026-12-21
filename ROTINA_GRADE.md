@@ -147,6 +147,10 @@ Máximo 25 palavras por slide. Qualquer informação legal: conferir em fonte of
 (`kit/reels.py`, roteiro JSON, `--stills`, capa). Cena 1 = provocação (gancho em até 2 s, kicker opcional, não
 precisa ser "Você sabia?"); cena 2 = prova da Santos & Portela (o banco de curiosidades do ROTINA_1230.md vale como
 prova); final com a logo. Arquivo em `reels/`.
+**Narração e duração (cliente, 20/12/2026; DECISOES_CLIENTE.md seção 2.4):** todo Reels da grade tem narração curta
+só com o título e o subtítulo (voz Samuel `F6z5r8W1ZxTsvUyVlvpG`, ElevenLabs `eleven_v4`, 1 take; voz em -16 LUFS
+com ffmpeg, entrando em ~0,3 s; conferir áudio com volumedetect) e dura **10 a 30 s**. Se a locução falhar, sai sem
+narração e a falha vai em `observacao`. Story, estático e carrossel não têm narração.
 
 **Story** (`create_story`, sem legenda: a API não aceita): 1080×1920 JPEG, `kit/story.py`
 (modelo `stories/_modelo.html`: base.css + story.css + arcos.js). Uma provocação curta + 1 sub de prova ou de chamada.

@@ -5,7 +5,7 @@
 Roda todos os dias, inclusive sábado e domingo (pedido do cliente em 07/11/2026), perto das 12h30 (horário de Brasília). **Publicação automática, sem aprovação**
 (autorizada pelo cliente em 02/11/2026, que aprovou o Reels de teste).
 
-- **Segunda, quarta, sexta e domingo → Reels "Curiosidades da Santos & Portela"** (vídeo 9:16, 10–14 s).
+- **Segunda, quarta, sexta e domingo → Reels "Curiosidades da Santos & Portela"** (vídeo 9:16; desde 20/12/2026: 10 a 30 s, com narração do título e subtítulo na voz Samuel, DECISOES_CLIENTE.md seção 2.4).
 - **Terça, quinta e sábado → Carrossel educativo sobre licitações** (5–7 slides 4:5).
 
 O formato muda de propósito: os posts das 8h e das 17h são imagens únicas. Não repetir aqui o tema

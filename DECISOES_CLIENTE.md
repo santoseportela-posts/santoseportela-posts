@@ -155,7 +155,7 @@ Pedido do cliente em 19/12/2026 às 22h50, em definitivo: **no WhatsApp ele só 
 ## 5. Registro de decisões (mais recente no topo)
 - **20/12/2026:** Reels do dia a dia passam a ter narração curta (só título e subtítulo) e duração de 10 a 30 s, a
   partir da grade de 21/12 (seção 2.4). Vídeo âncora passa a 30 a 40 s (2.3). Voz única da marca: Samuel, também no
-  vídeo âncora; fim do rodízio de vozes (2.3). (Registrado no repositório pela Produção Licitações A em 21/12, a partir do projeto.)
+  vídeo âncora; fim do rodízio de vozes (2.3). (Registrado no repositório pela Produção Licitações A em 21/12, a partir do projeto; espelho decisoes/video-ancora-semanal.md, ROTINA_GRADE.md e ROTINA_1230.md sincronizados pela Conferência em 21/12.)
 - **19/12/2026 (5, 22h50):** WhatsApp do dono só com os vídeos âncora (narração, 4 dimensões do tráfego pago);
   stories, Reels do feed e posts estáticos não vão mais (seção 7, substitui a regra de 19/12 manhã).
 - **19/12/2026 (4):** versões do tráfego pago sempre no formato aceito pela Meta (kit/ancora/meta.sh; diretriz seção 5).
