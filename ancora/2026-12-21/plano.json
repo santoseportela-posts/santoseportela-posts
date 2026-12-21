@@ -1,0 +1,91 @@
+{
+ "tema": "time comercial e Key Account dedicado + painel do cliente",
+ "publico": "média e grande empresa",
+ "headline": "Quanto a sua empresa deixa de vender para o governo?",
+ "cenas": [
+  {
+   "tipo": "texto",
+   "kicker": "Média e grande empresa",
+   "linhas": [
+    "Quanto a sua",
+    "empresa deixa de",
+    "vender para o"
+   ],
+   "em": "governo?",
+   "fala": "Quanto a sua empresa deixa de vender para o governo?"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Seu time cuida",
+    "dos clientes de hoje."
+   ],
+   "em": "Falta alguém só para esse mercado.",
+   "fala": "Seu time já cuida dos clientes de hoje. Falta alguém só para esse mercado."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Santos & Portela",
+   "linhas": [
+    "Um Key Account",
+    "dedicado à"
+   ],
+   "em": "sua empresa.",
+   "fala": "Aqui, você tem um Key Account dedicado, do início à gestão do contrato."
+  },
+  {
+   "tipo": "painel",
+   "cards": [
+    "<div class=\"t\">Seu Key Account</div><div class=\"v\">Atendimento dedicado</div><div class=\"s\">Da oportunidade à gestão do contrato</div><span class=\"pill au\">Fala direto com você</span>",
+    "",
+    "",
+    "<div class=\"t\">Resultado acumulado</div><div class=\"v\">Relatório para os sócios</div><div class=\"s\">Contratos e etapas em PDF</div><span class=\"pill ok\">Atualizado</span>"
+   ],
+   "fala": "Tudo no painel do cliente, no nosso sistema próprio, com auxílio da nossa IA própria."
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Resultado real",
+   "itens": [
+    {
+     "v": 115,
+     "suf": "+",
+     "rot": "clientes ativos"
+    },
+    {
+     "v": 36,
+     "rot": "clientes há mais de 10 anos"
+    },
+    {
+     "pre": "R$ ",
+     "v": 9.8,
+     "dec": 1,
+     "suf": " bi+",
+     "rot": "em licitações ganhas"
+    }
+   ],
+   "fala": "Mais de cento e quinze clientes ativos, trinta e seis há mais de dez anos, e mais de nove vírgula oito bilhões em licitações ganhas."
+  },
+  {
+   "tipo": "meta",
+   "tag": "PRÓXIMA META",
+   "itens": [
+    {
+     "v": 175,
+     "suf": "+",
+     "rot": "clientes ativos"
+    },
+    {
+     "v": 50,
+     "suf": "+",
+     "rot": "clientes há mais de 10 anos"
+    }
+   ],
+   "fala": "Próxima meta: mais de cento e setenta e cinco clientes ativos."
+  },
+  {
+   "tipo": "final",
+   "fala": "O próximo contrato começa com uma conversa. Chame no WhatsApp."
+  }
+ ]
+}

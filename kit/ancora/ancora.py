@@ -48,6 +48,9 @@ def montar(plano, words):
         t1 = tempos[n + 1] if n + 1 < len(tempos) else total
         if c["tipo"] == "painel":
             rot["painel"] = {"t0": t0, "dur": t1 - t0}
+            for k in ("titulo", "cards"):  # opcional: outra parte do painel (sempre "Imagem ilustrativa")
+                if k in c:
+                    rot["painel"][k] = c[k]
         elif c["tipo"] == "final":
             rot["final"] = {"t0": t0}
         else:
@@ -55,8 +58,11 @@ def montar(plano, words):
             v.update(t0=t0, dur=t1 - t0)
             rot["cenas"].append(v)
     # legendas: blocos curtos que terminam na pontuação
-    bloco = []
-    for w in words:
+    bloco, quebras = [], set(inicios)
+    for k, w in enumerate(words):
+        if k in quebras and bloco:  # legenda nunca atravessa a troca de cena (cortes de 15/30 s ficam limpos)
+            rot["legendas"].append({"t0": bloco[0]["start"] - 0.05, "t1": bloco[-1]["end"] + 0.12, "txt": " ".join(x["text"] for x in bloco)})
+            bloco = []
         bloco.append(w)
         txt = " ".join(x["text"] for x in bloco)
         if w["text"][-1] in ".?!:," and len(txt) > 14 or len(txt) > 30:

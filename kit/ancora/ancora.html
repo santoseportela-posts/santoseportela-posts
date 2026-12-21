@@ -78,6 +78,9 @@ const svg = document.getElementById('arcos'), k = 0.8, ox = 600, oy = 1170;
   p.setAttribute('d',Q); p.setAttribute('fill', g?'#B07A3C':'#1A3557');
   p.dataset.base = `translate(${ox+X*k} ${oy+Y*k}) scale(${k}) rotate(${r} 100 100)`; p.dataset.i=i; svg.appendChild(p);
 });
+// painel opcional: título e cards trocados pelo plano (c1..c4 mantêm ids e animação)
+if (R.painel.titulo) document.querySelector('#painel-tit h1').innerHTML = R.painel.titulo;
+(R.painel.cards||[]).forEach((html,j)=>{ if (html) document.getElementById('c'+(j+1)).innerHTML = html; });
 const box = document.getElementById('cenas');
 const fmt = (v, dec) => v.toLocaleString('pt-BR', {minimumFractionDigits: dec, maximumFractionDigits: dec});
 R.cenas.forEach(c=>{
@@ -116,9 +119,9 @@ window.setT = function(t){
   const passo = P.dur/4.2;
   ['c1','c2','c3','c4'].forEach((id,j)=>{ const a=ease((lp-0.5-j*passo)/0.5), el=document.getElementById(id); el.style.opacity=a; el.style.transform=`translateX(${(1-a)*80}px)`; });
   const bt = document.getElementById('btn'), tq = document.getElementById('toque'), tt = lp-0.5-passo-0.6;
-  bt.style.transform = (tt>0 && tt<0.25) ? 'scale(.92)' : 'scale(1)';
+  if (bt) bt.style.transform = (tt>0 && tt<0.25) ? 'scale(.92)' : 'scale(1)';
   tq.style.opacity = (tt>-0.1 && tt<0.6 && vis>0) ? (1-Math.abs(tt-0.25)/0.35) : 0;
-  const rc = document.getElementById('c2').getBoundingClientRect(); tq.style.left=(rc.left+80)+'px'; tq.style.top=(rc.top+rc.height-80)+'px';
+  if (!bt) tq.style.opacity = 0; const rc = document.getElementById('c2').getBoundingClientRect(); tq.style.left=(rc.left+80)+'px'; tq.style.top=(rc.top+rc.height-80)+'px';
   const fases = document.querySelectorAll('#c3 .fases i'); fases.forEach((f,j)=>f.classList.toggle('on', lp-0.5-2*passo > j*0.35));
   // final
   const fin = document.getElementById('final'); fin.style.opacity = fimFinal; fin.style.transform = `translateY(${(1-fimFinal)*30}px)`;

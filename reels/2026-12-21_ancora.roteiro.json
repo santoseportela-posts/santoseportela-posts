@@ -1,0 +1,185 @@
+{
+ "cenas": [
+  {
+   "tipo": "texto",
+   "kicker": "Média e grande empresa",
+   "linhas": [
+    "Quanto a sua",
+    "empresa deixa de",
+    "vender para o"
+   ],
+   "em": "governo?",
+   "t0": 0.0,
+   "dur": 3.21
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Seu time cuida",
+    "dos clientes de hoje."
+   ],
+   "em": "Falta alguém só para esse mercado.",
+   "t0": 3.21,
+   "dur": 4.8
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Santos & Portela",
+   "linhas": [
+    "Um Key Account",
+    "dedicado à"
+   ],
+   "em": "sua empresa.",
+   "t0": 8.01,
+   "dur": 5.199999999999999
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Resultado real",
+   "itens": [
+    {
+     "v": 115,
+     "suf": "+",
+     "rot": "clientes ativos"
+    },
+    {
+     "v": 36,
+     "rot": "clientes há mais de 10 anos"
+    },
+    {
+     "pre": "R$ ",
+     "v": 9.8,
+     "dec": 1,
+     "suf": " bi+",
+     "rot": "em licitações ganhas"
+    }
+   ],
+   "t0": 18.69,
+   "dur": 8.879999999999999
+  },
+  {
+   "tipo": "meta",
+   "tag": "PRÓXIMA META",
+   "itens": [
+    {
+     "v": 175,
+     "suf": "+",
+     "rot": "clientes ativos"
+    },
+    {
+     "v": 50,
+     "suf": "+",
+     "rot": "clientes há mais de 10 anos"
+    }
+   ],
+   "t0": 27.57,
+   "dur": 4.359999999999999
+  }
+ ],
+ "painel": {
+  "t0": 13.209999999999999,
+  "dur": 5.480000000000002,
+  "cards": [
+   "<div class=\"t\">Seu Key Account</div><div class=\"v\">Atendimento dedicado</div><div class=\"s\">Da oportunidade à gestão do contrato</div><span class=\"pill au\">Fala direto com você</span>",
+   "",
+   "",
+   "<div class=\"t\">Resultado acumulado</div><div class=\"v\">Relatório para os sócios</div><div class=\"s\">Contratos e etapas em PDF</div><span class=\"pill ok\">Atualizado</span>"
+  ]
+ },
+ "final": {
+  "t0": 31.93
+ },
+ "total": 37.6,
+ "legendas": [
+  {
+   "t0": -0.05,
+   "t1": 2.0300000000000002,
+   "txt": "Quanto a sua empresa deixa de vender"
+  },
+  {
+   "t0": 2.0300000000000002,
+   "t1": 3.31,
+   "txt": "para o governo?"
+  },
+  {
+   "t0": 3.31,
+   "t1": 5.07,
+   "txt": "Seu time já cuida dos clientes de"
+  },
+  {
+   "t0": 5.07,
+   "t1": 7.23,
+   "txt": "hoje. Falta alguém só para esse"
+  },
+  {
+   "t0": 7.23,
+   "t1": 8.11,
+   "txt": "mercado."
+  },
+  {
+   "t0": 8.11,
+   "t1": 10.91,
+   "txt": "Aqui, você tem um Key Account dedicado,"
+  },
+  {
+   "t0": 10.91,
+   "t1": 13.309999999999999,
+   "txt": "do início à gestão do contrato."
+  },
+  {
+   "t0": 13.309999999999999,
+   "t1": 14.79,
+   "txt": "Tudo no painel do cliente,"
+  },
+  {
+   "t0": 14.79,
+   "t1": 16.47,
+   "txt": "no nosso sistema próprio,"
+  },
+  {
+   "t0": 16.47,
+   "t1": 18.79,
+   "txt": "com auxílio da nossa IA própria."
+  },
+  {
+   "t0": 18.79,
+   "t1": 20.43,
+   "txt": "Mais de cento e quinze clientes"
+  },
+  {
+   "t0": 20.43,
+   "t1": 22.83,
+   "txt": "ativos, trinta e seis há mais de"
+  },
+  {
+   "t0": 22.83,
+   "t1": 25.07,
+   "txt": "dez anos, e mais de nove vírgula"
+  },
+  {
+   "t0": 25.07,
+   "t1": 27.669999999999998,
+   "txt": "oito bilhões em licitações ganhas."
+  },
+  {
+   "t0": 27.669999999999998,
+   "t1": 30.11,
+   "txt": "Próxima meta: mais de cento e setenta"
+  },
+  {
+   "t0": 30.11,
+   "t1": 32.03,
+   "txt": "e cinco clientes ativos."
+  },
+  {
+   "t0": 32.03,
+   "t1": 33.910000000000004,
+   "txt": "O próximo contrato começa com uma"
+  },
+  {
+   "t0": 33.910000000000004,
+   "t1": 36.12,
+   "txt": "conversa. Chame no WhatsApp."
+  }
+ ]
+}
