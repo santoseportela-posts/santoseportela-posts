@@ -124,11 +124,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18227856373339663",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-21T13:20:00-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "13h20",
@@ -143,7 +143,9 @@
   "fundo": "escuro",
   "arcos": "trio",
   "legenda": "",
-  "alt_text": "Story azul-marinho: 'Sua empresa fabrica móveis? Escolas e repartições também compram.' Sub: 'Saiu vídeo novo no perfil. Ou responda este story e fale com nosso time.' Logo oficial no rodapé."
+  "alt_text": "Story azul-marinho: 'Sua empresa fabrica móveis? Escolas e repartições também compram.' Sub: 'Saiu vídeo novo no perfil. Ou responda este story e fale com nosso time.' Logo oficial no rodapé.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (expirou 19/12/2026): plano sem a fonte Facebook Page; nao repetido."
  },
  {
   "perfil": "licitacoes",
