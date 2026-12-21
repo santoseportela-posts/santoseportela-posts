@@ -80,21 +80,35 @@ Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória pa
   **primeiro horário da grade: Reels das 05h00 e story das 05h20 do seu dia**, na fila até 04h30: nesses dias a
   Produção Licitações A **não produz** 05h00/05h20 e a Conferência das 03h45 **não os cobra**. Às terças, quintas,
   sábados e domingos a grade é a normal (13h00/13h20 voltam a ser da Produção A todos os dias).
-- Locução pela ElevenLabs em rodízio de vozes (cliente, 19/12/2026): Samuel, Gabi e Joana, nunca a mesma do vídeo
-  anterior (seção 4A da diretriz). O download do MP3 funciona desde 19/12.
+- Locução pela ElevenLabs com **voz única da marca: Samuel** (`F6z5r8W1ZxTsvUyVlvpG`, masculina, corporativa), em
+  todo vídeo âncora e em todo Reels (cliente, 20/12/2026; substitui o rodízio de 19/12). O download do MP3 funciona desde 19/12.
+- **Duração do vídeo âncora: 30 a 40 segundos** (cliente, 20/12/2026; substitui os 45 a 75 s), locução de ~500
+  caracteres para caber nos créditos da ElevenLabs. Os cortes de 30 s e 15 s continuam saindo.
 - **Metas futuras liberadas:** número real do site +40% a +57%, sempre rotulado como meta / resultado futuro /
   expectativa ("Meta", "Rumo a", "Meta 2027"). Resultado real = só os números do site. Nunca meta como resultado
   alcançado; nunca promessa de resultado a uma empresa específica.
 - Painel do cliente em todo vídeo, sempre recriado e rotulado "Imagem ilustrativa" (nada de tela real, órgão real
   ou cliente real). IA sempre "com auxílio da nossa IA própria"; "sistema próprio"; "painel do cliente".
 - **Locução obrigatória** (cliente, 13/12/2026): todo vídeo âncora tem narração em português, no padrão do vídeo
-  institucional v2 (vozes em rodízio: Samuel, Gabi e Joana). Sem locução, não sai.
+  institucional v2 (voz Samuel, seção 2.4). Sem locução, não sai.
 - **Entrega por e-mail (obrigatória, reforçada pelo cliente em 16/12/2026):** master 9:16, 4:5, cortes de 15 s e 30 s
   e os textos do anúncio vão por e-mail ao cliente (paulo@santoseportela.com.br), um e-mail por versão (o conector do
   Gmail aceita no máximo ~7 MB de anexo por envio; versão maior vai numa cópia de envio comprimida, nas mesmas
   dimensões, mais o link da qualidade máxima).
 - **WhatsApp (cliente, 16/12/2026; reforçado em 19/12/2026):** de TODO vídeo âncora criado, as 4 versões vão ao WhatsApp do dono (+55 11 95504-7292) pelo número
   oficial, em qualidade máxima, pelo Sistema 9.1.7 (lista `ancora/whatsapp.json`, seção 5B da diretriz).
+
+### 2.4 Narração nos Reels do dia a dia (cliente, 20/12/2026)
+- **Todo Reels da grade** (05h00, 13h00, 18h00, 22h30 e o Reels do plano B) tem **narração curta só com o título e o
+  subtítulo** da peça: as duas frases principais, cerca de 5 a 10 segundos, nada além.
+- **Voz única: Samuel** (`F6z5r8W1ZxTsvUyVlvpG`), ElevenLabs, modelo `eleven_v4`, 1 take (generations_count 1). A mesma
+  voz vale para o vídeo âncora (fim do rodízio Samuel/Gabi/Joana).
+- Mix com ffmpeg: voz em -16 LUFS, entrando em ~0,3 s; trilha (se houver) abaixada sob a voz; o vídeo dura pelo menos
+  a locução + 1 s. Conferir que há áudio (volumedetect).
+- Se a locução falhar, o Reels sai sem narração (horário nunca fica vazio) e a falha é registrada em `observacao`.
+- Story e post estático/carrossel não têm narração.
+- **Duração dos Reels do dia a dia: 10 a 30 segundos** (cliente, 20/12/2026; até aqui eles tinham ~13 s). A narração
+  continua só no título e subtítulo; o resto do vídeo segue com texto na tela e trilha discreta.
 
 ## 3. Frases desatualizadas: PROIBIDAS em qualquer peça nova
 
@@ -139,6 +153,9 @@ Pedido do cliente em 19/12/2026 às 22h50, em definitivo: **no WhatsApp ele só 
 - O Sistema 9.4.5 ignora as entradas "post-..." da lista, por garantia.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **20/12/2026:** Reels do dia a dia passam a ter narração curta (só título e subtítulo) e duração de 10 a 30 s, a
+  partir da grade de 21/12 (seção 2.4). Vídeo âncora passa a 30 a 40 s (2.3). Voz única da marca: Samuel, também no
+  vídeo âncora; fim do rodízio de vozes (2.3). (Registrado no repositório pela Produção Licitações A em 21/12, a partir do projeto.)
 - **19/12/2026 (5, 22h50):** WhatsApp do dono só com os vídeos âncora (narração, 4 dimensões do tráfego pago);
   stories, Reels do feed e posts estáticos não vão mais (seção 7, substitui a regra de 19/12 manhã).
 - **19/12/2026 (4):** versões do tráfego pago sempre no formato aceito pela Meta (kit/ancora/meta.sh; diretriz seção 5).

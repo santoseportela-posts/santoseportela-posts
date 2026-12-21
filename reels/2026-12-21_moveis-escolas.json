@@ -1,0 +1,23 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Fabrica móveis?",
+   "linhas": ["Cada escola nova", "precisa de carteiras,", "mesas e armários."],
+   "em": "Quem fabrica<br>pode ser você.",
+   "dur": 6.2
+  },
+  {
+   "linhas": ["Escolas, postos", "de saúde e", "repartições também", "compram móveis."],
+   "em": "Todo segmento<br>tem espaço no<br>mercado público.",
+   "dur": 5.2
+  },
+  {
+   "linhas": ["Nós encontramos", "as oportunidades,", "preparamos tudo", "e disputamos."],
+   "em": "R$ 9,8 bilhões+<br>em licitações<br>ganhas.",
+   "sub": "17 anos levando empresas de todo o Brasil a vender para o governo.",
+   "dur": 5.6
+  }
+ ],
+ "final_dur": 2.8
+}
