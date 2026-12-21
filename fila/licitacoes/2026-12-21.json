@@ -150,11 +150,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17936608632428747",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-21T18:00:10-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "18h00",
@@ -174,7 +174,10 @@
   "narracao": "Samuel",
   "locucao_texto": "Primeira vez vendendo para o governo? Ao seu lado, uma equipe com mais de 28 mil processos disputados.",
   "legenda": "Vender para o governo pela primeira vez não precisa ser um salto no escuro.\n\nNa Santos & Portela, você decide onde quer vender e qual é o seu limite. O resto fica com a nossa equipe: um Key Account dedicado acompanha a sua empresa do início à gestão do contrato, em todo o Brasil. São 17 anos de mercado e mais de 28 mil processos disputados. Licitação não admite improviso.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#donodeempresa #pme #novosmercados #vendasparaogoverno #crescimentoempresarial",
-  "alt_text": "Reels em fundo creme com arcos dourados. Texto: 'Primeira vez vendendo para o governo? Ao seu lado, uma equipe com mais de 28 mil processos disputados.' Depois: 'Você decide onde quer vender e qual é o seu limite. O resto é com a gente.' e 'Um Key Account dedicado, do início à gestão do contrato. Licitação não admite improviso.' Final com a logo oficial. Narração masculina lê o título e o subtítulo."
+  "alt_text": "Reels em fundo creme com arcos dourados. Texto: 'Primeira vez vendendo para o governo? Ao seu lado, uma equipe com mais de 28 mil processos disputados.' Depois: 'Você decide onde quer vender e qual é o seu limite. O resto é com a gente.' e 'Um Key Account dedicado, do início à gestão do contrato. Licitação não admite improviso.' Final com a logo oficial. Narração masculina lê o título e o subtítulo.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (plano sem a fonte Facebook); nao repetido ate assinar/renovar.",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada. WhatsApp do dono nao acrescentado (secao 7)."
  },
  {
   "perfil": "licitacoes",
