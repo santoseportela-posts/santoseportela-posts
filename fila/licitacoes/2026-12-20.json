@@ -238,11 +238,11 @@
     "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18124532093177581",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-20T22:30:00-03:00",
     "erro": "",
     "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase desatualizada. Testes do dono e do concorrente: ok. URLs raw conferidas (200). Publicador 22h30: checagem de decisoes sem frases desatualizadas.",
     "horario": "22h30",
@@ -259,7 +259,9 @@
     "arcos": "reels padrão (canto inferior direito)",
     "mecanismo": "pergunta ao parceiro (o que o cliente deixa na mesa)",
     "estrutura": "vocativo ao contador + pergunta em itálico; cena 2 tamanho do mercado com fonte + prova",
-    "publico": "contador/escritório de contabilidade (parceiro que indica)"
+    "publico": "contador/escritório de contabilidade (parceiro que indica)",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics TRIAL_EXPIRED (teste venceu em 19/12/2026; plano sem a fonte Facebook). Nao repetir ate renovar."
   },
   {
     "perfil": "licitacoes",
