@@ -2,11 +2,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
-  "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "status": "publicado",
+  "media_id": "18103038482452685",
+  "permalink": "https://www.instagram.com/reel/DhPktyJSWCv/",
+  "tentativas": 1,
+  "publicado_em": "2026-12-22T05:00:10-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "05h00",
@@ -25,7 +25,9 @@
   "narracao": "Samuel",
   "locucao_texto": "Sua empresa tem departamento de vendas, financeiro e RH. E para vender ao governo?",
   "legenda": "Sua empresa tem gente cuidando de vendas, de caixa e de pessoas. E quem cuida do maior comprador do país?\n\nNa Santos & Portela, nós somos o departamento de licitações completo da sua empresa: encontramos as oportunidades que combinam com o que você vende, preparamos a proposta, disputamos e acompanhamos o contrato. Um Key Account dedicado, com uma equipe inteira atrás, em todo o Brasil. São 115+ clientes ativos e 17 anos de mercado.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#donodeempresa #gestaoempresarial #expansaodenegocios #vendasparaogoverno #estrategiaempresarial",
-  "alt_text": "Reels em fundo azul-marinho com arcos. Texto: 'Pergunta de dono: Sua empresa tem departamento de vendas, financeiro e RH. E para vender ao governo?' Depois: 'Nós somos esse departamento: da oportunidade ao contrato. Do primeiro contrato à gestão dele.' e 'Um Key Account dedicado à sua empresa, com uma equipe inteira atrás. 115+ clientes ativos em todo o Brasil.' Final com a logo oficial. Narração masculina lê o título e o subtítulo."
+  "alt_text": "Reels em fundo azul-marinho com arcos. Texto: 'Pergunta de dono: Sua empresa tem departamento de vendas, financeiro e RH. E para vender ao governo?' Depois: 'Nós somos esse departamento: da oportunidade ao contrato. Do primeiro contrato à gestão dele.' e 'Um Key Account dedicado à sua empresa, com uma equipe inteira atrás. 115+ clientes ativos em todo o Brasil.' Final com a logo oficial. Narração masculina lê o título e o subtítulo.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste vencido em 19/12/2026): plano precisa incluir Facebook (FB)"
  },
  {
   "perfil": "licitacoes",
