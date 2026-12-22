@@ -236,11 +236,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18198675865401466",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-21T22:30:03-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "22h30",
@@ -260,7 +260,10 @@
   "narracao": "Samuel",
   "locucao_texto": "Tamanho não é o que separa sua empresa do governo. Nós começamos no interior do Rio, em 2009. Hoje a matriz fica em Alphaville.",
   "legenda": "Acha que sua empresa ainda é pequena demais para vender ao governo? A gente conhece essa história de perto.\n\nA Santos & Portela nasceu em 2009, em Campos dos Goytacazes, no interior do Rio. Hoje a matriz fica em Alphaville e são 115+ clientes ativos em todo o Brasil. O que separa uma empresa do contrato público é método, preparo e quem está ao seu lado. Do interior do Rio para o centro do mercado público brasileiro.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#empreendedor #crescimentoempresarial #expansaodenegocios #vendasparaogoverno #estrategiaempresarial",
-  "alt_text": "Reels em fundo azul-marinho com arcos. Texto: 'Tamanho não é o que separa sua empresa do governo.' Depois: 'Nós começamos no interior do Rio, em 2009. Hoje a matriz fica em Alphaville.' e 'O que separa é método, preparo e quem está ao seu lado. 115+ clientes ativos.' Final com a logo oficial. Narração masculina lê o título e o subtítulo."
+  "alt_text": "Reels em fundo azul-marinho com arcos. Texto: 'Tamanho não é o que separa sua empresa do governo.' Depois: 'Nós começamos no interior do Rio, em 2009. Hoje a matriz fica em Alphaville.' e 'O que separa é método, preparo e quem está ao seu lado. 115+ clientes ativos.' Final com a logo oficial. Narração masculina lê o título e o subtítulo.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (plano sem a fonte Facebook desde 19/12/2026); nao repetido ate assinar/renovar.",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada. WhatsApp do dono nao acrescentado (secao 7)."
  },
  {
   "perfil": "licitacoes",
