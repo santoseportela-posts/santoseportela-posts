@@ -268,11 +268,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18152644744579411",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-21T22:50:10-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "22h50",
@@ -287,6 +287,9 @@
   "fundo": "claro",
   "arcos": "ancora",
   "legenda": "",
-  "alt_text": "Story em fundo creme: 'Sua empresa já vende para o governo? Responda sim ou ainda não.' Sub: 'Responda este story. Nossa equipe conversa com você no direct.' Logo oficial no rodapé."
+  "alt_text": "Story em fundo creme: 'Sua empresa já vende para o governo? Responda sim ou ainda não.' Sub: 'Responda este story. Nossa equipe conversa com você no direct.' Logo oficial no rodapé.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (plano sem a fonte Facebook); nao repetir ate assinar/renovar.",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada. WhatsApp do dono nao acrescentado (secao 7)."
  }
 ]
