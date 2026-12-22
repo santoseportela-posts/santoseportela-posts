@@ -150,5 +150,15 @@
     "fundo": "escuro",
     "status": "publicado",
     "media_id": "18149690335607894"
+  },
+  {
+    "data": "2026-12-22",
+    "rotina": "grade 21h30 (produção B)",
+    "pasta": "carrosseis/2026-12-22_vigilancia-nao-para",
+    "tema": "Segmento Segurança (ângulo F): vigilância contínua × contratos contínuos, prorrogação até 10 anos (Lei 14.133, art. 107), método, R$ 9,8 bi+",
+    "gancho": "Vigilância não para. Seus contratos também não deveriam parar.",
+    "slides": 7,
+    "fundo": "claro",
+    "status": "pronto"
   }
 ]
