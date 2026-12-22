@@ -1,0 +1,38 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "kicker": "Pergunta de dono:",
+   "linhas": [
+    "Sua empresa tem",
+    "departamento de",
+    "vendas, financeiro",
+    "e RH."
+   ],
+   "em": "E para vender<br>ao governo?",
+   "dur": 6.0
+  },
+  {
+   "linhas": [
+    "Nós somos esse",
+    "departamento:",
+    "da oportunidade",
+    "ao contrato."
+   ],
+   "em": "Do primeiro contrato<br>à gestão dele.",
+   "dur": 5.4
+  },
+  {
+   "linhas": [
+    "Um Key Account",
+    "dedicado à sua",
+    "empresa, com uma",
+    "equipe inteira atrás."
+   ],
+   "em": "115+ clientes<br>ativos em todo<br>o Brasil.",
+   "sub": "17 anos como o departamento completo de quem vende para o governo.",
+   "dur": 5.8
+  }
+ ],
+ "final_dur": 2.8
+}

@@ -1,0 +1,37 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "kicker": "Para quem investe:",
+   "linhas": [
+    "R$ 1 trilhão",
+    "em contratações",
+    "públicas em 2025."
+   ],
+   "em": "Que parte disso está<br>no balanço das<br>suas empresas?",
+   "dur": 6.4
+  },
+  {
+   "linhas": [
+    "Contrato público",
+    "é cliente grande",
+    "e receita que pode",
+    "durar anos."
+   ],
+   "em": "Previsibilidade<br>valoriza a empresa.",
+   "dur": 5.4
+  },
+  {
+   "linhas": [
+    "Há 17 anos levamos",
+    "empresas de todo",
+    "o Brasil a esse",
+    "mercado."
+   ],
+   "em": "R$ 9,8 bilhões+<br>em licitações<br>ganhas.",
+   "sub": "Captação, proposta, disputa e gestão do contrato, com uma equipe dedicada.",
+   "dur": 5.8
+  }
+ ],
+ "final_dur": 2.8
+}
