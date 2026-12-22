@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Toda empresa", "grande já", "foi pequena."], "em": "O que muda<br>é o tamanho<br>do cliente.", "dur": 6.0},
+  {"linhas": ["Nascemos em 2009,", "no interior do Rio.", "Hoje, a matriz", "fica em Alphaville."], "em": "O maior comprador<br>do país também<br>compra o que<br>você vende.", "dur": 5.8},
+  {"linhas": ["17 anos.", "28 mil+ processos", "disputados."], "em": "Do interior do Rio<br>para o centro do<br>mercado público.", "sub": "Um departamento completo para a sua empresa vender ao governo.", "dur": 5.6}
+ ],
+ "final_dur": 2.8
+}

@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"kicker": "Contador:", "linhas": ["quando você", "indica, empresta", "o seu nome."], "em": "Indique quem<br>fica por anos.", "dur": 6.2},
+  {"linhas": ["36 clientes estão", "conosco há mais", "de 10 anos."], "em": "31% da<br>nossa carteira.", "dur": 5.2},
+  {"linhas": ["Seu cliente vende", "ao governo com um", "departamento completo."], "em": "Key Account<br>dedicado, do início<br>ao contrato.", "sub": "ISO 9001 e ISO 27001, pela SGS. 17 anos de mercado.", "dur": 5.8}
+ ],
+ "final_dur": 2.8
+}
