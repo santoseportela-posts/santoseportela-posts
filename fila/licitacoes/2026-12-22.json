@@ -116,7 +116,7 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "pronto",
+    "status": "publicando",
     "media_id": "",
     "permalink": "",
     "tentativas": 0,
@@ -135,7 +135,8 @@
     "fundo": "escuro",
     "arcos": "canto",
     "legenda": "",
-    "alt_text": "Story azul-marinho: 'Investe em empresas? Pergunte quanto elas vendem ao governo.' Sub: 'Saiu vídeo novo no perfil. Ou responda este story e fale com nosso time.' Logo oficial no rodapé."
+    "alt_text": "Story azul-marinho: 'Investe em empresas? Pergunte quanto elas vendem ao governo.' Sub: 'Saiu vídeo novo no perfil. Ou responda este story e fale com nosso time.' Logo oficial no rodapé.",
+    "observacao": "Checagem de decisões: nenhuma frase desatualizada. WhatsApp do dono não acrescentado (seção 7)."
   },
   {
     "perfil": "licitacoes",
