@@ -239,11 +239,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18082303061460906",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-22T22:30:00-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "22h30",
@@ -263,7 +263,10 @@
   "narracao": "Samuel",
   "locucao_texto": "Contador, quando você indica, empresta o seu nome. Indique quem fica por anos.",
   "legenda": "Quando um contador indica um parceiro ao cliente, é o nome dele que vai junto.\n\nPor isso vale indicar quem fica. Na Santos & Portela, 36 clientes estão conosco há mais de 10 anos: 31% da carteira. Seu cliente ganha um departamento completo para vender ao governo, com Key Account dedicado do início à gestão do contrato, qualidade e segurança da informação certificadas (ISO 9001 e ISO 27001, pela SGS) e 17 anos de mercado.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#contador #escritoriocontabil #empresasbrasileiras #crescimentoempresarial #gestaoderisco",
-  "alt_text": "Reels azul-marinho com arcos. Texto: 'Contador: quando você indica, empresta o seu nome. Indique quem fica por anos.' Depois: '36 clientes estão conosco há mais de 10 anos. 31% da nossa carteira.' e 'Seu cliente vende ao governo com um departamento completo. Key Account dedicado, do início ao contrato. ISO 9001 e ISO 27001, pela SGS. 17 anos de mercado.' Final com a logo oficial. Narração masculina lê o título e o subtítulo."
+  "alt_text": "Reels azul-marinho com arcos. Texto: 'Contador: quando você indica, empresta o seu nome. Indique quem fica por anos.' Depois: '36 clientes estão conosco há mais de 10 anos. 31% da nossa carteira.' e 'Seu cliente vende ao governo com um departamento completo. Key Account dedicado, do início ao contrato. ISO 9001 e ISO 27001, pela SGS. 17 anos de mercado.' Final com a logo oficial. Narração masculina lê o título e o subtítulo.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste vencido em 19/12/2026): plano sem a fonte Facebook; sem retry",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada."
  },
  {
   "perfil": "licitacoes",
