@@ -92,11 +92,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17896291740458691",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-23T13:00:05-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "13h00",
@@ -117,7 +117,9 @@
   "duracao_s": 22.0,
   "narracao": "Samuel",
   "locucao_texto": "Mais de 115 empresas já contam com um departamento para vender ao governo. A sua ainda tenta sozinha?",
-  "locucao_arquivo": "reels/2026-12-23_13h00_locucao.mp3"
+  "locucao_arquivo": "reels/2026-12-23_13h00_locucao.mp3",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste expirou 19/12/2026): plano precisa incluir Facebook; aprovacao/assinatura necessaria"
  },
  {
   "perfil": "licitacoes",
