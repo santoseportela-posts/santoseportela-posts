@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Um detalhe", "esquecido pode", "custar um contrato", "de anos."], "em": "Com a gente,<br>cada etapa tem<br>especialista.", "dur": 6.6},
+  {"linhas": ["Estratégia,", "execução e", "segurança."], "em": "Assessoria jurídica<br>especializada,<br>do começo ao<br>contrato assinado.", "dur": 5.6},
+  {"linhas": ["R$ 9,8 bilhões+", "em licitações", "ganhas."], "em": "Licitação não<br>admite improviso.", "sub": "Um departamento completo para a sua empresa vender ao governo.", "dur": 5.6}
+ ],
+ "final_dur": 2.8
+}

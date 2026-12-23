@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Ninguém fica", "dez anos com", "um parceiro", "por acaso."], "em": "36 clientes estão<br>com a gente há<br>mais de 10 anos.", "dur": 6.8},
+  {"linhas": ["Isso é 31%", "da nossa", "carteira."], "em": "Confiança se<br>constrói contrato<br>após contrato.", "dur": 5.4},
+  {"linhas": ["Key Account", "dedicado, do", "primeiro contrato", "à gestão."], "em": "O departamento<br>completo da sua<br>empresa.", "sub": "Para vender ao governo, em todo o Brasil.", "dur": 5.6}
+ ],
+ "final_dur": 2.8
+}
