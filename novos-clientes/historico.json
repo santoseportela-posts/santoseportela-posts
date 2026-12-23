@@ -146,7 +146,7 @@
     "tipo": "novo",
     "contrato_desde": "",
     "origem": "[POST NOVO CLIENTE] NC-10 (22/12/2026)",
-    "status": "publicando",
+    "status": "publicado",
     "ref": "NC-10",
     "segmento": "mais uma empresa (produtos/serviços não informados)",
     "local": "Londrina/PR",
@@ -164,7 +164,11 @@
     "legenda": "O maior comprador do Brasil é o governo. Uma empresa de Londrina/PR acaba de entrar para a Santos & Portela para vender a esse cliente com o departamento de licitações completo, em vez de tentar sozinha entre uma entrega e outra.\n\nPrefeituras, estados e órgãos federais compram o ano inteiro, do norte do Paraná a todo o país. Se a sua empresa ainda não vende para o governo, a pergunta é simples: até quando esse cliente fica de fora?\n\nEla chega a uma assessoria certificada ISO 9001 e ISO 27001, que trabalha com um método em três etapas: Estratégia, Execução e Segurança.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#crescimentoempresarial #empreendedor #negociosnobrasil #vendasparaogoverno #estrategiaempresarial",
     "publico": "dono/sócio de empresa que ainda não vende ao governo",
     "teste_publico": "ok",
-    "tentativas": 0,
-    "alt_text": "Arte em tom creme com o texto: Do norte do Paraná para o maior comprador do país. Londrina/PR tem um novo cliente. No rodapé, a logo da Santos & Portela Licitações."
+    "tentativas": 1,
+    "alt_text": "Arte em tom creme com o texto: Do norte do Paraná para o maior comprador do país. Londrina/PR tem um novo cliente. No rodapé, a logo da Santos & Portela Licitações.",
+    "media_id": "18116436257614750",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics: TRIAL_EXPIRED (teste gratuito expirou em 19/12/2026; o plano precisa incluir Facebook)",
+    "observacao": "WhatsApp do dono: não enviado de propósito (DECISOES_CLIENTE.md seção 7: só vídeos âncora)."
   }
 ]
