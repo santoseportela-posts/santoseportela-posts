@@ -152,11 +152,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17979219120191340",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-23T18:00-03:00",
   "erro": "",
   "horario": "18h00",
   "formato": "reels",
@@ -175,7 +175,10 @@
   "narracao": "Samuel",
   "locucao_texto": "Um detalhe esquecido pode custar um contrato de anos. Com a gente, cada etapa tem especialista.",
   "legenda": "Sua empresa pode entregar melhor do que todo mundo e, mesmo assim, perder um contrato de anos por um detalhe esquecido.\n\nNa Santos & Portela, vender para o governo segue um método: estratégia, execução e segurança. Cada etapa tem um especialista responsável, com assessoria jurídica do começo ao contrato assinado. São R$ 9,8 bilhões+ em licitações ganhas e 17 anos no mercado público, em todo o Brasil. Licitação não admite improviso.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#donodeempresa #gestaoderisco #empresasbrasileiras #vendasparaogoverno #estrategiaempresarial",
-  "alt_text": "Reels em fundo creme com arcos dourados. Texto: 'Um detalhe esquecido pode custar um contrato de anos. Com a gente, cada etapa tem especialista.' Depois: 'Estratégia, execução e segurança. Assessoria jurídica especializada, do começo ao contrato assinado.' e 'R$ 9,8 bilhões+ em licitações ganhas. Licitação não admite improviso.' Final com a logo oficial. Narração masculina lê o título e o subtítulo."
+  "alt_text": "Reels em fundo creme com arcos dourados. Texto: 'Um detalhe esquecido pode custar um contrato de anos. Com a gente, cada etapa tem especialista.' Depois: 'Estratégia, execução e segurança. Assessoria jurídica especializada, do começo ao contrato assinado.' e 'R$ 9,8 bilhões+ em licitações ganhas. Licitação não admite improviso.' Final com a logo oficial. Narração masculina lê o título e o subtítulo.",
+  "observacao": "Checagem de decisões: nenhuma frase desatualizada.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem Facebook; nao repetir ate assinar"
  },
  {
   "perfil": "licitacoes",
