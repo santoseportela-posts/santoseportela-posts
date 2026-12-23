@@ -1,0 +1,37 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Mais de 115",
+    "empresas já",
+    "contam com um",
+    "departamento para",
+    "vender ao governo."
+   ],
+   "em": "A sua ainda<br>tenta sozinha?",
+   "dur": 7.6
+  },
+  {
+   "linhas": [
+    "Captação em todo",
+    "o Brasil, proposta,",
+    "disputa e gestão",
+    "do contrato."
+   ],
+   "em": "Uma equipe dedicada<br>a cada cliente.",
+   "dur": 5.6
+  },
+  {
+   "linhas": [
+    "E 36 delas estão",
+    "com a gente há",
+    "mais de 10 anos."
+   ],
+   "em": "Confiança se mede<br>em tempo.",
+   "sub": "17 anos levando empresas de todo o Brasil a vender para o governo.",
+   "dur": 6.0
+  }
+ ],
+ "final_dur": 2.8
+}
