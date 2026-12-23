@@ -1,0 +1,25 @@
+{
+ "tema": "certificações + painel do cliente",
+ "publico": "pequena empresa / empreendedor",
+ "headline": "Sua empresa é pequena. O seu parceiro não precisa ser.",
+ "cenas": [
+  {"tipo": "texto", "kicker": "Pequena empresa", "linhas": ["Sua empresa", "é pequena."], "em": "O seu parceiro não precisa ser.",
+   "fala": "Sua empresa é pequena. O seu parceiro para vender ao governo não precisa ser."},
+  {"tipo": "texto", "linhas": ["Você sabe", "entregar."], "em": "Falta tempo e estrutura.",
+   "fala": "Você sabe entregar. O que falta é tempo e estrutura para disputar."},
+  {"tipo": "texto", "kicker": "Assessoria certificada", "linhas": ["ISO 9001.", "ISO 27001."], "em": "Selo Empresa Limpa.",
+   "fala": "Aqui, você conta com uma assessoria certificada ISO nove mil e um e ISO vinte e sete mil e um, com Selo Empresa Limpa."},
+  {"tipo": "painel",
+   "cards": ["", "", "", "<div class=\"t\">Empenhos e atas</div><div class=\"v\">Saldo item a item</div><div class=\"s\">Empenho e nota fiscal num só lugar</div><span class=\"pill ok\">Contrato em dia</span>"],
+   "fala": "E acompanha tudo no painel do cliente, no nosso sistema próprio, com auxílio da nossa IA própria."},
+  {"tipo": "numero", "kicker": "Resultado real", "itens": [
+     {"v": 17, "rot": "anos no mercado público"},
+     {"v": 115, "suf": "+", "rot": "clientes ativos"}],
+   "fala": "Dezessete anos no mercado público e mais de cento e quinze clientes ativos."},
+  {"tipo": "meta", "tag": "PRÓXIMA META", "itens": [
+     {"v": 170, "suf": "+", "rot": "clientes ativos"}],
+   "fala": "Próxima meta: mais de cento e setenta clientes."},
+  {"tipo": "final",
+   "fala": "O próximo contrato começa com uma conversa. Chame no WhatsApp."}
+ ]
+}

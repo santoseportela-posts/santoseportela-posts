@@ -1,0 +1,182 @@
+{
+ "cenas": [
+  {
+   "tipo": "texto",
+   "kicker": "Pequena empresa",
+   "linhas": [
+    "Sua empresa",
+    "é pequena."
+   ],
+   "em": "O seu parceiro não precisa ser.",
+   "t0": 0.0,
+   "dur": 4.89
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Você sabe",
+    "entregar."
+   ],
+   "em": "Falta tempo e estrutura.",
+   "t0": 4.89,
+   "dur": 5.12
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Assessoria certificada",
+   "linhas": [
+    "ISO 9001.",
+    "ISO 27001."
+   ],
+   "em": "Selo Empresa Limpa.",
+   "t0": 10.01,
+   "dur": 7.760000000000003
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Resultado real",
+   "itens": [
+    {
+     "v": 17,
+     "rot": "anos no mercado público"
+    },
+    {
+     "v": 115,
+     "suf": "+",
+     "rot": "clientes ativos"
+    }
+   ],
+   "t0": 23.610000000000003,
+   "dur": 4.799999999999997
+  },
+  {
+   "tipo": "meta",
+   "tag": "PRÓXIMA META",
+   "itens": [
+    {
+     "v": 170,
+     "suf": "+",
+     "rot": "clientes ativos"
+    }
+   ],
+   "t0": 28.41,
+   "dur": 3.360000000000003
+  }
+ ],
+ "painel": {
+  "t0": 17.770000000000003,
+  "dur": 5.84,
+  "cards": [
+   "",
+   "",
+   "",
+   "<div class=\"t\">Empenhos e atas</div><div class=\"v\">Saldo item a item</div><div class=\"s\">Empenho e nota fiscal num só lugar</div><span class=\"pill ok\">Contrato em dia</span>"
+  ]
+ },
+ "final": {
+  "t0": 31.770000000000003
+ },
+ "total": 37.28,
+ "legendas": [
+  {
+   "t0": -0.05,
+   "t1": 1.47,
+   "txt": "Sua empresa é pequena."
+  },
+  {
+   "t0": 1.47,
+   "t1": 3.5500000000000003,
+   "txt": "O seu parceiro para vender ao governo"
+  },
+  {
+   "t0": 3.5500000000000003,
+   "t1": 4.99,
+   "txt": "não precisa ser."
+  },
+  {
+   "t0": 4.99,
+   "t1": 6.51,
+   "txt": "Você sabe entregar."
+  },
+  {
+   "t0": 6.51,
+   "t1": 8.91,
+   "txt": "O que falta é tempo e estrutura"
+  },
+  {
+   "t0": 8.91,
+   "t1": 10.11,
+   "txt": "para disputar."
+  },
+  {
+   "t0": 10.11,
+   "t1": 12.27,
+   "txt": "Aqui, você conta com uma assessoria"
+  },
+  {
+   "t0": 12.27,
+   "t1": 14.51,
+   "txt": "certificada ISO nove mil e um e"
+  },
+  {
+   "t0": 14.51,
+   "t1": 16.11,
+   "txt": "ISO vinte e sete mil e um,"
+  },
+  {
+   "t0": 16.11,
+   "t1": 17.87,
+   "txt": "com Selo Empresa Limpa."
+  },
+  {
+   "t0": 17.87,
+   "t1": 20.07,
+   "txt": "E acompanha tudo no painel do cliente,"
+  },
+  {
+   "t0": 20.07,
+   "t1": 21.509999999999998,
+   "txt": "no nosso sistema próprio,"
+  },
+  {
+   "t0": 21.509999999999998,
+   "t1": 23.71,
+   "txt": "com auxílio da nossa IA própria."
+  },
+  {
+   "t0": 23.71,
+   "t1": 25.79,
+   "txt": "Dezessete anos no mercado público"
+  },
+  {
+   "t0": 25.79,
+   "t1": 27.63,
+   "txt": "e mais de cento e quinze clientes"
+  },
+  {
+   "t0": 27.63,
+   "t1": 28.509999999999998,
+   "txt": "ativos."
+  },
+  {
+   "t0": 28.509999999999998,
+   "t1": 30.99,
+   "txt": "Próxima meta: mais de cento e setenta"
+  },
+  {
+   "t0": 30.99,
+   "t1": 31.87,
+   "txt": "clientes."
+  },
+  {
+   "t0": 31.87,
+   "t1": 33.71,
+   "txt": "O próximo contrato começa com uma"
+  },
+  {
+   "t0": 33.71,
+   "t1": 35.8,
+   "txt": "conversa. Chame no WhatsApp."
+  }
+ ]
+}
