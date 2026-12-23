@@ -153,6 +153,10 @@ Pedido do cliente em 19/12/2026 às 22h50, em definitivo: **no WhatsApp ele só 
 - O Sistema 9.4.5 ignora as entradas "post-..." da lista, por garantia.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **23/12/2026:** posts extras de Natal (25/12) e Ano-Novo (01/01/2027) às **08h00**, só em licitações, além dos 10
+  itens da grade do dia. Peças já prontas e conferidas em `fila/licitacoes/` (item 08h00, `"extra": true`); publicação por
+  tarefa única às 07h55, com a rede de segurança das 08h36 como reserva. Não refazer nem substituir. O de Natal sai
+  sem CTA comercial, de propósito.
 - **20/12/2026:** Reels do dia a dia passam a ter narração curta (só título e subtítulo) e duração de 10 a 30 s, a
   partir da grade de 21/12 (seção 2.4). Vídeo âncora passa a 30 a 40 s (2.3). Voz única da marca: Samuel, também no
   vídeo âncora; fim do rodízio de vozes (2.3). (Registrado no repositório pela Produção Licitações A em 21/12, a partir do projeto; espelho decisoes/video-ancora-semanal.md, ROTINA_GRADE.md e ROTINA_1230.md sincronizados pela Conferência em 21/12.)
