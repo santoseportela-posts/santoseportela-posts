@@ -24,5 +24,17 @@
     ],
     "voz": "Samuel",
     "duracao_s": 37.6
+  },
+  {
+    "data": "2026-12-23",
+    "dia": "quarta-feira",
+    "tema": "certificações + painel do cliente",
+    "publico": "pequena empresa / empreendedor",
+    "headline": "Sua empresa é pequena. O seu parceiro não precisa ser.",
+    "metas": [
+      "170+ clientes ativos"
+    ],
+    "voz": "Samuel",
+    "duracao_s": 37.3
   }
 ]
