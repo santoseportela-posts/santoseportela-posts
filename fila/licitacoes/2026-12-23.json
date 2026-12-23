@@ -124,11 +124,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18117167969462754",
   "permalink": "",
   "tentativas": 1,
-  "publicado_em": "",
+  "publicado_em": "2026-12-23T13:20:05-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "13h20",
@@ -144,7 +144,9 @@
   "fundo": "escuro",
   "arcos": "diagonal",
   "mecanismo": "chamada para o Reels 13h00 + resposta no direct",
-  "destaque": "pendente_cliente"
+  "destaque": "pendente_cliente",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem Facebook"
  },
  {
   "perfil": "licitacoes",
