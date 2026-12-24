@@ -26,5 +26,29 @@
   "erro": "",
   "extra": true,
   "observacao": "Peça EXTRA de data comemorativa pedida pelo cliente em 23/12/2026 (além dos 10 itens da grade). Não refazer nem substituir. Publicada pela tarefa única das 07h55. Data definida pelo cliente em 23/12/2026 (11h24): 2026-12-31. Arte trocada em 23/12/2026 (tarde) a pedido do cliente: versão no padrão do feed (-padrao.jpg)."
+ },
+ {
+  "perfil": "licitacoes",
+  "horario": "08h20",
+  "formato": "story",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-31_ano-em-branco.jpg"
+  ],
+  "legenda": "",
+  "alt_text": "Story de Ano-Novo em fundo creme: arcos da marca formam um sol nascente, com o arco central dourado. Texto: 'Um ano inteiro em branco. Escreva um grande. Que o primeiro contrato de 2027 venha cedo. Feliz Ano-Novo.' Logo Santos & Portela Licitações.",
+  "headline": "Um ano inteiro em branco. Escreva um grande.",
+  "angulo": "Ano-Novo",
+  "fundo": "claro",
+  "publico": "dono/sócio/CEO de empresa",
+  "teste_publico": "ok",
+  "conferido": true,
+  "status": "pronto",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "extra": true,
+  "observacao": "Story EXTRA pedido pelo cliente em 24/12/2026, versão vertical do post das 08h00. Não refazer nem substituir."
  }
 ]
