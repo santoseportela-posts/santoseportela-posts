@@ -94,11 +94,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18666701830051113",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-24T12:00-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "12h00",
@@ -116,7 +116,9 @@
   "arcos": "s",
   "mecanismo": "dado comprovado + pergunta",
   "estrutura": "número + virada em itálico 'e a sua empresa?'",
-  "observacao": "Checagem de decisoes: nenhuma frase desatualizada."
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao insistir"
  },
  {
   "perfil": "licitacoes",
