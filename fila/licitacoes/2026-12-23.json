@@ -239,11 +239,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17958456753271321",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-23T22:30-03:00",
   "erro": "",
   "horario": "22h30",
   "formato": "reels",
@@ -262,7 +262,9 @@
   "narracao": "Samuel",
   "locucao_texto": "Ninguém fica dez anos com um parceiro por acaso. 36 clientes estão com a gente há mais de 10 anos.",
   "legenda": "Ninguém fica dez anos com um parceiro por acaso. Fica porque o resultado aparece e a confiança se renova.\n\nNa Santos & Portela, 36 clientes estão com a gente há mais de 10 anos: 31% da carteira. Cada empresa tem um Key Account dedicado, do primeiro contrato com o governo à gestão dele. É o departamento completo da sua empresa para vender ao maior comprador do país, em todo o Brasil.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#empreendedor #gestaoempresarial #negociosnobrasil #vendasparaogoverno #receitaprevisivel",
-  "alt_text": "Reels em fundo azul-marinho com arcos. Texto: 'Ninguém fica dez anos com um parceiro por acaso. 36 clientes estão com a gente há mais de 10 anos.' Depois: 'Isso é 31% da nossa carteira. Confiança se constrói contrato após contrato.' e 'Key Account dedicado, do primeiro contrato à gestão. O departamento completo da sua empresa. Para vender ao governo, em todo o Brasil.' Final com a logo oficial. Narração masculina lê o título e o subtítulo."
+  "alt_text": "Reels em fundo azul-marinho com arcos. Texto: 'Ninguém fica dez anos com um parceiro por acaso. 36 clientes estão com a gente há mais de 10 anos.' Depois: 'Isso é 31% da nossa carteira. Confiança se constrói contrato após contrato.' e 'Key Account dedicado, do primeiro contrato à gestão. O departamento completo da sua empresa. Para vender ao governo, em todo o Brasil.' Final com a logo oficial. Narração masculina lê o título e o subtítulo.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste expirou em 19/12/2026; plano precisa incluir Facebook)"
  },
  {
   "perfil": "licitacoes",
