@@ -270,11 +270,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18122205431621637",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-23T22:50-03:00",
   "erro": "",
   "horario": "22h50",
   "formato": "story",
@@ -288,6 +288,8 @@
   "fundo": "claro",
   "arcos": "trio",
   "legenda": "",
-  "alt_text": "Story em fundo creme: '36 clientes há mais de 10 anos. A sua empresa já tem um parceiro assim?' Sub: 'Assista ao vídeo novo no perfil ou fale com nosso time: (11) 93624-7039.' Logo oficial no rodapé."
+  "alt_text": "Story em fundo creme: '36 clientes há mais de 10 anos. A sua empresa já tem um parceiro assim?' Sub: 'Assista ao vídeo novo no perfil ou fale com nosso time: (11) 93624-7039.' Logo oficial no rodapé.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (trial expirou em 2026-12-19); plano precisa incluir Facebook"
  }
 ]
