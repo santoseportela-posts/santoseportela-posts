@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["O maior comprador", "do país não para", "de comprar."], "em": "Quanto disso já é<br>receita da sua empresa?", "dur": 7.6},
+  {"linhas": ["R$ 1 trilhão em", "contratações", "homologadas", "em 2025."], "em": "Tem espaço para<br>o seu segmento.", "sub": "Fonte: MGI/PNCP, 2025.", "dur": 5.6},
+  {"linhas": ["Há 17 anos", "levamos empresas", "a vender para", "o governo."], "em": "Um departamento<br>completo, em todo<br>o Brasil.", "dur": 5.8}
+ ],
+ "final_dur": 2.8
+}
