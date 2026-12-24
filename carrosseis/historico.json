@@ -160,5 +160,15 @@
     "slides": 7,
     "fundo": "claro",
     "status": "pronto"
+  },
+  {
+    "data": "2026-12-24",
+    "rotina": "grade 21h30 (produção B)",
+    "pasta": "carrosseis/2026-12-24_frota-o-ano-inteiro",
+    "tema": "Segmento Transporte (ângulo F): frota contínua × contratos contínuos, departamento completo, 28 mil+ processos, 115+ clientes",
+    "gancho": "Sua frota roda o ano inteiro. Seus contratos também poderiam.",
+    "slides": 7,
+    "fundo": "claro",
+    "status": "pronto"
   }
 ]
