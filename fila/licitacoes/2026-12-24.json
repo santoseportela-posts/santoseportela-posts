@@ -2,11 +2,11 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18134570387481792",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-24T05:00:00-03:00",
     "erro": "",
     "teste_publico": "ok",
     "horario": "05h00",
@@ -27,7 +27,10 @@
     "duracao_s": 21.6,
     "narracao": "Samuel",
     "locucao_texto": "Sua empresa tem departamento de tudo. Menos do cliente que mais compra no país.",
-    "locucao_arquivo": "reels/2026-12-24_05h00_locucao.mp3"
+    "locucao_arquivo": "reels/2026-12-24_05h00_locucao.mp3",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao insistir",
+    "observacao": "Checagem de decisoes: nenhuma frase desatualizada."
   },
   {
     "perfil": "licitacoes",
