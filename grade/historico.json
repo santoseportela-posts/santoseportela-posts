@@ -2480,5 +2480,14 @@
   "media_id": "18132001717922292",
   "angulo": "A",
   "mecanismo": "pergunta sobre o mercado + dado com fonte"
+ },
+ {
+  "data": "2026-12-24",
+  "horario": "18h20",
+  "formato": "story",
+  "headline": "O governo comprou R$ 1 trilhão em 2025. Quanto foi da sua empresa?",
+  "media_id": "18132891929310007",
+  "angulo": "A",
+  "mecanismo": "chamada para o Reels 18h00 + pergunta"
  }
 ]
