@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Sua empresa tem", "departamento", "de tudo."], "em": "Menos do cliente<br>que mais compra<br>no país.", "dur": 7.4},
+  {"linhas": ["Captação em", "todo o Brasil,", "proposta, disputa", "e contrato."], "em": "Tudo com uma<br>equipe dedicada.", "dur": 5.6},
+  {"linhas": ["Key Account", "dedicado à", "sua empresa."], "em": "O departamento de<br>licitações completo<br>da sua empresa.", "sub": "Para vender ao governo, em todo o Brasil.", "dur": 5.8}
+ ],
+ "final_dur": 2.8
+}

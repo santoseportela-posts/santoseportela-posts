@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Escolher onde", "vender no feeling", "custa caro."], "em": "Nós decidimos com<br>dados e com auxílio da<br>nossa IA própria.", "dur": 7.8},
+  {"linhas": ["Preço de", "referência das", "últimas compras", "parecidas."], "em": "Cada oportunidade<br>conferida por<br>especialistas.", "dur": 5.6},
+  {"linhas": ["Na disputa,", "robô de lances", "próprio, sempre", "no seu limite."], "em": "Tecnologia que<br>trabalha para os<br>especialistas.", "sub": "Para vender ao governo, em todo o Brasil.", "dur": 5.8}
+ ],
+ "final_dur": 2.8
+}
