@@ -153,6 +153,8 @@ Pedido do cliente em 19/12/2026 às 22h50, em definitivo: **no WhatsApp ele só 
 - O Sistema 9.4.5 ignora as entradas "post-..." da lista, por garantia.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **24/12/2026:** datas comemorativas têm também story. O post e o story de Ano-Novo (31/12, 08h00 e 08h20) são **só votos
+  de paz e bênçãos**: sem contrato, sem venda e sem CTA, na arte e na legenda (hashtags próprias da data). Não alterar.
 - **23/12/2026:** posts extras de Natal (**24/12**) e Ano-Novo (**31/12**) às **08h00**, só em licitações, além dos 10
   itens da grade do dia. Peças já prontas e conferidas em `fila/licitacoes/` (item 08h00, `"extra": true`); publicação por
   tarefa única às 07h55, com a rede de segurança das 08h36 como reserva. Não refazer nem substituir. O de Natal sai
