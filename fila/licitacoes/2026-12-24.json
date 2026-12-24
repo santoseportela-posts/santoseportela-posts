@@ -183,11 +183,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18132001717922292",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-24T18:00:00-03:00",
   "erro": "",
   "horario": "18h00",
   "formato": "reels",
@@ -207,7 +207,10 @@
   "duracao_s": 21.8,
   "narracao": "Samuel",
   "locucao_texto": "O maior comprador do país não para de comprar. Quanto disso já é receita da sua empresa?",
-  "locucao_arquivo": "reels/2026-12-24_18h00_locucao.mp3"
+  "locucao_arquivo": "reels/2026-12-24_18h00_locucao.mp3",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao insistir",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada. WhatsApp do dono: nada acrescentado (DECISOES secao 7)."
  },
  {
   "perfil": "licitacoes",
