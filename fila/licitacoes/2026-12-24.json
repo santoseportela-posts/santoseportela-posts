@@ -329,13 +329,15 @@
   "publico": "dono/sócio/CEO de empresa",
   "teste_publico": "ok",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17974423332235163",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-24T10:23-03:00",
   "erro": "",
   "extra": true,
-  "observacao": "Story EXTRA pedido pelo cliente em 24/12/2026, versão vertical do post das 08h00. Não refazer nem substituir."
+  "observacao": "Story EXTRA pedido pelo cliente em 24/12/2026, versão vertical do post das 08h00. Não refazer nem substituir.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED desde 19/12/2026: plano sem Facebook"
  }
 ]
