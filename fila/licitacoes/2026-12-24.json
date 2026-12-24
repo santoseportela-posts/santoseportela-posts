@@ -216,7 +216,7 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "pronto",
+  "status": "publicando",
   "media_id": "",
   "permalink": "",
   "tentativas": 0,
@@ -235,7 +235,8 @@
   "fundo": "escuro",
   "arcos": "diagonal",
   "mecanismo": "chamada para o Reels 18h00 + pergunta",
-  "destaque": "pendente_cliente"
+  "destaque": "pendente_cliente",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada."
  },
  {
   "perfil": "licitacoes",
