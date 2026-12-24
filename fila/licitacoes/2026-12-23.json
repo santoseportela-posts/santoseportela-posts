@@ -211,11 +211,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17918994912482535",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-23T21:30:05-03:00",
   "erro": "",
   "horario": "21h30",
   "formato": "estatico",
@@ -231,7 +231,9 @@
   "fundo": "claro",
   "arcos": "ancora",
   "legenda": "Todo posto de saúde do Brasil tem uma farmácia. E cada prateleira dela tem um fornecedor.\n\nHospitais, postos e secretarias de saúde compram medicamentos todos os dias, em todo o país. Na Santos & Portela, encontramos as oportunidades que combinam com o que a sua distribuidora vende, preparamos a proposta e disputamos dentro do seu limite. São 17 anos no mercado público e 115+ clientes ativos. Todo segmento tem espaço no mercado público.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#distribuidorademedicamentos #socios #novosmercados #vendasparaogoverno #crescimentoempresarial",
-  "alt_text": "Post em fundo creme com arco claro. Texto: 'Todo posto de saúde tem um fornecedor de remédios. E se fosse a sua distribuidora?' Sub: 'Hospitais e postos compram todos os dias, em todo o Brasil. Nós levamos a sua empresa até eles.' Logo oficial no rodapé."
+  "alt_text": "Post em fundo creme com arco claro. Texto: 'Todo posto de saúde tem um fornecedor de remédios. E se fosse a sua distribuidora?' Sub: 'Hospitais e postos compram todos os dias, em todo o Brasil. Nós levamos a sua empresa até eles.' Logo oficial no rodapé.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem Facebook"
  },
  {
   "perfil": "licitacoes",
