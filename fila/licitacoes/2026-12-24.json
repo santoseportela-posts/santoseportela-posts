@@ -123,11 +123,11 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18033805553920181",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-24T13:00:10-03:00",
     "erro": "",
     "teste_publico": "ok",
     "horario": "13h00",
@@ -148,7 +148,9 @@
     "duracao_s": 22.0,
     "narracao": "Samuel",
     "locucao_texto": "Escolher onde vender no feeling custa caro. Nós decidimos com dados e com auxílio da nossa IA própria.",
-    "locucao_arquivo": "reels/2026-12-24_13h00_locucao.mp3"
+    "locucao_arquivo": "reels/2026-12-24_13h00_locucao.mp3",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao repetir ate renovar assinatura"
   },
   {
     "perfil": "licitacoes",
