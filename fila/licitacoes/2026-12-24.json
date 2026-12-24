@@ -94,7 +94,7 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "pronto",
+  "status": "publicando",
   "media_id": "",
   "permalink": "",
   "tentativas": 0,
@@ -115,7 +115,8 @@
   "fundo": "claro",
   "arcos": "s",
   "mecanismo": "dado comprovado + pergunta",
-  "estrutura": "número + virada em itálico 'e a sua empresa?'"
+  "estrutura": "número + virada em itálico 'e a sua empresa?'",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada."
  },
  {
   "perfil": "licitacoes",
