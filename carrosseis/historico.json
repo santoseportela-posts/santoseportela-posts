@@ -1,174 +1,184 @@
 [
-  {
-    "data": "2026-11-02",
-    "rotina": "manual (aprovado pelo cliente)",
-    "pasta": "carrosseis/2026-11-03_novo-site",
-    "tema": "Novo site no ar: tour pelas seções (oportunidades PNCP, resumo executivo, método, números, equipe e certificações)",
-    "slides": 7,
-    "media_id": "18038336633891424",
-    "status": "publicado"
-  },
-  {
-    "data": "2026-11-03",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-11-03_depois-da-vitoria",
-    "tema": "Depois da vitória: gestão do contrato (fiscal, habilitação mantida, vigência até 10 anos em serviços contínuos, prazo do reequilíbrio, Key Account)",
-    "complementa": "post das 8h 'Eles chegaram por um edital. E ficaram mais de 10 anos.'",
-    "fontes": [
-      "https://licitacoesecontratos.tcu.gov.br/5-11-5-duracao/",
-      "https://licitacoesecontratos.tcu.gov.br/6-3-manutencao-e-prorrogacao-do-contrato/",
-      "https://licitacoesecontratos.tcu.gov.br/6-1-2-providencias-previas-ao-inicio-da-execucao-do-contrato/"
-    ],
-    "slides": 7,
-    "media_id": "18076236620775279",
-    "status": "publicado"
-  },
-  {
-    "data": "2026-11-05",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-11-05_prazos-que-defendem",
-    "tema": "Prazos que defendem sua empresa: impugnação (até 3 dias úteis antes da abertura, resposta em até 3 dias úteis), intenção imediata de recorrer + 3 dias úteis para razões, contrarrazões no mesmo prazo",
-    "fontes": [
-      "https://licitacoesecontratos.tcu.gov.br/5-1-1-impugnacao-e-pedidos-de-esclarecimento/",
-      "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021/155"
-    ],
-    "slides": 7,
-    "status": "publicado",
-    "media_id": "18099749423537352",
-    "tentativas": 1
-  },
-  {
-    "data": "2026-11-12",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-11-12_pncp",
-    "tema": "O que é o PNCP e como usar: portal oficial criado pela Lei 14.133/2021 (art. 174), edital completo com anexos obrigatório no PNCP e extrato no DOU/jornal (art. 54), planos anuais, atas e contratos no portal; filtrar oportunidades com método; captação nacional + resumo executivo",
-    "complementa": "post das 8h não encontrado no histórico de hoje",
-    "fontes": [
-      "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021/174",
-      "https://licitacoesecontratos.tcu.gov.br/5-1-divulgacao-do-edital/"
-    ],
-    "slides": 7,
-    "status": "publicado",
-    "media_id": "18135248362827146",
-    "tentativas": 1
-  },
-  {
-    "data": "2026-11-14",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-11-14_habilitacao",
-    "tema": "Habilitação na Lei 14.133/2021: quatro frentes (art. 62), em regra depois do julgamento e só do mais bem classificado (art. 63, II), sem substituição de documentos após a entrega salvo diligência (art. 64), diligência para complementar ou atualizar documento vencido; controle de validade pela equipe",
-    "complementa": "post das 8h 'Conhecer a lei não é detalhe jurídico. É vantagem comercial.'",
-    "fontes": [
-      "https://licitacoesecontratos.tcu.gov.br/5-5-habilitacao-2/"
-    ],
-    "slides": 7,
-    "status": "publicado",
-    "tentativas": 1,
-    "media_id": "18212577457370468"
-  },
-  {
-    "data": "2026-11-19",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-11-19_erros-de-preco",
-    "tema": "Erros de preço que custam contrato: desclassificação por preço acima do orçamento estimado ou inexequível (art. 59, III), régua de 75% do valor orçado em obras e serviços de engenharia (art. 59, §4), presunção relativa segundo o TCU (Acórdão 803/2024), diligência/demonstração de exequibilidade (art. 59, §2); inteligência competitiva",
-    "complementa": "post das 8h não encontrado no histórico de hoje",
-    "fontes": [
-      "https://licitacoesecontratos.tcu.gov.br/5-4-1-aceitabilidade-e-desclassificacao-2/"
-    ],
-    "slides": 7,
-    "fundo": "claro",
-    "status": "publicado",
-    "tentativas": 1,
-    "media_id": "18123181994060457"
-  },
-  {
-    "data": "2026-11-21",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-11-21_qual-edital-entrar",
-    "tema": "Como escolher em quais licitações entrar: objeto x capacidade (atestados na habilitação), prazo mínimo de 8 dias úteis em pregão de bens por menor preço (art. 55, I, a), garantia de proposta de até 1% do valor estimado (art. 58, §1º), logística e local de entrega; captação nacional, IA e resumo executivo",
-    "complementa": "post das 8h 'Sozinha, sua empresa aprende a cada edital. Nós já disputamos 28 mil.'",
-    "fontes": [
-      "https://licitacoesecontratos.tcu.gov.br/5-2-apresentacao-de-propostas/",
-      "https://licitacoesecontratos.tcu.gov.br/5-2-1-garantia-de-proposta/"
-    ],
-    "slides": 7,
-    "fundo": "escuro",
-    "status": "publicado",
-    "media_id": "17902882452611957",
-    "tentativas": 1
-  },
-  {
-    "data": "2026-11-28",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-11-28_pregao-ao-vivo",
-    "tema": "Etapas do pregão eletrônico e o que se perde em cada uma: lances públicos e sucessivos no modo aberto (art. 56, I), negociação com o primeiro colocado após o julgamento (art. 61), habilitação em regra depois do julgamento (art. 17), fase recursal antes da homologação (art. 17, VI e VII); 28 mil+ processos, IA, Key Account",
-    "gancho": "O pregão é ao vivo. Ctrl+F não dá lance.",
-    "complementa": "post das 8h 'O governo serve refeições todos os dias. Alguém fornece. Por que não a sua empresa?'",
-    "fontes": [
-      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
-      "https://licitacoesecontratos.tcu.gov.br/3-5-modos-de-disputa/"
-    ],
-    "slides": 7,
-    "fundo": "claro",
-    "status": "publicado",
-    "tentativas": 1,
-    "media_id": "18120821759055618"
-  },
-  {
-    "data": "2026-12-03",
-    "rotina": "12h30",
-    "pasta": "carrosseis/2026-12-03_ler-o-edital",
-    "tema": "Como ler um edital com método: objeto (termo de referência/projeto básico), habilitação antes do preço, critério de julgamento, penalidades/fiscalização/entrega/pagamento (art. 25, caput); IA aplicada e resumo executivo",
-    "gancho": "Muita empresa perde o contrato na página que não leu.",
-    "complementa": "post das 8h 'Sua empresa confere um portal. A licitação estava em outro.' (captação → leitura do edital)",
-    "fontes": [
-      "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021/25",
-      "https://licitacoesecontratos.tcu.gov.br/4-5-edital/"
-    ],
-    "slides": 7,
-    "fundo": "escuro",
-    "status": "publicado",
-    "tentativas": 1,
-    "media_id": "17948345490370668"
-  },
-  {
-    "data": "2026-12-05",
-    "rotina": "grade 18h00",
-    "pasta": "carrosseis/2026-12-05_dois-lados-do-balcao",
-    "tema": "Autoridade e história (ângulo H): dois lados do balcão, 123 órgãos treinados, 28 mil+ processos, departamento completo, Campos → Alphaville",
-    "gancho": "Sua empresa só vê um lado do balcão. Nós trabalhamos nos dois.",
-    "status": "publicado",
-    "media_id": "18360728278218221"
-  },
-  {
-    "data": "2026-12-06",
-    "rotina": "grade 21h30",
-    "pasta": "carrosseis/2026-12-06_quem-cuida-das-licitacoes",
-    "tema": "Sozinho x departamento completo (ângulo B): quem cuida das licitações, departamento inteiro com Key Account, R$ 9,8 bi+, 115+ clientes/36 há 10+ anos, método",
-    "gancho": "Sua empresa tem vendas, financeiro e jurídico. Quem cuida das licitações?",
-    "slides": 7,
-    "fundo": "escuro",
-    "status": "publicado",
-    "media_id": "18149690335607894"
-  },
-  {
-    "data": "2026-12-22",
-    "rotina": "grade 21h30 (produção B)",
-    "pasta": "carrosseis/2026-12-22_vigilancia-nao-para",
-    "tema": "Segmento Segurança (ângulo F): vigilância contínua × contratos contínuos, prorrogação até 10 anos (Lei 14.133, art. 107), método, R$ 9,8 bi+",
-    "gancho": "Vigilância não para. Seus contratos também não deveriam parar.",
-    "slides": 7,
-    "fundo": "claro",
-    "status": "pronto"
-  },
-  {
-    "data": "2026-12-24",
-    "rotina": "grade 21h30 (produção B)",
-    "pasta": "carrosseis/2026-12-24_frota-o-ano-inteiro",
-    "tema": "Segmento Transporte (ângulo F): frota contínua × contratos contínuos, departamento completo, 28 mil+ processos, 115+ clientes",
-    "gancho": "Sua frota roda o ano inteiro. Seus contratos também poderiam.",
-    "slides": 7,
-    "fundo": "claro",
-    "status": "pronto"
-  }
+ {
+  "data": "2026-11-02",
+  "rotina": "manual (aprovado pelo cliente)",
+  "pasta": "carrosseis/2026-11-03_novo-site",
+  "tema": "Novo site no ar: tour pelas seções (oportunidades PNCP, resumo executivo, método, números, equipe e certificações)",
+  "slides": 7,
+  "media_id": "18038336633891424",
+  "status": "publicado"
+ },
+ {
+  "data": "2026-11-03",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-11-03_depois-da-vitoria",
+  "tema": "Depois da vitória: gestão do contrato (fiscal, habilitação mantida, vigência até 10 anos em serviços contínuos, prazo do reequilíbrio, Key Account)",
+  "complementa": "post das 8h 'Eles chegaram por um edital. E ficaram mais de 10 anos.'",
+  "fontes": [
+   "https://licitacoesecontratos.tcu.gov.br/5-11-5-duracao/",
+   "https://licitacoesecontratos.tcu.gov.br/6-3-manutencao-e-prorrogacao-do-contrato/",
+   "https://licitacoesecontratos.tcu.gov.br/6-1-2-providencias-previas-ao-inicio-da-execucao-do-contrato/"
+  ],
+  "slides": 7,
+  "media_id": "18076236620775279",
+  "status": "publicado"
+ },
+ {
+  "data": "2026-11-05",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-11-05_prazos-que-defendem",
+  "tema": "Prazos que defendem sua empresa: impugnação (até 3 dias úteis antes da abertura, resposta em até 3 dias úteis), intenção imediata de recorrer + 3 dias úteis para razões, contrarrazões no mesmo prazo",
+  "fontes": [
+   "https://licitacoesecontratos.tcu.gov.br/5-1-1-impugnacao-e-pedidos-de-esclarecimento/",
+   "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021/155"
+  ],
+  "slides": 7,
+  "status": "publicado",
+  "media_id": "18099749423537352",
+  "tentativas": 1
+ },
+ {
+  "data": "2026-11-12",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-11-12_pncp",
+  "tema": "O que é o PNCP e como usar: portal oficial criado pela Lei 14.133/2021 (art. 174), edital completo com anexos obrigatório no PNCP e extrato no DOU/jornal (art. 54), planos anuais, atas e contratos no portal; filtrar oportunidades com método; captação nacional + resumo executivo",
+  "complementa": "post das 8h não encontrado no histórico de hoje",
+  "fontes": [
+   "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021/174",
+   "https://licitacoesecontratos.tcu.gov.br/5-1-divulgacao-do-edital/"
+  ],
+  "slides": 7,
+  "status": "publicado",
+  "media_id": "18135248362827146",
+  "tentativas": 1
+ },
+ {
+  "data": "2026-11-14",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-11-14_habilitacao",
+  "tema": "Habilitação na Lei 14.133/2021: quatro frentes (art. 62), em regra depois do julgamento e só do mais bem classificado (art. 63, II), sem substituição de documentos após a entrega salvo diligência (art. 64), diligência para complementar ou atualizar documento vencido; controle de validade pela equipe",
+  "complementa": "post das 8h 'Conhecer a lei não é detalhe jurídico. É vantagem comercial.'",
+  "fontes": [
+   "https://licitacoesecontratos.tcu.gov.br/5-5-habilitacao-2/"
+  ],
+  "slides": 7,
+  "status": "publicado",
+  "tentativas": 1,
+  "media_id": "18212577457370468"
+ },
+ {
+  "data": "2026-11-19",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-11-19_erros-de-preco",
+  "tema": "Erros de preço que custam contrato: desclassificação por preço acima do orçamento estimado ou inexequível (art. 59, III), régua de 75% do valor orçado em obras e serviços de engenharia (art. 59, §4), presunção relativa segundo o TCU (Acórdão 803/2024), diligência/demonstração de exequibilidade (art. 59, §2); inteligência competitiva",
+  "complementa": "post das 8h não encontrado no histórico de hoje",
+  "fontes": [
+   "https://licitacoesecontratos.tcu.gov.br/5-4-1-aceitabilidade-e-desclassificacao-2/"
+  ],
+  "slides": 7,
+  "fundo": "claro",
+  "status": "publicado",
+  "tentativas": 1,
+  "media_id": "18123181994060457"
+ },
+ {
+  "data": "2026-11-21",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-11-21_qual-edital-entrar",
+  "tema": "Como escolher em quais licitações entrar: objeto x capacidade (atestados na habilitação), prazo mínimo de 8 dias úteis em pregão de bens por menor preço (art. 55, I, a), garantia de proposta de até 1% do valor estimado (art. 58, §1º), logística e local de entrega; captação nacional, IA e resumo executivo",
+  "complementa": "post das 8h 'Sozinha, sua empresa aprende a cada edital. Nós já disputamos 28 mil.'",
+  "fontes": [
+   "https://licitacoesecontratos.tcu.gov.br/5-2-apresentacao-de-propostas/",
+   "https://licitacoesecontratos.tcu.gov.br/5-2-1-garantia-de-proposta/"
+  ],
+  "slides": 7,
+  "fundo": "escuro",
+  "status": "publicado",
+  "media_id": "17902882452611957",
+  "tentativas": 1
+ },
+ {
+  "data": "2026-11-28",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-11-28_pregao-ao-vivo",
+  "tema": "Etapas do pregão eletrônico e o que se perde em cada uma: lances públicos e sucessivos no modo aberto (art. 56, I), negociação com o primeiro colocado após o julgamento (art. 61), habilitação em regra depois do julgamento (art. 17), fase recursal antes da homologação (art. 17, VI e VII); 28 mil+ processos, IA, Key Account",
+  "gancho": "O pregão é ao vivo. Ctrl+F não dá lance.",
+  "complementa": "post das 8h 'O governo serve refeições todos os dias. Alguém fornece. Por que não a sua empresa?'",
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+   "https://licitacoesecontratos.tcu.gov.br/3-5-modos-de-disputa/"
+  ],
+  "slides": 7,
+  "fundo": "claro",
+  "status": "publicado",
+  "tentativas": 1,
+  "media_id": "18120821759055618"
+ },
+ {
+  "data": "2026-12-03",
+  "rotina": "12h30",
+  "pasta": "carrosseis/2026-12-03_ler-o-edital",
+  "tema": "Como ler um edital com método: objeto (termo de referência/projeto básico), habilitação antes do preço, critério de julgamento, penalidades/fiscalização/entrega/pagamento (art. 25, caput); IA aplicada e resumo executivo",
+  "gancho": "Muita empresa perde o contrato na página que não leu.",
+  "complementa": "post das 8h 'Sua empresa confere um portal. A licitação estava em outro.' (captação → leitura do edital)",
+  "fontes": [
+   "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021/25",
+   "https://licitacoesecontratos.tcu.gov.br/4-5-edital/"
+  ],
+  "slides": 7,
+  "fundo": "escuro",
+  "status": "publicado",
+  "tentativas": 1,
+  "media_id": "17948345490370668"
+ },
+ {
+  "data": "2026-12-05",
+  "rotina": "grade 18h00",
+  "pasta": "carrosseis/2026-12-05_dois-lados-do-balcao",
+  "tema": "Autoridade e história (ângulo H): dois lados do balcão, 123 órgãos treinados, 28 mil+ processos, departamento completo, Campos → Alphaville",
+  "gancho": "Sua empresa só vê um lado do balcão. Nós trabalhamos nos dois.",
+  "status": "publicado",
+  "media_id": "18360728278218221"
+ },
+ {
+  "data": "2026-12-06",
+  "rotina": "grade 21h30",
+  "pasta": "carrosseis/2026-12-06_quem-cuida-das-licitacoes",
+  "tema": "Sozinho x departamento completo (ângulo B): quem cuida das licitações, departamento inteiro com Key Account, R$ 9,8 bi+, 115+ clientes/36 há 10+ anos, método",
+  "gancho": "Sua empresa tem vendas, financeiro e jurídico. Quem cuida das licitações?",
+  "slides": 7,
+  "fundo": "escuro",
+  "status": "publicado",
+  "media_id": "18149690335607894"
+ },
+ {
+  "data": "2026-12-22",
+  "rotina": "grade 21h30 (produção B)",
+  "pasta": "carrosseis/2026-12-22_vigilancia-nao-para",
+  "tema": "Segmento Segurança (ângulo F): vigilância contínua × contratos contínuos, prorrogação até 10 anos (Lei 14.133, art. 107), método, R$ 9,8 bi+",
+  "gancho": "Vigilância não para. Seus contratos também não deveriam parar.",
+  "slides": 7,
+  "fundo": "claro",
+  "status": "pronto"
+ },
+ {
+  "data": "2026-12-24",
+  "rotina": "grade 21h30 (produção B)",
+  "pasta": "carrosseis/2026-12-24_frota-o-ano-inteiro",
+  "tema": "Segmento Transporte (ângulo F): frota contínua × contratos contínuos, departamento completo, 28 mil+ processos, 115+ clientes",
+  "gancho": "Sua frota roda o ano inteiro. Seus contratos também poderiam.",
+  "slides": 7,
+  "fundo": "claro",
+  "status": "pronto"
+ },
+ {
+  "data": "2026-12-25",
+  "rotina": "grade 12h00 (produção A)",
+  "pasta": "carrosseis/2026-12-25_planilha-de-sempre",
+  "tema": "Ângulo J: planilha × sistema próprio (radar, análise com auxílio da nossa IA própria, robô de lances próprio no limite do cliente), R$ 9,8 bi+ em 17 anos",
+  "gancho": "Sua empresa vai entrar em 2027 vendendo ao governo com a planilha de sempre?",
+  "slides": 7,
+  "fundo": "escuro",
+  "status": "pronto"
+ }
 ]

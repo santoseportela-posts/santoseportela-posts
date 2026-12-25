@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Antes de confiar", "o crescimento da", "sua empresa,", "peça provas."], "em": "As nossas<br>estão aqui.", "dur": 6.2},
+  {"linhas": ["ISO 9001 e", "ISO 27001,", "pela SGS."], "em": "Qualidade e segurança<br>da informação<br>certificadas.", "dur": 4.8},
+  {"linhas": ["Pacto Brasil pela", "Integridade", "Empresarial,", "da CGU."], "em": "E o selo RA1000<br>do Reclame Aqui.", "dur": 4.8},
+  {"linhas": ["36 clientes estão", "com a gente há", "mais de 10 anos."], "em": "Confiança se prova<br>com o tempo.", "sub": "Para vender ao governo, em todo o Brasil.", "dur": 5.4}
+ ],
+ "final_dur": 2.8
+}
