@@ -244,7 +244,7 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "pronto",
+  "status": "publicando",
   "media_id": "",
   "permalink": "",
   "tentativas": 0,
@@ -270,7 +270,8 @@
   "fundo": "claro",
   "arcos": "canto",
   "mecanismo": "analogia (frota contínua × contratos contínuos)",
-  "estrutura": "afirmação + itálico condicional"
+  "estrutura": "afirmação + itálico condicional",
+  "observacao": "Checagem de decisoes: nenhuma frase desatualizada."
  },
  {
   "perfil": "licitacoes",
