@@ -1,0 +1,40 @@
+{
+ "para": "paulo@santoseportela.com.br",
+ "status": "enviado",
+ "enviado_em": "2026-12-25T01:22-03:00",
+ "versoes": [
+  {
+   "n": 1,
+   "versao": "Completo 9:16",
+   "arquivo": "Santos-Portela-anuncio-completo-9x16.mp4",
+   "enviado": true,
+   "message_id": "1a2ab6d53222c03f",
+   "assunto": "Vídeo âncora 25/12 (1/4): Completo 9:16 · Quem cuida das suas vendas ao governo, do começo ao fim?"
+  },
+  {
+   "n": 2,
+   "versao": "Completo 4:5",
+   "arquivo": "Santos-Portela-anuncio-completo-4x5.mp4",
+   "enviado": true,
+   "message_id": "1a2ab6d5e758fb35",
+   "assunto": "Vídeo âncora 25/12 (2/4): Completo 4:5 · Quem cuida das suas vendas ao governo, do começo ao fim?"
+  },
+  {
+   "n": 3,
+   "versao": "Corte 30 s 9:16",
+   "arquivo": "Santos-Portela-anuncio-30s-9x16.mp4",
+   "enviado": true,
+   "message_id": "1a2ab6d6db4b8b92",
+   "assunto": "Vídeo âncora 25/12 (3/4): Corte 30 s 9:16 · Quem cuida das suas vendas ao governo, do começo ao fim?"
+  },
+  {
+   "n": 4,
+   "versao": "Corte 15 s 9:16",
+   "arquivo": "Santos-Portela-anuncio-15s-9x16.mp4",
+   "enviado": true,
+   "message_id": "1a2ab6d7409495ac",
+   "assunto": "Vídeo âncora 25/12 (4/4): Corte 15 s 9:16 · Quem cuida das suas vendas ao governo, do começo ao fim?"
+  }
+ ],
+ "observacao": "Todas as versões abaixo de 6,8 MB (sem cópia de envio)."
+}
