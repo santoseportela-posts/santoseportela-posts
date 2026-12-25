@@ -1,0 +1,37 @@
+[
+ {
+  "perfil": "licitacoes",
+  "horario": "08h00",
+  "formato": "carrossel",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/01.jpg",
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/02.jpg",
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/03.jpg",
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/04.jpg",
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/05.jpg",
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/06.jpg",
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/07.jpg",
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/carrosseis/2026-12-29_resultados-2026/08.jpg"
+  ],
+  "cover_url": "",
+  "legenda": "2026 em números. E um agradecimento a quem tornou cada um deles possível.\n\nR$ 2,4 bilhões em licitações homologadas. 10 novos clientes. 7 clientes completando uma década de parceria: agora são 43 com mais de 10 anos ao nosso lado. Uma nova matriz em Alphaville/SP. Crescimento de 24,49%.\n\nAos clientes que acreditaram e apostaram em nosso trabalho: obrigado. Sem vocês, nada disso seria possível.\n\n#donodeempresa #vendasparaogoverno #crescimentoempresarial #empresasbrasileiras #estrategiaempresarial",
+  "alt_text": "Carrossel em fundo creme com arcos dourados. Capa: Nossos resultados de 2026. Telas: R$ 2,4 bilhões em licitações homologadas; 10 novos clientes; 7 clientes completaram uma década, de 36 para 43 clientes com +10 anos de parceria; 1 nova matriz em Alphaville/SP; +24,49% de crescimento; agradecimento aos clientes; contato pelo WhatsApp (11) 93624-7039. Logo Santos & Portela Licitações em todas as telas.",
+  "headline": "Nossos resultados de 2026.",
+  "angulo": "Resultados do ano",
+  "fundo": "claro",
+  "arcos": "variados",
+  "mecanismo": "número como protagonista",
+  "estrutura": "um número por tela + agradecimento",
+  "publico": "dono/sócio/CEO de empresa",
+  "teste_publico": "ok",
+  "conferido": true,
+  "status": "pronto",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "extra": true,
+  "observacao": "Peça EXTRA pedida e aprovada pelo cliente no chat em 25/12/2026 (além dos 10 itens da grade). Não refazer nem substituir; números e termos ('licitações homologadas') definidos pelo cliente (DECISOES_CLIENTE.md, seção 5, 25/12/2026). Publicada pela tarefa única das 07h55. Sem CTA na legenda, de propósito."
+ }
+]

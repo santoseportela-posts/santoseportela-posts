@@ -119,6 +119,7 @@ Diretriz completa em `decisoes/video-ancora-semanal.md` (leitura obrigatória pa
 | "milhões em cartas (de crédito) liberadas" | "+R$ 700 mi em créditos entregues" | Consórcio | 09/12/2026 |
 | alertas "10, 5 e 2 dias" (ou qualquer número de alerta) | "a validade de cada documento acompanhada pela equipe" | Licitações | 08/12/2026 |
 | "formulário de 19 campos" (ou outra contagem do sistema) | "resumo com o que importa para decidir" | Licitações | 08/12/2026 |
+| "36 clientes há mais de 10 anos", "31% da carteira" (exceção: "de 36 para 43", no carrossel de 29/12) | "43 clientes há mais de 10 anos" | Licitações | 25/12/2026 |
 
 ## 6. Facebook: tudo o que sai no Instagram sai também na página do Facebook (cliente, 13/12/2026)
 Pedido do cliente em 13/12/2026, em definitivo: **toda publicação** de licitações e de consórcio sai também na
@@ -153,6 +154,11 @@ Pedido do cliente em 19/12/2026 às 22h50, em definitivo: **no WhatsApp ele só 
 - O Sistema 9.4.5 ignora as entradas "post-..." da lista, por garantia.
 
 ## 5. Registro de decisões (mais recente no topo)
+- **25/12/2026 (2):** carrossel EXTRA "Nossos resultados de 2026" em **29/12, 08h00**, só em licitações. Números informados pelo
+  cliente e liberados **só para esta peça**: R$ 2,4 bilhões em licitações homologadas, +24,49% de crescimento, 10 novos
+  clientes, nova matriz em Alphaville/SP. Não refazer nem substituir. Nas demais peças seguem os números do site.
+- **25/12/2026:** 7 clientes completaram 10 anos de parceria em 2026. Clientes há mais de 10 anos passam de 36 para **43**
+  (informado pelo cliente). O "31% da carteira" era calculado sobre 36: não usar junto do 43.
 - **24/12/2026:** datas comemorativas têm também story. O post e o story de Ano-Novo (31/12, 08h00 e 08h20) são **só votos
   de paz e bênçãos**: sem contrato, sem venda e sem CTA, na arte e na legenda (hashtags próprias da data). Não alterar.
 - **23/12/2026:** posts extras de Natal (**24/12**) e Ano-Novo (**31/12**) às **08h00**, só em licitações, além dos 10
