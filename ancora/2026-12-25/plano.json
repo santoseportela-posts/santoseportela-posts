@@ -1,0 +1,84 @@
+{
+ "tema": "método do início ao fim + painel do cliente",
+ "publico": "média e grande empresa",
+ "headline": "Quem cuida das suas vendas ao governo, do começo ao fim?",
+ "cenas": [
+  {
+   "tipo": "texto",
+   "kicker": "Média e grande empresa",
+   "linhas": [
+    "Quem cuida das",
+    "suas vendas",
+    "ao governo,"
+   ],
+   "em": "do começo ao fim?",
+   "fala": "Quem cuida das vendas da sua empresa ao governo, do começo ao fim?"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Vender mais",
+    "ao governo pede"
+   ],
+   "em": "processo, não improviso.",
+   "fala": "Vender mais ao governo pede processo, não improviso."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Nosso método",
+   "linhas": [
+    "Estratégia.",
+    "Execução."
+   ],
+   "em": "Segurança.",
+   "fala": "Aqui, um método em três etapas: estratégia, execução e segurança, até a gestão do contrato."
+  },
+  {
+   "tipo": "painel",
+   "titulo": "Cada fase no<br><em>painel do cliente</em>.",
+   "cards": [
+    "<div class=\"t\">Estratégia</div><div class=\"v\">Oportunidade compatível</div><div class=\"s\">Prefeitura Municipal · Material de limpeza</div><span class=\"pill au\">Combina com o seu perfil</span>",
+    "",
+    "",
+    "<div class=\"t\">Segurança</div><div class=\"v\">Empenhos e atas</div><div class=\"s\">Saldo item a item e nota fiscal</div><span class=\"pill ok\">Contrato em dia</span>"
+   ],
+   "fala": "Cada fase no painel do cliente, no nosso sistema próprio, com auxílio da nossa IA própria."
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Resultado real",
+   "itens": [
+    {
+     "v": 28,
+     "suf": " mil+",
+     "rot": "processos disputados"
+    },
+    {
+     "pre": "R$ ",
+     "v": 9.8,
+     "dec": 1,
+     "suf": " bi+",
+     "rot": "em licitações ganhas"
+    }
+   ],
+   "fala": "Mais de vinte e oito mil processos disputados e mais de nove vírgula oito bilhões em licitações ganhas."
+  },
+  {
+   "tipo": "meta",
+   "tag": "PRÓXIMA META",
+   "itens": [
+    {
+     "pre": "R$ ",
+     "v": 14,
+     "suf": " bi+",
+     "rot": "em licitações ganhas"
+    }
+   ],
+   "fala": "Próxima meta: mais de catorze bilhões."
+  },
+  {
+   "tipo": "final",
+   "fala": "O próximo contrato começa com uma conversa. Chame no WhatsApp."
+  }
+ ]
+}
