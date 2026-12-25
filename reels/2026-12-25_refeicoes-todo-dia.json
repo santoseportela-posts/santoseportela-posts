@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Escolas e", "hospitais servem", "refeições", "todos os dias."], "em": "Alguém fornece.<br>Por que não a<br>sua empresa?", "dur": 7.8},
+  {"linhas": ["Todo segmento", "tem espaço no", "mercado público."], "em": "Um Key Account<br>dedicado, do primeiro<br>contrato à gestão.", "dur": 5.8},
+  {"linhas": ["36 clientes", "estão conosco", "há mais de", "10 anos."], "em": "31% da<br>nossa carteira.", "sub": "Em todo o Brasil.", "dur": 5.8}
+ ],
+ "final_dur": 2.8
+}

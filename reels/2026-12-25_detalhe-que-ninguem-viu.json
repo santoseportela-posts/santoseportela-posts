@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Sua empresa pode", "perder um contrato", "grande por um", "detalhe que", "ninguém viu."], "em": "Aqui, cada etapa<br>tem um especialista<br>olhando.", "dur": 8.4},
+  {"linhas": ["Estratégia,", "execução e", "segurança:", "um método só."], "em": "Com assessoria<br>jurídica ao lado<br>da sua empresa.", "dur": 5.8},
+  {"linhas": ["17 anos e", "28 mil+ processos", "disputados."], "em": "O departamento<br>completo da<br>sua empresa.", "sub": "Em todo o Brasil.", "dur": 5.8}
+ ],
+ "final_dur": 2.8
+}
