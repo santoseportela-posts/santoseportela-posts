@@ -126,11 +126,11 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18158316490528159",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-25T13:20-03:00",
     "erro": "",
     "teste_publico": "ok",
     "horario": "13h20",
@@ -146,7 +146,10 @@
     "fundo": "escuro",
     "arcos": "diagonal",
     "mecanismo": "chamada para o Reels 13h00 + pergunta",
-    "destaque": "pendente_cliente"
+    "destaque": "pendente_cliente",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao reenviar ate renovar",
+    "observacao": "Checagem de decisões: nenhuma frase desatualizada. WhatsApp do dono nao acrescentado (secao 7)."
   },
   {
     "perfil": "licitacoes",
