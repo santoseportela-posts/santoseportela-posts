@@ -2,6 +2,32 @@
   "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
   "videos": [
     {
+      "id": "post-2026-12-25-18h20-licitacoes",
+      "data": "2026-12-25",
+      "titulo": "Publicado 18h20 · story · O contrato que escapa por um detalhe não volta. Quem está olhando por você?",
+      "mensagem": "Publicado 18h20 · Story\nO contrato que escapa por um detalhe não volta. Quem está olhando por você?\n\nLegenda:\n\n\nInstagram: publicado (story, sem link permanente)\nFacebook: não publicado (Supermetrics com teste gratuito vencido em 19/12; aguardando renovação)",
+      "arquivos": [
+        {
+          "nome": "2026-12-25_1820_detalhe-que-ninguem-viu.jpg",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-25_1820_detalhe-que-ninguem-viu.jpg",
+          "legenda": "Story 18h20 · imagem"
+        }
+      ]
+    },
+    {
+      "id": "post-2026-12-25-18h00-licitacoes",
+      "data": "2026-12-25",
+      "titulo": "Publicado 18h00 · reels · Sua empresa pode perder um contrato grande por um detalhe que ninguém viu. Aqui, cada etapa tem um especialista olhando.",
+      "mensagem": "Publicado 18h00 · Reels\nSua empresa pode perder um contrato grande por um detalhe que ninguém viu. Aqui, cada etapa tem um especialista olhando.\n\nLegenda:\nSua empresa pode perder um contrato grande por um detalhe que ninguém viu. Aqui, cada etapa tem um especialista olhando.\n\nUm contrato com o governo pode durar anos, e escapar por um detalhe. Na Santos & Portela, sua empresa tem um método (estratégia, execução e segurança), assessoria jurídica especializada e um time que já disputou 28 mil+ processos em 17 anos, em todo o Brasil.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#gestaoderisco #donodeempresa #empresasbrasileiras #vendasparaogoverno #estrategiaempresarial\n\nInstagram: publicado (reels, sem link permanente)\nFacebook: não publicado (Supermetrics com teste gratuito vencido em 19/12; aguardando renovação)",
+      "arquivos": [
+        {
+          "nome": "2026-12-25_detalhe-que-ninguem-viu.mp4",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-25_detalhe-que-ninguem-viu.mp4",
+          "legenda": "Reels 18h00 · vídeo"
+        }
+      ]
+    },
+    {
       "id": "post-2026-12-25-13h20-licitacoes",
       "data": "2026-12-25",
       "titulo": "Publicado 13h20 · story · Quem cuida do crescimento da sua empresa tem como provar o que promete?",
