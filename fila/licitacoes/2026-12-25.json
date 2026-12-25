@@ -93,11 +93,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17925118965462235",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-25T13:00:10-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "13h00",
@@ -119,7 +119,9 @@
   "narracao": "Samuel",
   "locucao_texto": "Antes de confiar o crescimento da sua empresa, peça provas. As nossas estão aqui.",
   "locucao_arquivo": "reels/2026-12-25_13h00_locucao.mp3",
-  "observacao": "Checagem de decisões: nenhuma frase desatualizada."
+  "observacao": "Checagem de decisões: nenhuma frase desatualizada.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao reenviar ate renovar"
  },
  {
   "perfil": "licitacoes",
