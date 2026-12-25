@@ -34,11 +34,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18080279591781937",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-25T05:20:00-03:00",
   "erro": "",
   "publico": "dono/sócio/diretor de média e grande empresa",
   "horario": "05h20",
@@ -52,7 +52,9 @@
   "arcos": "trio",
   "mecanismo": "chamada para o vídeo âncora + direct",
   "alt_text": "Story azul-marinho: 'Quem cuida das suas vendas ao governo, do começo ao fim?' Sub: 'Vídeo novo no perfil. Ou responda este story e fale com nosso time.' Logo oficial no rodapé.",
-  "observacao": "Story do vídeo âncora (tarefa ÂNCORA 01h12). Conferido. Checagem de decisões: nenhuma frase desatualizada."
+  "observacao": "Story do vídeo âncora (tarefa ÂNCORA 01h12). Conferido. Checagem de decisões: nenhuma frase desatualizada.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao reenviar ate renovar"
  },
  {
   "perfil": "licitacoes",
