@@ -59,11 +59,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18120465575022555",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-25T12:00:00-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "12h00",
@@ -86,7 +86,9 @@
   "arcos": "ancora (capa e fecho) / s (meio)",
   "mecanismo": "pergunta provocativa de virada de ano (planilha × sistema próprio)",
   "estrutura": "pergunta com itálico dourado no fim",
-  "observacao": "Checagem de decisões: nenhuma frase desatualizada. Ângulo J cumpre a cota diária de I/J."
+  "observacao": "Checagem de decisões: nenhuma frase desatualizada. Ângulo J cumpre a cota diária de I/J. Publicado 12h00 pelo publicador; WhatsApp do dono nao acrescentado (secao 7).",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao reenviar ate renovar"
  },
  {
   "perfil": "licitacoes",
