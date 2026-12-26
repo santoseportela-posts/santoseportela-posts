@@ -159,6 +159,8 @@ Pedido do cliente em 19/12/2026 às 22h50, em definitivo: **no WhatsApp ele só 
   clientes, nova matriz em Alphaville/SP. Não refazer nem substituir. Nas demais peças seguem os números do site.
 - **25/12/2026:** 7 clientes completaram 10 anos de parceria em 2026. Clientes há mais de 10 anos passam de 36 para **43**
   (informado pelo cliente). O "31% da carteira" era calculado sobre 36: não usar junto do 43.
+  (Propagado pela Conferência de 26/12 a ROTINA_GRADE.md, ROTINA.md, ROTINA_1230.md, decisoes/video-ancora-semanal.md e
+  franquia/FATOS_FRANQUIA.md, que ainda listavam 36 e 31%.)
 - **24/12/2026:** datas comemorativas têm também story. O post e o story de Ano-Novo (31/12, 08h00 e 08h20) são **só votos
   de paz e bênçãos**: sem contrato, sem venda e sem CTA, na arte e na legenda (hashtags próprias da data). Não alterar.
 - **23/12/2026:** posts extras de Natal (**24/12**) e Ano-Novo (**31/12**) às **08h00**, só em licitações, além dos 10
