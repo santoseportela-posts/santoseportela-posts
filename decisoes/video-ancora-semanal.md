@@ -43,7 +43,7 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
   - Processos disputados: 28 mil → **39 mil a 43 mil**
   - Clientes ativos: 115 → **161 a 180**
   - Órgãos públicos treinados: 123 → **172 a 193**
-  - Clientes há mais de 10 anos: 36 → **50 a 56**
+  - Clientes há mais de 10 anos: 43 → **60 a 67** (base atualizada em 25/12/2026)
 - Nunca apresentar meta como resultado já alcançado; nunca prometer resultado a uma empresa específica
   ("sua empresa vai ganhar R$ X" é proibido); nunca prometer vitória em licitação.
 - Números de 2017 ("R$ 6 bi", "52 clientes") e qualquer outro número fora do site: não usar.
