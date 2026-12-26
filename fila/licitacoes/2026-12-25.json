@@ -216,11 +216,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18136579858705381",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-25T21:30:05-03:00",
   "erro": "",
   "observacao": "Checagem de decisoes: nenhuma frase desatualizada.",
   "horario": "21h30",
@@ -237,7 +237,9 @@
   "fundo": "claro",
   "arcos": "diagonal",
   "mecanismo": "chamada ao parceiro + dado comprovado",
-  "estrutura": "vocativo + afirmação com itálico no fim"
+  "estrutura": "vocativo + afirmação com itálico no fim",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (plano sem Facebook)"
  },
  {
   "perfil": "licitacoes",
