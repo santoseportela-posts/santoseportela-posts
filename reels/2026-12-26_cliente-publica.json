@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Seu próximo", "grande cliente", "não está no", "WhatsApp."], "em": "Ele publica o que<br>vai comprar.", "dur": 7.5},
+  {"linhas": ["Nós sabemos", "onde procurar", "e o que serve", "para você."], "em": "17 anos vendendo<br>para o governo,<br>em todo o Brasil.", "dur": 5.6},
+  {"linhas": ["R$ 9,8 bilhões+", "em licitações", "ganhas."], "em": "Ao lado de 115+<br>clientes ativos.", "dur": 5.4}
+ ],
+ "final_dur": 2.8
+}

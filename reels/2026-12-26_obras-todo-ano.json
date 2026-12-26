@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Prefeituras,", "estados e União", "contratam obras", "todos os anos."], "em": "Por que a sua<br>construtora ainda<br>está de fora?", "dur": 8.0},
+  {"linhas": ["Todo segmento", "tem espaço no", "mercado público."], "em": "Obras e engenharia<br>também.", "dur": 5.2},
+  {"linhas": ["Um Key Account", "dedicado à", "sua empresa."], "em": "Do primeiro contrato<br>à gestão da obra.", "sub": "Experiência dos dois lados do balcão.", "dur": 5.8}
+ ],
+ "final_dur": 2.8
+}
