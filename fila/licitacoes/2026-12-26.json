@@ -64,11 +64,11 @@
     "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
-    "status": "publicando",
-    "media_id": "",
-    "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "status": "publicado",
+    "media_id": "18142225675813146",
+    "permalink": "https://www.instagram.com/p/Dhan9qvCP7x/",
+    "tentativas": 1,
+    "publicado_em": "2026-12-26T12:00",
     "erro": "",
     "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase da seção 3.",
     "horario": "12h00",
@@ -85,7 +85,9 @@
     "fundo": "escuro",
     "arcos": "ancora",
     "mecanismo": "paralelo (contrato x parceria) + dado comprovado",
-    "estrutura": "duas frases curtas espelhadas"
+    "estrutura": "duas frases curtas espelhadas",
+    "fb_status": "falhou",
+    "fb_erro": "TRIAL_EXPIRED: teste gratuito do Supermetrics expirou em 19/12/2026; plano precisa incluir Facebook Page (FB). Nao repetido."
   },
   {
     "perfil": "licitacoes",
