@@ -1,0 +1,9 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Você tem contador,", "advogado e", "vendedor. E quem", "vende para o", "governo?"], "em": "Um departamento<br>completo, sem<br>montar um.", "dur": 8.2},
+  {"linhas": ["Oportunidades,", "proposta, disputa", "e contrato:", "um time só."], "em": "Com Key Account<br>dedicado à sua<br>empresa.", "dur": 5.6},
+  {"linhas": ["115+ clientes", "ativos em", "todo o Brasil."], "em": "O departamento<br>completo da<br>sua empresa.", "dur": 5.4}
+ ],
+ "final_dur": 2.8
+}

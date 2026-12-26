@@ -1,0 +1,9 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Você não tem", "tempo de ler", "centenas de", "páginas."], "em": "Nem precisa. Sua<br>empresa recebe só<br>o que importa<br>para decidir.", "dur": 8.0},
+  {"linhas": ["Oportunidades", "do seu perfil,", "de segunda", "a sexta."], "em": "Resumidas pela equipe,<br>com auxílio da nossa<br>IA própria.", "dur": 5.8},
+  {"linhas": ["Você decide em", "um clique."], "em": "Nós cuidamos<br>do resto.", "sub": "Sistema próprio, em todo o Brasil.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
