@@ -9,7 +9,7 @@ instruções do projeto "GABRIEL - DIRETOR CRIATIVO") pode virar post. Na dúvid
 - 115+ clientes ativos
 - 17 anos no mercado público (desde 2009)
 - 123 órgãos públicos treinados e assessorados
-- 36 clientes há mais de 10 anos (31% da carteira)
+- 43 clientes há mais de 10 anos (cliente, 25/12/2026; não usar "31% da carteira")
 - Atuação nacional nas esferas federal, estadual e municipal
 - Trajetória: 2009 Campos dos Goytacazes/RJ → Vitória/ES (matriz por três anos) → matriz em Alphaville/SP desde agosto de 2026 → escritório franqueado em Belo Horizonte/MG. Campos e Vitória seguem como filiais.
 - Método: Estratégia → Execução → Segurança. Pilares: Inteligência & Estratégia · Operação & Jurídico · Gestão & Expansão.

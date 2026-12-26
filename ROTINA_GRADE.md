@@ -89,7 +89,7 @@ Estrutura de toda peça: **PROVOCA → PROVA → CHAMA.**
    concorrente que já entrou, pelo contrato que ele deixa na mesa.
 2. **Prova** (desenvolvimento): a resposta é sempre a Santos & Portela: números oficiais da Seção 1 do projeto
    (R$ 9,8 bi+ em licitações ganhas, 28 mil+ processos, 115+ clientes ativos, 17 anos, 123 órgãos treinados,
-   36 clientes há mais de 10 anos/31% da carteira), certificações, método, Key Account, tecnologia e IA próprias
+   43 clientes há mais de 10 anos, desde 25/12/2026, sem "31% da carteira"), certificações, método, Key Account, tecnologia e IA próprias
    (SISTEMA.md), experiência dos dois lados do balcão, história de Campos a Alphaville.
 3. **Chama** (fechamento): conversa com o time. CTA da legenda, sempre: "O próximo contrato começa com uma conversa.
    Fale com nosso time: (11) 93624-7039."
@@ -117,7 +117,7 @@ com "Fonte: MGI/PNCP, 2025" na legenda; não divulgar preço da assessoria. Nome
 | B | Sozinho x departamento completo | "O departamento de licitações completo da sua empresa", Key Account |
 | C | Planilha x IA e tecnologia própria | SISTEMA.md (funcionalidades permitidas) |
 | D | Resultado e números oficiais | Seção 1 (um número por peça) |
-| E | Confiança e longevidade | 36 clientes há 10+ anos (31%), certificações ISO/SGS, Pacto CGU, RA1000 |
+| E | Confiança e longevidade | 43 clientes há 10+ anos (desde 25/12/2026; sem "31%"), certificações ISO/SGS, Pacto CGU, RA1000 |
 | F | Segmento do dia (um dos 10) | "Todo segmento tem espaço no mercado público" + atuação nacional |
 | G | Risco de perder contrato sozinho | Método Estratégia → Execução → Segurança, assessoria jurídica |
 | H | Autoridade e história | 17 anos, dois lados do balcão (123 órgãos), Campos → Alphaville, Paulo Portela presidente da ABPL |

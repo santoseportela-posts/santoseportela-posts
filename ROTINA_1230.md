@@ -52,7 +52,7 @@ Ferramentas: `kit/reels.py` + `kit/reels.html` (modelo: `reels/2026-11-04_campos
 - Em agosto de 2026 inauguramos a nova matriz em Alphaville/SP, perto do maior volume de licitações do país.
 - Crescer nunca significou ir embora: Campos e Vitória seguem como filiais; Belo Horizonte tem um escritório franqueado.
 - Também estamos do outro lado do balcão: já treinamos e assessoramos 123 órgãos públicos.
-- 36 clientes estão conosco há mais de 10 anos: 31% da carteira.
+- 43 clientes estão conosco há mais de 10 anos (cliente, 25/12/2026; não usar "31% da carteira").
 - Somos certificados ISO 9001 (gestão da qualidade) e ISO 27001 (segurança da informação), pela SGS.
 - Participamos do Pacto Brasil pela Integridade Empresarial, da CGU, e temos o Selo Empresa Limpa.
 - Temos o selo RA1000 do Reclame Aqui.

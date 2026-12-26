@@ -22,7 +22,7 @@ Publicação **automática, sem aprovação prévia**, conforme autorizado pelo 
 - Fonte provisória: TeX Gyre Pagella (até o cliente enviar a The Seasons).
 
 ## Pilares (girar; não repetir o pilar do dia anterior; pilar 7 intercalado dia sim, dia não)
-1. Expertise e números oficiais (R$ 9,8 bi+, 28 mil+ processos, 115+ clientes, 17 anos, 123 órgãos, 36 clientes há 10+ anos).
+1. Expertise e números oficiais (R$ 9,8 bi+, 28 mil+ processos, 115+ clientes, 17 anos, 123 órgãos, 43 clientes há 10+ anos; desde 25/12/2026, sem "31%").
 2. O que fazemos pelos clientes (captação nacional, gestão completa, inteligência competitiva, atuação jurídica, Key Account, resumo executivo).
 3. Como licitações ajudam empresas a faturar mais (receita recorrente, contratos, previsibilidade, expansão de território) — sem prometer vitória nem inventar números.
 4. Sobre licitações (Lei 14.133/2021, erros que custam contrato: documento, prazo, preço, habilitação).

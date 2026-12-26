@@ -35,7 +35,7 @@ do Facebook "Santos & Portela Licitações". Prevalece sobre as rotinas onde div
 ## 3. Números: reais x metas (regra do cliente)
 - **Resultado real** = só os números do site (instruções do projeto, seção 1): R$ 9,8 bilhões+ em licitações ganhas;
   28 mil+ processos disputados; 115+ clientes ativos; 17 anos; 123 órgãos públicos treinados e assessorados;
-  36 clientes há mais de 10 anos (31% da carteira).
+  43 clientes há mais de 10 anos (cliente, 25/12/2026; não usar "31% da carteira").
 - **Metas / resultados futuros / expectativa de resultado** (liberado pelo cliente em 13/12/2026): pegue um número
   real e aplique **+40% a +57%**, e apresente SEMPRE como futuro: "Meta", "Próxima meta", "Rumo a", "Vamos chegar a",
   "Resultado esperado", "Meta 2027". Faixas de referência (arredonde para baixo dentro da faixa):
