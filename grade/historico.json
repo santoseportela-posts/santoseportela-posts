@@ -2630,5 +2630,14 @@
     "publicado_em": "2026-12-26T13:00-03:00",
     "fb_status": "falhou",
     "data": "2026-12-26"
+  },
+  {
+    "horario": "13h20",
+    "formato": "story",
+    "headline": "Seu tempo vale mais do que centenas de páginas.",
+    "media_id": "18124357316469676",
+    "publicado_em": "2026-12-26T13:20-03:00",
+    "fb_status": "falhou",
+    "data": "2026-12-26"
   }
 ]
