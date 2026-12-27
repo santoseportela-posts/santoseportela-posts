@@ -93,11 +93,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18129081455073858",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-27T13:00:00-03:00",
   "erro": "",
   "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase da seção 3.",
   "horario": "13h00",
@@ -118,7 +118,9 @@
   "duracao_s": 26.0,
   "narracao": "Samuel",
   "locucao_texto": "Na hora decisiva, quem disputa pela sua empresa? Nosso robô próprio, sem nunca passar do seu limite.",
-  "locucao_arquivo": "reels/2026-12-27_13h00_locucao.mp3"
+  "locucao_arquivo": "reels/2026-12-27_13h00_locucao.mp3",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao retentar ate assinatura"
  },
  {
   "perfil": "licitacoes",
