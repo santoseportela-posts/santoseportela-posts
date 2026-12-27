@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Na hora decisiva,", "quem disputa", "pela sua", "empresa?"], "em": "Nosso robô próprio,<br>sem nunca passar<br>do seu limite.", "dur": 8.0},
+  {"linhas": ["Estratégia", "definida pelos", "especialistas."], "em": "O robô executa<br>no segundo certo.", "dur": 5.4},
+  {"linhas": ["Até ficar em", "primeiro lugar"], "em": "ou chegar ao<br>seu limite.", "dur": 4.8},
+  {"linhas": ["Você define", "o limite."], "em": "A disputa é<br>com a gente.", "sub": "Sistema próprio, em todo o Brasil.", "dur": 5.0}
+ ],
+ "final_dur": 2.8
+}

@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["O governo", "compra todos", "os dias."], "em": "Quanto disso foi<br>para a sua empresa?", "dur": 6.5},
+  {"linhas": ["Mais de", "R$ 9,8 bilhões"], "em": "em licitações ganhas<br>ao nosso lado.", "dur": 5.6},
+  {"linhas": ["28 mil+ processos.", "17 anos."], "em": "Em todo o Brasil.", "dur": 4.6},
+  {"linhas": ["O próximo", "contrato começa", "com uma conversa."], "em": "(11) 93624-7039", "dur": 4.8}
+ ],
+ "final_dur": 2.8
+}
