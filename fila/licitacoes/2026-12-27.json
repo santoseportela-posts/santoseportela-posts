@@ -126,11 +126,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18036997871876144",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-27T13:20:00-03:00",
   "erro": "",
   "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase da seção 3. Publicador 13h15: checagem de decisões sem frases da seção 3.",
   "horario": "13h20",
@@ -146,7 +146,9 @@
   "fundo": "escuro",
   "arcos": "diagonal",
   "mecanismo": "chamada para o Reels 13h00 + afirmação",
-  "destaque": "pendente_cliente"
+  "destaque": "pendente_cliente",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook; nao retentar ate assinatura"
  },
  {
   "perfil": "licitacoes",
