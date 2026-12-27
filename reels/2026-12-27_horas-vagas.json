@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Vender para o", "governo nas", "horas vagas", "custa contratos."], "em": "Nós fazemos isso<br>todos os dias,<br>há 17 anos.", "dur": 8.5},
+  {"linhas": ["Um departamento", "completo,"], "em": "da primeira<br>oportunidade à<br>gestão do contrato.", "dur": 5.0},
+  {"linhas": ["Um Key Account", "dedicado."], "em": "Alguém que conhece<br>a sua empresa.", "dur": 4.8},
+  {"linhas": ["28 mil+", "processos", "disputados."], "em": "Experiência que<br>você não precisa<br>construir sozinho.", "sub": "O próximo contrato começa com uma conversa.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}

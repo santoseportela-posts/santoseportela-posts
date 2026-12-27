@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Sua equipe já", "deixa prédios", "impecáveis."], "em": "O maior comprador<br>do país também<br>tem prédios.", "dur": 8.0},
+  {"linhas": ["Escolas, hospitais,", "repartições."], "em": "Limpos todos os dias<br>por alguém.", "dur": 5.0},
+  {"linhas": ["Todo segmento", "tem espaço no", "mercado público."], "em": "Inclusive o seu.", "dur": 5.0},
+  {"linhas": ["Nós cuidamos", "do caminho até", "o contrato."], "em": "Você cuida<br>da equipe.", "sub": "Em todo o Brasil, há 17 anos.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
