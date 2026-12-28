@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Hospital público", "não fecha", "nem no feriado."], "em": "Quem fornece<br>para ele também<br>não para.", "dur": 7.6},
+  {"linhas": ["Material, equipamento,", "limpeza, refeição,", "manutenção."], "em": "Tudo isso tem<br>um fornecedor.", "dur": 5.0},
+  {"linhas": ["Há 17 anos,", "preparamos empresas"], "em": "para vender ao<br>maior comprador<br>do país.", "dur": 5.0},
+  {"linhas": ["Sua empresa", "de saúde"], "em": "pode ser a próxima<br>a fornecer.", "sub": "Todo segmento tem espaço no mercado público.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
