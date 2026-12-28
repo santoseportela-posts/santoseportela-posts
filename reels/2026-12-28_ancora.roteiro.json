@@ -1,0 +1,166 @@
+{
+ "cenas": [
+  {
+   "tipo": "texto",
+   "kicker": "Desde 2009",
+   "linhas": [
+    "Começamos",
+    "pequenos,"
+   ],
+   "em": "no interior do Rio.",
+   "t0": 0.0,
+   "dur": 3.93
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Pequena empresa",
+   "linhas": [
+    "Acha que vender",
+    "ao governo"
+   ],
+   "em": "não é para você?",
+   "t0": 3.93,
+   "dur": 5.039999999999999
+  },
+  {
+   "tipo": "numero",
+   "kicker": "17 anos depois",
+   "itens": [
+    {
+     "pre": "R$ ",
+     "v": 9.8,
+     "dec": 1,
+     "suf": " bi+",
+     "rot": "em licitações ganhas"
+    },
+    {
+     "v": 115,
+     "suf": "+",
+     "rot": "clientes ativos"
+    }
+   ],
+   "t0": 8.969999999999999,
+   "dur": 8.560000000000002
+  },
+  {
+   "tipo": "meta",
+   "tag": "PRÓXIMA META",
+   "itens": [
+    {
+     "v": 170,
+     "suf": "+",
+     "rot": "clientes ativos"
+    }
+   ],
+   "t0": 23.770000000000003,
+   "dur": 5.68
+  }
+ ],
+ "painel": {
+  "t0": 17.53,
+  "dur": 6.240000000000002,
+  "titulo": "Tudo no celular,<br>no <em>painel do cliente</em>.",
+  "cards": [
+   "<div class=\"t\">Nova oportunidade</div><div class=\"v\">Uniformes escolares</div><div class=\"s\">Secretaria de Educação · tempo para decidir</div><span class=\"pill au\">Compatível com o seu perfil</span>",
+   "",
+   "",
+   ""
+  ]
+ },
+ "final": {
+  "t0": 29.450000000000003
+ },
+ "total": 35.2,
+ "legendas": [
+  {
+   "t0": -0.05,
+   "t1": 1.19,
+   "txt": "Em dois mil e nove,"
+  },
+  {
+   "t0": 1.19,
+   "t1": 2.6300000000000003,
+   "txt": "a gente começou pequeno,"
+  },
+  {
+   "t0": 2.6300000000000003,
+   "t1": 4.03,
+   "txt": "no interior do Rio."
+  },
+  {
+   "t0": 4.03,
+   "t1": 6.13,
+   "txt": "Pequeno como a sua empresa hoje."
+  },
+  {
+   "t0": 6.19,
+   "t1": 7.95,
+   "txt": "Acha que vender para o governo não"
+  },
+  {
+   "t0": 7.95,
+   "t1": 9.01,
+   "txt": "é para você?"
+  },
+  {
+   "t0": 9.069999999999999,
+   "t1": 10.67,
+   "txt": "Dezessete anos depois,"
+  },
+  {
+   "t0": 10.67,
+   "t1": 13.229999999999999,
+   "txt": "são mais de nove vírgula oito bilhões"
+  },
+  {
+   "t0": 13.229999999999999,
+   "t1": 15.629999999999999,
+   "txt": "em licitações ganhas e mais de cento"
+  },
+  {
+   "t0": 15.629999999999999,
+   "t1": 17.63,
+   "txt": "e quinze clientes ativos."
+  },
+  {
+   "t0": 17.63,
+   "t1": 19.63,
+   "txt": "Cada cliente acompanha tudo no painel"
+  },
+  {
+   "t0": 19.63,
+   "t1": 21.83,
+   "txt": "do cliente, no nosso sistema próprio,"
+  },
+  {
+   "t0": 21.83,
+   "t1": 23.87,
+   "txt": "com auxílio da nossa IA própria."
+  },
+  {
+   "t0": 23.87,
+   "t1": 26.349999999999998,
+   "txt": "Próxima meta: mais de cento e setenta"
+  },
+  {
+   "t0": 26.349999999999998,
+   "t1": 28.509999999999998,
+   "txt": "clientes. A próxima empresa pode"
+  },
+  {
+   "t0": 28.509999999999998,
+   "t1": 29.55,
+   "txt": "ser a sua."
+  },
+  {
+   "t0": 29.55,
+   "t1": 31.59,
+   "txt": "O próximo contrato começa com uma"
+  },
+  {
+   "t0": 31.59,
+   "t1": 33.72,
+   "txt": "conversa. Chame no WhatsApp."
+  }
+ ]
+}

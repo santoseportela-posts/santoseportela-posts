@@ -1,0 +1,21 @@
+{
+ "tema": "17 anos e a trajetória + painel do cliente",
+ "publico": "pequena empresa / empreendedor",
+ "headline": "Começamos pequenos, no interior do Rio.",
+ "cenas": [
+  {"tipo": "texto", "kicker": "Desde 2009", "linhas": ["Começamos", "pequenos,"], "em": "no interior do Rio.",
+   "fala": "Em dois mil e nove, a gente começou pequeno, no interior do Rio."},
+  {"tipo": "texto", "kicker": "Pequena empresa", "linhas": ["Acha que vender", "ao governo"], "em": "não é para você?",
+   "fala": "Pequeno como a sua empresa hoje. Acha que vender para o governo não é para você?"},
+  {"tipo": "numero", "kicker": "17 anos depois", "itens": [
+    {"pre": "R$ ", "v": 9.8, "dec": 1, "suf": " bi+", "rot": "em licitações ganhas"},
+    {"v": 115, "suf": "+", "rot": "clientes ativos"}],
+   "fala": "Dezessete anos depois, são mais de nove vírgula oito bilhões em licitações ganhas e mais de cento e quinze clientes ativos."},
+  {"tipo": "painel", "titulo": "Tudo no celular,<br>no <em>painel do cliente</em>.",
+   "cards": ["<div class=\"t\">Nova oportunidade</div><div class=\"v\">Uniformes escolares</div><div class=\"s\">Secretaria de Educação · tempo para decidir</div><span class=\"pill au\">Compatível com o seu perfil</span>", "", "", ""],
+   "fala": "Cada cliente acompanha tudo no painel do cliente, no nosso sistema próprio, com auxílio da nossa IA própria."},
+  {"tipo": "meta", "tag": "PRÓXIMA META", "itens": [{"v": 170, "suf": "+", "rot": "clientes ativos"}],
+   "fala": "Próxima meta: mais de cento e setenta clientes. A próxima empresa pode ser a sua."},
+  {"tipo": "final", "fala": "O próximo contrato começa com uma conversa. Chame no WhatsApp."}
+ ]
+}
