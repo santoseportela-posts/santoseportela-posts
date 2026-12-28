@@ -157,11 +157,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18143503249740074",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-28T18:00:20-03:00",
   "erro": "",
   "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
   "horario": "18h00",
@@ -182,7 +182,9 @@
   "duracao_s": 25.4,
   "narracao": "Samuel",
   "locucao_texto": "Seu próximo grande cliente compra o ano inteiro. E ainda não sabe que a sua empresa existe.",
-  "locucao_arquivo": "reels/2026-12-28_18h00_locucao.mp3"
+  "locucao_arquivo": "reels/2026-12-28_18h00_locucao.mp3",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (plano sem Facebook). Nao repetir."
  },
  {
   "perfil": "licitacoes",
