@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Seu próximo", "grande cliente", "compra o ano inteiro."], "em": "E ainda não sabe<br>que a sua empresa<br>existe.", "dur": 7.4},
+  {"linhas": ["Ele compra serviço,", "produto e obra,"], "em": "em todo o Brasil,<br>todos os dias.", "dur": 5.0},
+  {"linhas": ["R$ 9,8 bilhões+", "em licitações ganhas"], "em": "em 17 anos de<br>mercado público.", "dur": 5.0},
+  {"linhas": ["Vamos apresentar", "a sua empresa"], "em": "ao maior comprador<br>do país.", "sub": "O próximo contrato começa com uma conversa.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}

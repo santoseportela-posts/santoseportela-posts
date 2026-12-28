@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Um detalhe", "esquecido"], "em": "pode custar<br>o contrato do ano.", "sub": "Nossa equipe não deixa nada para a última hora.", "dur": 8.0},
+  {"linhas": ["Um prazo.", "Um preço.", "Um papel vencido."], "em": "Basta um para<br>o contrato ir<br>para outro.", "dur": 5.0},
+  {"linhas": ["Estratégia,", "execução", "e segurança"], "em": "em cada etapa,<br>há 17 anos.", "dur": 5.0},
+  {"linhas": ["28 mil+", "processos disputados."], "em": "Licitação não<br>admite improviso.", "dur": 5.0}
+ ],
+ "final_dur": 2.8
+}
