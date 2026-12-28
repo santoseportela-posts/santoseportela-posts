@@ -2,6 +2,34 @@
  "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
  "videos": [
   {
+   "id": "2026-12-28",
+   "data": "2026-12-28",
+   "titulo": "Começamos pequenos, no interior do Rio.",
+   "mensagem": "Vídeo âncora de segunda, 28/12/2026 (Reels 05h00 + story 05h20)\n\nHeadline: Começamos pequenos, no interior do Rio.\nTema: 17 anos e a trajetória + painel do cliente\nPúblico: pequena empresa / empreendedor\nVoz: Samuel - Deep & Corporate · 35,2 s\n\nTextos principais (Meta Ads):\n1. Dor: Acha que vender para o governo não é para a sua empresa? Em 2009, nós também éramos pequenos.\n2. Ambição: Começamos no interior do Rio. Hoje, 115+ clientes acompanham tudo no painel do nosso sistema próprio.\n3. Prova: 17 anos, R$ 9,8 bilhões+ em licitações ganhas e 115+ clientes ativos. Fale com nosso time.\n\nTítulos:\n- Começamos pequenos, como você\n- Vender ao governo é para você\n- 17 anos, R$ 9,8 bi+ em licitações\n\nCTA: Enviar mensagem (WhatsApp (11) 93624-7039)\nMétrica principal: custo por conversa iniciada\n\nSeguem as 4 versões nas dimensões do tráfego pago (completo 9:16, completo 4:5, 30 s e 15 s).",
+   "arquivos": [
+    {
+     "nome": "completo-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-28/Santos-Portela-anuncio-completo-9x16.mp4",
+     "legenda": "Completo 9:16 (1080x1920, 35,2 s) · Reels e Stories"
+    },
+    {
+     "nome": "completo-4x5.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-28/Santos-Portela-anuncio-completo-4x5.mp4",
+     "legenda": "Completo 4:5 (1080x1350, 35,2 s) · Feed"
+    },
+    {
+     "nome": "30s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-28/Santos-Portela-anuncio-30s-9x16.mp4",
+     "legenda": "30 s 9:16 (1080x1920, 29,7 s) · Reels e Stories"
+    },
+    {
+     "nome": "15s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-28/Santos-Portela-anuncio-15s-9x16.mp4",
+     "legenda": "15 s 9:16 (1080x1920, 14,8 s) · Stories e retargeting"
+    }
+   ]
+  },
+  {
    "id": "post-2026-12-27-22h50-licitacoes",
    "data": "2026-12-27",
    "titulo": "Publicado 22h50 · story · Horas vagas não conquistam contrato. Um departamento completo, sim.",
