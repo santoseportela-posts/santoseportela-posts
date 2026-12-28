@@ -60,11 +60,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18136957777841191",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-28T12:00:10-03:00",
   "erro": "",
   "observacao": "Produção Licitações A (00h20). Segunda-feira: 05h00/05h20 são do vídeo âncora. Checagem de decisões: nenhuma frase da seção 3.",
   "horario": "12h00",
@@ -86,7 +86,9 @@
   "fundo": "claro",
   "arcos": "trio (capa e fecho) / diagonal (meio)",
   "mecanismo": "paradoxo (o trabalho existe, mas não é seu) + painel do cliente como prova",
-  "estrutura": "afirmação + virada em itálico"
+  "estrutura": "afirmação + virada em itálico",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (plano sem Facebook), igual aos itens das 05h00/05h20. Nao repetido."
  },
  {
   "perfil": "licitacoes",
