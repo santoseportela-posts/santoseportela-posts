@@ -190,13 +190,13 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17999494623119384",
   "permalink": "",
   "tentativas": 1,
-  "publicado_em": "",
+  "publicado_em": "2026-12-28T18:20:05-03:00",
   "erro": "",
-  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
+  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. URLs raw conferidas (200). Publicado pelo publicador 18h20; checagem de decisões: nenhuma frase da seção 3.",
   "horario": "18h20",
   "formato": "story",
   "angulo": "A",
@@ -210,7 +210,9 @@
   "fundo": "claro",
   "arcos": "ancora",
   "mecanismo": "chamada para o Reels 18h00 + direct",
-  "destaque": "pendente_cliente"
+  "destaque": "pendente_cliente",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (plano sem Facebook). Nao repetir."
  },
  {
   "perfil": "licitacoes",
