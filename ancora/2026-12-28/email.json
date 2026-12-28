@@ -1,0 +1,36 @@
+{
+ "para": "paulo@santoseportela.com.br",
+ "status": "falhou",
+ "tentado_em": "2026-12-28T01:45-03:00",
+ "versoes": [
+  {
+   "n": 1,
+   "versao": "Completo 9:16",
+   "arquivo": "Santos-Portela-anuncio-completo-9x16.mp4",
+   "enviado": false,
+   "assunto": "Vídeo âncora 28/12 (1/4): Completo 9:16 · Começamos pequenos, no interior do Rio."
+  },
+  {
+   "n": 2,
+   "versao": "Completo 4:5",
+   "arquivo": "Santos-Portela-anuncio-completo-4x5.mp4",
+   "enviado": false,
+   "assunto": "Vídeo âncora 28/12 (2/4): Completo 4:5 · Começamos pequenos, no interior do Rio."
+  },
+  {
+   "n": 3,
+   "versao": "Corte 30 s 9:16",
+   "arquivo": "Santos-Portela-anuncio-30s-9x16.mp4",
+   "enviado": false,
+   "assunto": "Vídeo âncora 28/12 (3/4): Corte 30 s 9:16 · Começamos pequenos, no interior do Rio."
+  },
+  {
+   "n": 4,
+   "versao": "Corte 15 s 9:16",
+   "arquivo": "Santos-Portela-anuncio-15s-9x16.mp4",
+   "enviado": false,
+   "assunto": "Vídeo âncora 28/12 (4/4): Corte 15 s 9:16 · Começamos pequenos, no interior do Rio."
+  }
+ ],
+ "erro": "Conector Gmail respondeu 'Gmail is not enabled for this Google Account.' em 2 tentativas (e-mail 1/4). Não enviado. Versões abaixo de 6,8 MB (sem cópia de envio). Reenviar quando o Gmail da conta conectada for reativado/reconectado."
+}
