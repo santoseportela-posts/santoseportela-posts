@@ -192,11 +192,11 @@
     "perfil": "licitacoes",
     "conferido": true,
     "teste_publico": "ok",
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18041762069885570",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-29 18h00",
     "erro": "",
     "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. URLs raw conferidas (200).",
     "horario": "18h00",
@@ -217,7 +217,9 @@
     "duracao_s": 25.3,
     "narracao": "Samuel",
     "locucao_texto": "Sabemos como o governo compra. Já estivemos do outro lado do balcão.",
-    "locucao_arquivo": "reels/2026-12-29_18h00_locucao.mp3"
+    "locucao_arquivo": "reels/2026-12-29_18h00_locucao.mp3",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano precisa incluir Facebook Page"
   },
   {
     "perfil": "licitacoes",
