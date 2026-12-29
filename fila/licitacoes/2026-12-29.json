@@ -86,14 +86,16 @@
   "publico": "dono/sócio/CEO de empresa",
   "teste_publico": "ok",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17874754386662048",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-29 08h00",
   "erro": "",
   "extra": true,
-  "observacao": "Peça EXTRA pedida e aprovada pelo cliente no chat em 25/12/2026 (além dos 10 itens da grade). Não refazer nem substituir; números e termos ('licitações homologadas') definidos pelo cliente (DECISOES_CLIENTE.md, seção 5, 25/12/2026). Publicada pela tarefa única das 07h55. Sem CTA na legenda, de propósito."
+  "observacao": "Peça EXTRA pedida e aprovada pelo cliente no chat em 25/12/2026 (além dos 10 itens da grade). Não refazer nem substituir; números e termos ('licitações homologadas') definidos pelo cliente (DECISOES_CLIENTE.md, seção 5, 25/12/2026). Publicada pela tarefa única das 07h55. Sem CTA na legenda, de propósito.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano precisa incluir Facebook Page"
  },
  {
   "perfil": "licitacoes",
