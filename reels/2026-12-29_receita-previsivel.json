@@ -1,0 +1,40 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "Receita previsível",
+    "não aparece",
+    "por sorte."
+   ],
+   "em": "Ela se constrói<br>contrato a contrato.",
+   "dur": 8.0
+  },
+  {
+   "linhas": [
+    "O governo compra",
+    "o ano inteiro,"
+   ],
+   "em": "em todo o Brasil.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "R$ 9,8 bilhões+",
+    "em licitações",
+    "ganhas."
+   ],
+   "em": "Em 17 anos de<br>mercado público.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Contrato público",
+    "como estratégia"
+   ],
+   "em": "de crescimento,<br>não como aposta.",
+   "dur": 5.0
+  }
+ ],
+ "final_dur": 2.8
+}

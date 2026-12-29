@@ -1,0 +1,38 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Sabemos como",
+    "o governo compra."
+   ],
+   "em": "Já estivemos do<br>outro lado do balcão.",
+   "dur": 7.5
+  },
+  {
+   "linhas": [
+    "123 órgãos",
+    "públicos"
+   ],
+   "em": "treinados e<br>assessorados<br>pela nossa equipe.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Quem conhece",
+    "os dois lados"
+   ],
+   "em": "escolhe melhor<br>onde a sua empresa<br>deve entrar.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "17 anos",
+    "de mercado público."
+   ],
+   "em": "O próximo contrato<br>começa com<br>uma conversa.",
+   "dur": 5.0
+  }
+ ],
+ "final_dur": 2.8
+}
