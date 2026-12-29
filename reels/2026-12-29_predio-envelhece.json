@@ -1,0 +1,41 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Prédio público",
+    "também envelhece."
+   ],
+   "em": "Alguém é contratado<br>para cuidar dele.",
+   "dur": 7.0
+  },
+  {
+   "linhas": [
+    "Elétrica.",
+    "Climatização.",
+    "Reforma."
+   ],
+   "em": "Engenharia contratada<br>o ano inteiro.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "28 mil+ processos",
+    "disputados",
+    "em 17 anos."
+   ],
+   "em": "Conhecemos o caminho<br>até esse contrato.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Sua empresa",
+    "de engenharia"
+   ],
+   "em": "pode cuidar<br>do próximo.",
+   "sub": "Todo segmento tem espaço no mercado público.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.8
+}

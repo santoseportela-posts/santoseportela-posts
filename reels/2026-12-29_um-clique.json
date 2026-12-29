@@ -1,0 +1,39 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Sua parte",
+    "leva um clique."
+   ],
+   "em": "O resto fica<br>com a nossa equipe.",
+   "dur": 7.0
+  },
+  {
+   "linhas": [
+    "A oportunidade",
+    "chega ao seu painel"
+   ],
+   "em": "já resumida<br>pelos especialistas.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Você decide",
+    "se quer participar."
+   ],
+   "em": "Proposta, documentos<br>e disputa ficam<br>com a gente.",
+   "dur": 5.2
+  },
+  {
+   "linhas": [
+    "R$ 9,8 bilhões+",
+    "em licitações ganhas."
+   ],
+   "em": "Você no comando.<br>A equipe no trabalho.",
+   "sub": "O departamento de licitações completo da sua empresa.",
+   "dur": 5.4
+  }
+ ],
+ "final_dur": 2.8
+}
