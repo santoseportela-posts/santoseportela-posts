@@ -2,6 +2,32 @@
   "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
   "videos": [
     {
+      "id": "post-2026-12-29-05h20-licitacoes",
+      "data": "2026-12-29",
+      "titulo": "Publicado 05h20 · story · Um clique seu. Todo o resto, com a nossa equipe.",
+      "mensagem": "Publicado 05h20 · Story\nUm clique seu. Todo o resto, com a nossa equipe.\n\n(sem legenda)\n\nInstagram: publicado (story)\nFacebook: não publicado (Supermetrics com teste gratuito vencido em 19/12; aguardando renovação)",
+      "arquivos": [
+        {
+          "nome": "2026-12-29_0520_um-clique.jpg",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-29_0520_um-clique.jpg",
+          "legenda": "Story 05h20 · imagem"
+        }
+      ]
+    },
+    {
+      "id": "post-2026-12-29-05h00-licitacoes",
+      "data": "2026-12-29",
+      "titulo": "Publicado 05h00 · reels · Sua parte leva um clique. O resto fica com a nossa equipe.",
+      "mensagem": "Publicado 05h00 · Reels\nSua parte leva um clique. O resto fica com a nossa equipe.\n\nSua parte leva um clique. O resto fica com a nossa equipe.\n\nVocê já tem uma empresa para tocar. Por isso, na Santos & Portela, a oportunidade chega ao seu painel já analisada pelos especialistas, com auxílio da nossa IA própria. Você decide se quer participar e define o seu limite. Proposta, documentos e disputa ficam com a gente, com R$ 9,8 bilhões+ em licitações ganhas em 17 anos de mercado público. Você no comando. A equipe no trabalho.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#empreendedor #pme #expansaodenegocios #vendasparaogoverno #estrategiaempresarial\n\nInstagram: https://www.instagram.com/reel/DhhmX1uutzU/\nFacebook: não publicado (Supermetrics com teste gratuito vencido em 19/12; aguardando renovação)",
+      "arquivos": [
+        {
+          "nome": "2026-12-29_um-clique.mp4",
+          "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-29_um-clique.mp4",
+          "legenda": "Reels 05h00 · vídeo"
+        }
+      ]
+    },
+    {
       "id": "post-2026-12-28-22h50-licitacoes",
       "data": "2026-12-28",
       "titulo": "Publicado 22h50 · story · Um detalhe esquecido custa caro. Aqui, nada fica para a última hora.",
