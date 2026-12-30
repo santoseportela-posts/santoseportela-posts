@@ -89,11 +89,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18136805005830848",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-30T13:00:05-03:00",
   "erro": "",
   "observacao": "Produção Licitações A (00h20). Quarta-feira: 05h00/05h20 são do vídeo âncora (não produzidos aqui). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok.",
   "horario": "13h00",
@@ -115,7 +115,9 @@
   "duracao_s": 25.6,
   "narracao": "Samuel",
   "locucao_texto": "Escolas e hospitais públicos comem todos os dias. Sua empresa de alimentação pode estar entre quem serve.",
-  "locucao_arquivo": "reels/2026-12-30_13h00_locucao.mp3"
+  "locucao_arquivo": "reels/2026-12-30_13h00_locucao.mp3",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook"
  },
  {
   "perfil": "licitacoes",
