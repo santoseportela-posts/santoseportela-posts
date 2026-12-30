@@ -1,0 +1,165 @@
+{
+ "cenas": [
+  {
+   "tipo": "texto",
+   "kicker": "Média e grande empresa",
+   "linhas": [
+    "Escala no governo",
+    "não vem"
+   ],
+   "em": "de sorte.",
+   "t0": 0.0,
+   "dur": 2.61
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Sua empresa já vende.",
+    "Mas cada disputa"
+   ],
+   "em": "ainda parece a primeira?",
+   "t0": 2.61,
+   "dur": 4.84
+  },
+  {
+   "tipo": "numero",
+   "kicker": "Resultado real",
+   "itens": [
+    {
+     "v": 28,
+     "suf": " mil+",
+     "rot": "processos disputados"
+    },
+    {
+     "pre": "R$ ",
+     "v": 9.8,
+     "dec": 1,
+     "suf": " bi+",
+     "rot": "em licitações ganhas"
+    }
+   ],
+   "t0": 7.449999999999999,
+   "dur": 8.8
+  },
+  {
+   "tipo": "meta",
+   "tag": "PRÓXIMA META",
+   "itens": [
+    {
+     "v": 40,
+     "suf": " mil+",
+     "rot": "processos disputados"
+    }
+   ],
+   "t0": 24.970000000000002,
+   "dur": 6.0
+  }
+ ],
+ "painel": {
+  "t0": 16.25,
+  "dur": 8.720000000000002,
+  "titulo": "O resultado da sua empresa,<br>no <em>painel do cliente</em>.",
+  "cards": [
+   "<div class=\"t\">Resultado acumulado</div><div class=\"v\">Total homologado no ano</div><div class=\"s\">Atualizado a cada resultado</div><span class=\"pill au\">Sua empresa</span>",
+   "<div class=\"t\">Para os sócios</div><div class=\"v\">Relatório em PDF</div><span class=\"pill go\" id=\"btn\">↓ Baixar relatório</span>",
+   "",
+   "<div class=\"t\">Empenhos e atas</div><div class=\"v\">Saldo item a item</div><span class=\"pill ok\">Tudo em um só lugar</span>"
+  ]
+ },
+ "final": {
+  "t0": 30.970000000000002
+ },
+ "total": 36.64,
+ "legendas": [
+  {
+   "t0": -0.05,
+   "t1": 2.71,
+   "txt": "Escala no governo não vem de sorte."
+  },
+  {
+   "t0": 2.71,
+   "t1": 4.87,
+   "txt": "Sua empresa já vende para o governo,"
+  },
+  {
+   "t0": 4.87,
+   "t1": 6.67,
+   "txt": "mas cada disputa ainda parece a"
+  },
+  {
+   "t0": 6.67,
+   "t1": 7.55,
+   "txt": "primeira?"
+  },
+  {
+   "t0": 7.55,
+   "t1": 9.91,
+   "txt": "Aqui, escala vem de mais de vinte"
+  },
+  {
+   "t0": 9.91,
+   "t1": 12.19,
+   "txt": "e oito mil processos disputados"
+  },
+  {
+   "t0": 12.19,
+   "t1": 14.549999999999999,
+   "txt": "e mais de nove vírgula oito bilhões"
+  },
+  {
+   "t0": 14.549999999999999,
+   "t1": 16.349999999999998,
+   "txt": "em licitações ganhas."
+  },
+  {
+   "t0": 16.349999999999998,
+   "t1": 17.509999999999998,
+   "txt": "No painel do cliente,"
+  },
+  {
+   "t0": 17.509999999999998,
+   "t1": 19.029999999999998,
+   "txt": "do nosso sistema próprio,"
+  },
+  {
+   "t0": 19.029999999999998,
+   "t1": 20.99,
+   "txt": "você vê o resultado acumulado e"
+  },
+  {
+   "t0": 20.99,
+   "t1": 22.83,
+   "txt": "baixa o relatório para os sócios,"
+  },
+  {
+   "t0": 22.83,
+   "t1": 25.07,
+   "txt": "com auxílio da nossa IA própria."
+  },
+  {
+   "t0": 25.07,
+   "t1": 27.47,
+   "txt": "Próxima meta: mais de quarenta mil"
+  },
+  {
+   "t0": 27.47,
+   "t1": 29.31,
+   "txt": "processos disputados."
+  },
+  {
+   "t0": 29.31,
+   "t1": 31.07,
+   "txt": "Com a sua empresa junto."
+  },
+  {
+   "t0": 31.07,
+   "t1": 32.99,
+   "txt": "O próximo contrato começa com uma"
+  },
+  {
+   "t0": 32.99,
+   "t1": 35.16,
+   "txt": "conversa. Chame no WhatsApp."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "tema": "números oficiais + painel do cliente (resultado acumulado e relatório)",
+ "publico": "média e grande empresa",
+ "headline": "Escala no governo não vem de sorte.",
+ "cenas": [
+  {"tipo": "texto", "kicker": "Média e grande empresa", "linhas": ["Escala no governo", "não vem"], "em": "de sorte.",
+   "fala": "Escala no governo não vem de sorte."},
+  {"tipo": "texto", "linhas": ["Sua empresa já vende.", "Mas cada disputa"], "em": "ainda parece a primeira?",
+   "fala": "Sua empresa já vende para o governo, mas cada disputa ainda parece a primeira?"},
+  {"tipo": "numero", "kicker": "Resultado real", "itens": [
+    {"v": 28, "suf": " mil+", "rot": "processos disputados"},
+    {"pre": "R$ ", "v": 9.8, "dec": 1, "suf": " bi+", "rot": "em licitações ganhas"}],
+   "fala": "Aqui, escala vem de mais de vinte e oito mil processos disputados e mais de nove vírgula oito bilhões em licitações ganhas."},
+  {"tipo": "painel", "titulo": "O resultado da sua empresa,<br>no <em>painel do cliente</em>.",
+   "cards": ["<div class=\"t\">Resultado acumulado</div><div class=\"v\">Total homologado no ano</div><div class=\"s\">Atualizado a cada resultado</div><span class=\"pill au\">Sua empresa</span>",
+             "<div class=\"t\">Para os sócios</div><div class=\"v\">Relatório em PDF</div><span class=\"pill go\" id=\"btn\">↓ Baixar relatório</span>",
+             "",
+             "<div class=\"t\">Empenhos e atas</div><div class=\"v\">Saldo item a item</div><span class=\"pill ok\">Tudo em um só lugar</span>"],
+   "fala": "No painel do cliente, do nosso sistema próprio, você vê o resultado acumulado e baixa o relatório para os sócios, com auxílio da nossa IA própria."},
+  {"tipo": "meta", "tag": "PRÓXIMA META", "itens": [{"v": 40, "suf": " mil+", "rot": "processos disputados"}],
+   "fala": "Próxima meta: mais de quarenta mil processos disputados. Com a sua empresa junto."},
+  {"tipo": "final", "fala": "O próximo contrato começa com uma conversa. Chame no WhatsApp."}
+ ]
+}
