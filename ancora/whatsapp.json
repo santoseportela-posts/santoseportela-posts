@@ -2,6 +2,34 @@
  "descricao": "Lista lida pelo Sistema (AncoraWhats) para mandar os vídeos âncora ao WhatsApp do dono. Só links deste repositório. Mais novo no topo.",
  "videos": [
   {
+   "id": "2026-12-30",
+   "data": "2026-12-30",
+   "titulo": "Escala no governo não vem de sorte.",
+   "mensagem": "Vídeo âncora 30/12 · Escala no governo não vem de sorte.\nTema: números oficiais + painel do cliente (resultado acumulado e relatório)\nPúblico: média e grande empresa\nVoz: Samuel (ElevenLabs) · 36,6 s\nPublicação: Reels 05h00 (Instagram + Facebook) e story 05h20\n\nTextos principais (Meta Ads):\n1. Dor: Sua empresa já vende para o governo, mas cada disputa ainda parece a primeira? Escala não vem de sorte.\n2. Ambição: Cresça com o governo vendo o resultado acumulado e o relatório para os sócios no painel do cliente.\n3. Prova: 28 mil+ processos disputados e R$ 9,8 bilhões+ em licitações ganhas. Fale com nosso time no WhatsApp.\n\nTítulos:\n- Escala no governo não vem de sorte\n- Resultado e relatório no seu painel\n- 28 mil+ processos disputados\n\nCTA: Enviar mensagem (WhatsApp (11) 93624-7039)\nMétrica principal: custo por conversa iniciada\n\nVersões (formato Meta Ads): completo 9:16 (36,6 s), completo 4:5 (36,6 s), 30 s 9:16 e 15 s 9:16.",
+   "arquivos": [
+    {
+     "nome": "Santos-Portela-anuncio-completo-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-30/Santos-Portela-anuncio-completo-9x16.mp4",
+     "legenda": "Completo 9:16 (1080x1920, 36,6 s) · Reels e Stories"
+    },
+    {
+     "nome": "Santos-Portela-anuncio-completo-4x5.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-30/Santos-Portela-anuncio-completo-4x5.mp4",
+     "legenda": "Completo 4:5 (1080x1350, 36,6 s) · Feed"
+    },
+    {
+     "nome": "Santos-Portela-anuncio-30s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-30/Santos-Portela-anuncio-30s-9x16.mp4",
+     "legenda": "Corte 30 s 9:16 (1080x1920) · Reels e Stories"
+    },
+    {
+     "nome": "Santos-Portela-anuncio-15s-9x16.mp4",
+     "url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/ancora/2026-12-30/Santos-Portela-anuncio-15s-9x16.mp4",
+     "legenda": "Corte 15 s 9:16 (1080x1920, 12,6 s) · Stories e retargeting"
+    }
+   ]
+  },
+  {
    "id": "post-2026-12-29-18h20-licitacoes",
    "data": "2026-12-29",
    "titulo": "Publicado 18h20 · story · Sabemos como o governo compra. Já estivemos do outro lado.",

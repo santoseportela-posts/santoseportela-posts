@@ -60,5 +60,17 @@
     ],
     "voz": "Samuel",
     "duracao_s": 35.2
+  },
+  {
+    "data": "2026-12-30",
+    "dia": "quarta-feira",
+    "tema": "números oficiais + painel do cliente (resultado acumulado e relatório)",
+    "publico": "média e grande empresa",
+    "headline": "Escala no governo não vem de sorte.",
+    "metas": [
+      "40 mil+ processos disputados"
+    ],
+    "voz": "Samuel",
+    "duracao_s": 36.6
   }
 ]

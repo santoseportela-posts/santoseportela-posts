@@ -1,6 +1,54 @@
 [
  {
   "perfil": "licitacoes",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "conferido": true,
+  "status": "pronto",
+  "teste_publico": "ok",
+  "publico": "dono/CEO/fundador (média e grande empresa)",
+  "ancora": true,
+  "horario": "05h00",
+  "formato": "reels",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-30_ancora.mp4"
+  ],
+  "cover_url": "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/reels/2026-12-30_ancora_capa.jpg",
+  "video_fb": "https://cdn.jsdelivr.net/gh/santoseportela-posts/santoseportela-posts@a1747451d9de2f6968c9a781fcdc251cd7bd24d4/reels/2026-12-30_ancora.mp4",
+  "legenda": "Escala no governo não vem de sorte.\n\nSua empresa já vende para o governo, mas cada disputa ainda parece a primeira? Escala vem de repetição com método: são mais de 28 mil processos disputados e mais de R$ 9,8 bilhões em licitações ganhas. No painel do cliente, do nosso sistema próprio, você vê o resultado acumulado e baixa o relatório para os sócios, com auxílio da nossa IA própria. Atendemos empresas em todo o Brasil. Próxima meta: mais de 40 mil processos disputados.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#ceo #crescimentoempresarial #expansaodenegocios #vendasparaogoverno #receitaprevisivel",
+  "alt_text": "Vídeo vertical em azul-marinho e dourado, com locução: 'Escala no governo não vem de sorte'. Mostra 28 mil+ processos disputados e R$ 9,8 bi+ em licitações ganhas, um celular com o painel do cliente (imagem ilustrativa) com resultado acumulado e relatório em PDF para os sócios, a próxima meta de 40 mil+ processos e o WhatsApp (11) 93624-7039 com a logo Santos & Portela.",
+  "headline": "Escala no governo não vem de sorte.",
+  "angulo": "âncora",
+  "voz": "Samuel",
+  "observacao": "Vídeo âncora de quarta (tarefa ÂNCORA 01h12). Locução Samuel, 36,6 s."
+ },
+ {
+  "perfil": "licitacoes",
+  "media_id": "",
+  "permalink": "",
+  "tentativas": 0,
+  "publicado_em": "",
+  "erro": "",
+  "conferido": true,
+  "status": "pronto",
+  "teste_publico": "ok",
+  "publico": "dono/CEO/fundador (média e grande empresa)",
+  "ancora": true,
+  "horario": "05h20",
+  "formato": "story",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2026-12-30_0520_ancora-escala.jpg"
+  ],
+  "legenda": "",
+  "alt_text": "Story azul-marinho: 'Escala no governo não vem de sorte. Vem de 28 mil+ disputas.' Vídeo novo no perfil. Logo Santos & Portela.",
+  "headline": "Escala no governo não vem de sorte. Vem de 28 mil+ disputas.",
+  "angulo": "âncora"
+ },
+ {
+  "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
   "status": "pronto",
