@@ -1,0 +1,41 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Escolas e hospitais",
+    "públicos comem",
+    "todos os dias."
+   ],
+   "em": "Sua empresa<br>de alimentação<br>pode estar entre<br>quem serve.",
+   "dur": 7.6
+  },
+  {
+   "linhas": [
+    "Refeição.",
+    "Merenda.",
+    "Lanche."
+   ],
+   "em": "Alguém é contratado<br>para servir cada um.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "115+ clientes ativos",
+    "em todo o Brasil."
+   ],
+   "em": "Sabemos como<br>sua empresa chega<br>a esse contrato.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Sua cozinha já",
+    "dá conta do trabalho."
+   ],
+   "em": "O caminho até<br>o governo fica<br>com a gente.",
+   "sub": "Todo segmento tem espaço no mercado público.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.8
+}
