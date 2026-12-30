@@ -1,0 +1,39 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Você define",
+    "até onde vai."
+   ],
+   "em": "Nosso robô próprio<br>nunca passa disso.",
+   "dur": 7.0
+  },
+  {
+   "linhas": [
+    "Estratégia dos",
+    "nossos especialistas."
+   ],
+   "em": "Disputa no<br>tempo certo, sem<br>entregar o preço<br>antes da hora.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Seu valor mínimo",
+    "é respeitado."
+   ],
+   "em": "Do primeiro<br>ao último segundo.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Você cuida",
+    "da sua margem."
+   ],
+   "em": "A disputa fica<br>com a gente.",
+   "sub": "Robô próprio, sempre dentro do seu limite.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.8
+}

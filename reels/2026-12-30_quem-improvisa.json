@@ -1,0 +1,42 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "No governo,",
+    "quem improvisa",
+    "nem chega",
+    "a entregar."
+   ],
+   "em": "Estratégia, execução<br>e segurança, do começo<br>ao contrato.",
+   "dur": 8.0
+  },
+  {
+   "linhas": [
+    "Um prazo perdido.",
+    "Um papel fora",
+    "do lugar."
+   ],
+   "em": "E o contrato<br>vai para outro.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "17 anos de",
+    "mercado público."
+   ],
+   "em": "Assessoria jurídica<br>especializada<br>ao seu lado.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Sua empresa",
+    "entrega bem."
+   ],
+   "em": "Nós cuidamos<br>para ela chegar lá.",
+   "sub": "Licitação não admite improviso.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.8
+}
