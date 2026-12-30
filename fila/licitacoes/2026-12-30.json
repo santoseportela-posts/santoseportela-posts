@@ -123,11 +123,11 @@
   "perfil": "licitacoes",
   "conferido": true,
   "teste_publico": "ok",
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18011707916794312",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-30T13:20:10-03:00",
   "erro": "",
   "observacao": "Produção Licitações A (00h20). Quarta-feira: 05h00/05h20 são do vídeo âncora (não produzidos aqui). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok.",
   "horario": "13h20",
@@ -144,7 +144,9 @@
   "fundo": "escuro",
   "arcos": "trio",
   "mecanismo": "chamada para o Reels 13h00 + convite",
-  "destaque": "pendente_cliente"
+  "destaque": "pendente_cliente",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem a fonte Facebook"
  },
  {
   "perfil": "licitacoes",
