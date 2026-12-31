@@ -103,15 +103,17 @@
   "publico": "dono/sócio/CEO de empresa",
   "teste_publico": "ok",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18669194944050238",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-31T08:20:21-03:00",
   "erro": "",
   "extra": true,
   "observacao": "Story EXTRA pedido pelo cliente em 24/12/2026, versão vertical do post das 08h00. Não refazer nem substituir. Decisão do cliente (24/12/2026): só votos de Ano-Novo, sem falar de contrato e sem CTA comercial, de propósito. Mensagem refeita em 24/12/2026 a pedido do cliente: só votos de paz e bênçãos, SEM contrato, venda ou CTA. Não acrescentar.",
-  "mecanismo": "fotografia + tipografia dourada"
+  "mecanismo": "fotografia + tipografia dourada",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste expirou 19/12/2026; plano sem a fonte FB; confirmado no post das 08h00). Nao repetir ate renovar."
  },
  {
   "perfil": "licitacoes",
