@@ -118,11 +118,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18186807292444473",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-31T12:00:05-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "12h00",
@@ -140,7 +140,9 @@
   "arcos": "trio",
   "mecanismo": "inversão (você não busca, chega até você)",
   "estrutura": "negação + virada em itálico",
-  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok."
+  "observacao": "Produção Licitações A (00h20). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. Publicado pelo publicador 12h00. WhatsApp nao acrescentado (DECISOES secao 7).",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste expirou 19/12/2026; plano sem a fonte FB). Nao repetir ate renovar."
  },
  {
   "perfil": "licitacoes",
