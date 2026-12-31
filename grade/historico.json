@@ -3086,5 +3086,18 @@
   "headline": "Nenhuma escola funciona sem tecnologia. Quem fornece pode ser você.",
   "media_id": "18043929668887331",
   "perfil": "licitacoes"
+ },
+ {
+  "data": "2026-12-31",
+  "horario": "18h00",
+  "formato": "reels",
+  "headline": "O ano vira. O governo continua comprando. Em 2027, de quem ele vai comprar?",
+  "media_id": "18045085196903172",
+  "angulo": "A",
+  "mecanismo": "virada do ano + pergunta de consequência",
+  "estrutura": "duas frases curtas + pergunta em itálico",
+  "fundo": "claro",
+  "arcos": "reels padrão (canto inferior direito)",
+  "perfil": "licitacoes"
  }
 ]
