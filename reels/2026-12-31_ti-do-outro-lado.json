@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Escola, hospital", "e prefeitura não", "funcionam sem", "tecnologia."], "em": "Sua empresa de TI<br>pode estar do outro<br>lado desse contrato.", "dur": 6.5},
+  {"linhas": ["Suporte, sistemas,", "equipamentos,", "manutenção."], "em": "O governo compra<br>o ano inteiro.", "dur": 5.0},
+  {"linhas": ["Todo segmento", "tem espaço no", "mercado público."], "em": "Inclusive o seu.", "dur": 4.8},
+  {"linhas": ["Nossa equipe", "encontra, prepara", "e disputa."], "em": "Você cuida<br>da entrega.", "sub": "17 anos levando empresas ao maior comprador do país.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}

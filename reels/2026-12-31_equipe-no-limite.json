@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Sua equipe já", "está no limite."], "em": "Somos o departamento<br>completo que a<br>sua empresa<br>ainda não tem.", "dur": 7.0},
+  {"linhas": ["17 anos vendendo", "para o governo."], "em": "28 mil+ processos<br>disputados em<br>todo o Brasil.", "dur": 5.0},
+  {"linhas": ["Um Key Account", "só seu."], "em": "Do primeiro contato<br>à gestão do contrato.", "dur": 5.0},
+  {"linhas": ["Você vende", "e entrega."], "em": "O processo inteiro<br>fica com a gente.", "sub": "O departamento de licitações completo da sua empresa.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
