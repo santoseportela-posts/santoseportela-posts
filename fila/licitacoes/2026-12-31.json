@@ -77,14 +77,16 @@
   "publico": "dono/sócio/CEO de empresa",
   "teste_publico": "ok",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17986255343913800",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-31T08:00:05-03:00",
   "erro": "",
   "extra": true,
-  "observacao": "Peça EXTRA de data comemorativa pedida pelo cliente em 23/12/2026 (além dos 10 itens da grade). Não refazer nem substituir. Publicada pela tarefa única das 07h55. Data definida pelo cliente em 23/12/2026 (11h24): 2026-12-31. Arte trocada em 23/12/2026 (tarde) a pedido do cliente: versão no padrão do feed (-padrao.jpg). Decisão do cliente (24/12/2026): só votos de Ano-Novo, sem falar de contrato e sem CTA comercial, de propósito. Mensagem refeita em 24/12/2026 a pedido do cliente: só votos de paz e bênçãos, SEM contrato, venda ou CTA. Não acrescentar."
+  "observacao": "Peça EXTRA de data comemorativa pedida pelo cliente em 23/12/2026 (além dos 10 itens da grade). Não refazer nem substituir. Publicada pela tarefa única das 07h55. Data definida pelo cliente em 23/12/2026 (11h24): 2026-12-31. Arte trocada em 23/12/2026 (tarde) a pedido do cliente: versão no padrão do feed (-padrao.jpg). Decisão do cliente (24/12/2026): só votos de Ano-Novo, sem falar de contrato e sem CTA comercial, de propósito. Mensagem refeita em 24/12/2026 a pedido do cliente: só votos de paz e bênçãos, SEM contrato, venda ou CTA. Não acrescentar.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (teste expirou 19/12/2026; plano sem a fonte FB). Nao repetir ate renovar."
  },
  {
   "perfil": "licitacoes",
