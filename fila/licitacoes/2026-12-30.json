@@ -210,11 +210,11 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18407910439205878",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2026-12-30T21:30:24-03:00",
     "erro": "",
     "teste_publico": "ok",
     "horario": "21h30",
@@ -231,7 +231,9 @@
     "arcos": "s",
     "mecanismo": "dado comprovado + consequência",
     "estrutura": "número abrindo + conclusão em itálico",
-    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok."
+    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. Conferido no Windsor pela rede de segurança (entrou às 21h30; a fila ficou em \"publicando\").",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics TRIAL_EXPIRED (teste vencido em 19/12/2026): plano sem a fonte Facebook Page"
   },
   {
     "perfil": "licitacoes",
