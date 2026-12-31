@@ -180,5 +180,15 @@
   "slides": 7,
   "fundo": "escuro",
   "status": "pronto"
+ },
+ {
+  "data": "2026-12-31",
+  "rotina": "grade 21h30 (produção B)",
+  "pasta": "carrosseis/2026-12-31_clientes-do-mesmo-tamanho",
+  "tema": "Ângulo H para empreendedor: risco de concentração em poucos clientes × governo em todo o Brasil, departamento completo, 17 anos dos dois lados do balcão (123 órgãos), R$ 9,8 bi+",
+  "gancho": "Sua empresa cresceu. Seus clientes continuam do mesmo tamanho?",
+  "slides": 7,
+  "fundo": "claro",
+  "status": "pronto"
  }
 ]
