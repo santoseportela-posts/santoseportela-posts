@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Você conhece os", "números do", "seu cliente."], "em": "Nós conhecemos o<br>caminho até o governo.", "dur": 7.0},
+  {"linhas": ["Seu cliente", "quer crescer?"], "em": "O governo compra<br>em todo o Brasil,<br>todos os dias.", "dur": 5.0},
+  {"linhas": ["115+ clientes", "ativos."], "em": "17 anos ao lado de<br>quem vende para<br>o governo.", "dur": 5.0},
+  {"linhas": ["Você indica."], "em": "Nós cuidamos do<br>processo inteiro.", "sub": "Do primeiro passo à gestão do contrato.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}

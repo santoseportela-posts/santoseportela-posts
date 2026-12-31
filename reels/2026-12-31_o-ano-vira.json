@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["O ano vira.", "O governo continua", "comprando."], "em": "Em 2027, de quem<br>ele vai comprar?", "dur": 7.0},
+  {"linhas": ["R$ 1 trilhão"], "em": "em contratações<br>homologadas em 2025.", "sub": "Fonte: MGI/PNCP, 2025.", "dur": 5.0},
+  {"linhas": ["R$ 9,8 bilhões+"], "em": "em licitações ganhas<br>ao lado dos<br>nossos clientes.", "dur": 5.0},
+  {"linhas": ["Comece 2027"], "em": "com um departamento<br>completo ao seu lado.", "sub": "O departamento de licitações completo da sua empresa.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
