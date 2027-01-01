@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Todo dia, alguém", "é pago para deixar", "um hospital impecável."], "em": "Por que não a sua<br>empresa de limpeza?", "dur": 7.0},
+  {"linhas": ["Escolas, hospitais,", "repartições:"], "em": "o governo compra<br>limpeza todos os dias.", "dur": 5.0},
+  {"linhas": ["Todo segmento"], "em": "tem espaço no<br>mercado público.", "sub": "Atuamos em todo o Brasil.", "dur": 5.0},
+  {"linhas": ["17 anos"], "em": "levando empresas<br>de todos os segmentos<br>ao governo.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}

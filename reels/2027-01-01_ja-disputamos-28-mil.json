@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Tentou vender", "para o governo", "uma vez e desistiu?"], "em": "Nós já disputamos<br>mais de 28 mil.", "dur": 6.5},
+  {"linhas": ["28 mil+"], "em": "processos disputados<br>em 17 anos.", "dur": 5.0},
+  {"linhas": ["Cada disputa"], "em": "ensina o que<br>a próxima exige.", "sub": "Estratégia, execução e segurança.", "dur": 5.0},
+  {"linhas": ["Sua empresa"], "em": "não precisa<br>aprender sozinha.", "sub": "O departamento de licitações completo da sua empresa.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
