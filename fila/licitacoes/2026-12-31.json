@@ -266,11 +266,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "17958588675341112",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-31T21:30-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "21h30",
@@ -294,7 +294,9 @@
   "slides": 7,
   "mecanismo": "risco de concentração de clientes + diversificação",
   "estrutura": "afirmação + pergunta em itálico",
-  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok."
+  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem fonte FB"
  },
  {
   "perfil": "licitacoes",
