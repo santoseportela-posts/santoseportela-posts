@@ -2,6 +2,52 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
+  "status": "publicado",
+  "permalink": "",
+  "tentativas": 1,
+  "publicado_em": "2027-01-01T05:40-03:00",
+  "erro": "",
+  "teste_publico": "ok",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics: TRIAL_EXPIRED (teste gratuito expirou em 19/12/2026)",
+  "observacao": "Plano B da rede de seguranca (01/01/2027 05h36): video ancora de sexta ausente da fila (ElevenLabs sem creditos, sem locucao nao publica). publicado pela rede de seguranca. Facebook: TRIAL_EXPIRED no Supermetrics.",
+  "horario": "05h00",
+  "formato": "estatico",
+  "headline": "Todo segmento tem espaço no mercado público.",
+  "legenda": "Todo segmento tem espaço no mercado público.\n\nSeja qual for o ramo da sua empresa, o governo compra o ano inteiro. Com 28 mil+ processos disputados em 17 anos, a Santos & Portela cuida do departamento de licitações completo da sua empresa, em todo o Brasil.\n\nO próximo contrato começa com uma conversa. Fale com nosso time: (11) 93624-7039.\n\n#ceo #gestaoempresarial #expansaodenegocios #vendasparaogoverno #estrategiaempresarial",
+  "alt_text": "Arte em tom creme com o texto: Todo segmento tem espaço no mercado público. 28 mil+ processos disputados em 17 anos. No rodapé, a logo da Santos & Portela Licitações.",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/posts/2027-01-01_0500_espaco-no-mercado.jpg"
+  ],
+  "media_id": "18149825359581271",
+  "publico": "dono/sócio/CEO de empresa que ainda não vende ao governo"
+ },
+ {
+  "perfil": "licitacoes",
+  "conferido": true,
+  "status": "publicado",
+  "permalink": "",
+  "tentativas": 1,
+  "publicado_em": "2027-01-01T05:40-03:00",
+  "erro": "",
+  "teste_publico": "ok",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics: TRIAL_EXPIRED (teste gratuito expirou em 19/12/2026)",
+  "observacao": "Plano B da rede de seguranca (01/01/2027 05h36): video ancora de sexta ausente da fila (ElevenLabs sem creditos, sem locucao nao publica). publicado pela rede de seguranca. Facebook: TRIAL_EXPIRED no Supermetrics.",
+  "horario": "05h20",
+  "formato": "story",
+  "headline": "O próximo contrato começa com uma conversa.",
+  "legenda": "",
+  "alt_text": "Story azul-marinho: O próximo contrato começa com uma conversa. Fale com nosso time. Chame no WhatsApp: (11) 93624-7039. Logo da Santos & Portela.",
+  "arquivos": [
+   "https://raw.githubusercontent.com/santoseportela-posts/santoseportela-posts/main/stories/2027-01-01_0520_espaco-no-mercado.jpg"
+  ],
+  "media_id": "17952290235379663",
+  "publico": "dono/sócio/CEO de empresa que ainda não vende ao governo"
+ },
+ {
+  "perfil": "licitacoes",
+  "conferido": true,
   "status": "pronto",
   "media_id": "",
   "permalink": "",
