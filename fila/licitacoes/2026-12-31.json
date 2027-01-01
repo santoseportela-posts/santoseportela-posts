@@ -301,11 +301,11 @@
  {
   "perfil": "licitacoes",
   "conferido": true,
-  "status": "publicando",
-  "media_id": "",
+  "status": "publicado",
+  "media_id": "18117475055255193",
   "permalink": "",
-  "tentativas": 0,
-  "publicado_em": "",
+  "tentativas": 1,
+  "publicado_em": "2026-12-31T22:30-03:00",
   "erro": "",
   "teste_publico": "ok",
   "horario": "22h30",
@@ -326,7 +326,9 @@
   "estrutura": "espelho você/nós",
   "narracao": "",
   "locucao_texto": "",
-  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. Sem narração: a ElevenLabs recusou a locução por falta de créditos na conta (out of credits); o Reels sai só com texto na tela."
+  "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. Sem narração: a ElevenLabs recusou a locução por falta de créditos na conta (out of credits); o Reels sai só com texto na tela.",
+  "fb_status": "falhou",
+  "fb_erro": "Supermetrics TRIAL_EXPIRED (19/12/2026): plano sem fonte FB"
  },
  {
   "perfil": "licitacoes",
