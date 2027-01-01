@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"linhas": ["Você não entregaria", "o cofre da empresa", "a qualquer um."], "em": "Por que entregaria<br>seus contratos<br>com o governo?", "dur": 7.0},
+  {"linhas": ["ISO 9001", "e ISO 27001"], "em": "gestão da qualidade<br>e segurança da<br>informação, pela SGS.", "dur": 5.0},
+  {"linhas": ["Pacto Brasil pela", "Integridade Empresarial"], "em": "da CGU, e o<br>Selo Empresa Limpa.", "dur": 5.0},
+  {"linhas": ["17 anos"], "em": "cuidando dos contratos<br>de quem confia<br>na gente.", "sub": "O departamento de licitações completo da sua empresa.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
