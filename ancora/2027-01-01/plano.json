@@ -1,0 +1,24 @@
+{
+ "tema": "sistema próprio e painel do cliente (oportunidade no celular e decisão com um clique)",
+ "publico": "pequena empresa / empreendedor",
+ "headline": "Sem tempo para caçar oportunidade no governo?",
+ "cenas": [
+  {"tipo": "texto", "kicker": "Pequena empresa", "linhas": ["Sem tempo", "para caçar"], "em": "oportunidade no governo?",
+   "fala": "Sem tempo para caçar oportunidade no governo?"},
+  {"tipo": "texto", "linhas": ["Você cuida da empresa.", "A oportunidade"], "em": "vem até você.",
+   "fala": "Normal. Você cuida da empresa. Aqui, a oportunidade vem até você."},
+  {"tipo": "painel", "titulo": "Chega no celular.<br>Você decide <em>com um clique</em>.",
+   "cards": ["<div class=\"t\">Nova oportunidade</div><div class=\"v\">Material de limpeza</div><div class=\"s\">Prefeitura Municipal · tempo para decidir</div><span class=\"pill au\">Compatível com o seu perfil</span>",
+             "<div class=\"t\">Sua decisão</div><div class=\"v\">Participar?</div><span class=\"pill go\" id=\"btn\">✓ Quero participar</span>",
+             "<div class=\"t\">Resumo pronto</div><div class=\"v\">O que importa para decidir</div><div class=\"s\">Com auxílio da nossa IA própria</div>",
+             "<div class=\"t\">Acompanhamento</div><div class=\"v\">Cada fase no painel</div><div class=\"fases\"><i></i><i></i><i></i><i></i><i></i></div>"],
+   "fala": "As oportunidades certas chegam no painel do cliente, do nosso sistema próprio, com auxílio da nossa IA própria. Você decide com um clique."},
+  {"tipo": "numero", "kicker": "Resultado real", "itens": [
+    {"v": 17, "suf": " anos", "rot": "no mercado público"},
+    {"v": 115, "suf": "+", "rot": "clientes ativos"}],
+   "fala": "Nossos especialistas cuidam do resto: dezessete anos e mais de cento e quinze clientes ativos."},
+  {"tipo": "meta", "tag": "META 2027", "itens": [{"v": 165, "suf": "+", "rot": "clientes ativos"}],
+   "fala": "Meta para dois mil e vinte e sete: mais de cento e sessenta e cinco clientes. Por que não a sua?"},
+  {"tipo": "final", "fala": "O próximo contrato começa com uma conversa. Chame no WhatsApp."}
+ ]
+}
