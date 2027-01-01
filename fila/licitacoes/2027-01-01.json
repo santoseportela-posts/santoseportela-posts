@@ -173,11 +173,11 @@
   {
     "perfil": "licitacoes",
     "conferido": true,
-    "status": "publicando",
-    "media_id": "",
+    "status": "publicado",
+    "media_id": "18064420334598185",
     "permalink": "",
-    "tentativas": 0,
-    "publicado_em": "",
+    "tentativas": 1,
+    "publicado_em": "2027-01-01T18:20-03:00",
     "erro": "",
     "teste_publico": "ok",
     "horario": "18h20",
@@ -192,7 +192,9 @@
     "alt_text": "Story azul-marinho: 'Tentou uma vez e desistiu? Nós já disputamos mais de 28 mil.' Vídeo novo no perfil: vale 30 segundos. Ou responda este story e fale com nosso time.",
     "fundo": "escuro",
     "arcos": "canto",
-    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. Sem WhatsApp (DECISOES seção 7)."
+    "observacao": "Produção Licitações B (01h25). Checagem de decisões: nenhuma frase da seção 3. Testes do dono e do concorrente: ok. Sem WhatsApp (DECISOES seção 7). Publicado 18h20. Checagem de decisoes: ok.",
+    "fb_status": "falhou",
+    "fb_erro": "Supermetrics: TRIAL_EXPIRED (plano sem Facebook)"
   },
   {
     "perfil": "licitacoes",
