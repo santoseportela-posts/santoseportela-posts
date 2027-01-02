@@ -1,0 +1,39 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {
+   "linhas": [
+    "Você pode ter",
+    "o melhor preço"
+   ],
+   "em": "e perder o contrato<br>por um papel vencido.",
+   "dur": 7.0
+  },
+  {
+   "linhas": [
+    "Nosso método",
+    "em três etapas:"
+   ],
+   "em": "estratégia, execução<br>e segurança.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "A validade de cada",
+    "documento"
+   ],
+   "em": "acompanhada pela<br>nossa equipe.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Assessoria jurídica",
+    "especializada"
+   ],
+   "em": "do primeiro passo<br>ao contrato assinado.",
+   "sub": "O departamento de licitações completo da sua empresa.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.8
+}

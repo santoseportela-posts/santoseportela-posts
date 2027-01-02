@@ -1,0 +1,40 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {
+   "linhas": [
+    "Já estivemos",
+    "do outro lado",
+    "da mesa."
+   ],
+   "em": "123 órgãos públicos<br>treinados e assessorados.",
+   "dur": 7.0
+  },
+  {
+   "linhas": [
+    "Sabemos o que",
+    "o governo espera"
+   ],
+   "em": "de quem quer<br>fornecer para ele.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "17 anos e",
+    "mais de 28 mil"
+   ],
+   "em": "processos disputados<br>em todo o Brasil.",
+   "dur": 5.0
+  },
+  {
+   "linhas": [
+    "Agora, esse lado",
+    "da mesa trabalha"
+   ],
+   "em": "a favor da<br>sua empresa.",
+   "sub": "O departamento de licitações completo da sua empresa.",
+   "dur": 5.2
+  }
+ ],
+ "final_dur": 2.8
+}
