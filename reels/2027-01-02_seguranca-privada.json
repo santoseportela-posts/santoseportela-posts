@@ -1,0 +1,10 @@
+{
+ "fundo": "escuro",
+ "cenas": [
+  {"linhas": ["Sua equipe protege", "condomínios"], "em": "e empresas.", "dur": 5.0},
+  {"linhas": ["Fóruns, escolas", "e hospitais públicos"], "em": "também contratam<br>vigilância.", "dur": 5.5},
+  {"linhas": ["Todo segmento", "tem espaço"], "em": "no mercado público.", "dur": 5.0},
+  {"linhas": ["Em todo o Brasil,", "há 17 anos"], "em": "preparando empresas<br>para vender ao governo.", "sub": "O departamento de licitações completo da sua empresa.", "dur": 5.5}
+ ],
+ "final_dur": 2.8
+}

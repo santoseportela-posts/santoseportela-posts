@@ -1,0 +1,10 @@
+{
+ "fundo": "claro",
+ "cenas": [
+  {"kicker": "Para quem investe", "linhas": ["Receita previsível", "valoriza qualquer"], "em": "empresa.", "dur": 5.5},
+  {"linhas": ["R$ 9,8 bilhões"], "em": "em licitações ganhas<br>com a nossa assessoria.", "dur": 5.5},
+  {"linhas": ["Contrato público", "é cliente grande,"], "em": "que paga e<br>pode se renovar.", "dur": 5.0},
+  {"linhas": ["Sua empresa", "pode ter essa"], "em": "receita também.", "sub": "O departamento de licitações completo da sua empresa.", "dur": 5.2}
+ ],
+ "final_dur": 2.8
+}
